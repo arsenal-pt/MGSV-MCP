@@ -327,5 +327,27 @@
       "Dictionary changes are not silently applied to installed converters"
     ],
     "reviewed_at": "2026-10-10"
+  },
+  "foxbrowser": {
+    "aliases": [
+      "Fox Browser",
+      "FoxBrowser 9"
+    ],
+    "capabilities": [
+      "Manual archive browsing, asset preview and publisher-documented export"
+    ],
+    "requirements": [
+      "Obtain the application from its Nexus publisher and follow its instructions"
+    ],
+    "limitations": [
+      "No executable MCP adapter or automatic download",
+      "No new independent model/animation export or gameplay validation"
+    ],
+    "recommended_for": [
+      "Human inspection of archive members before selecting a copied research input"
+    ],
+    "reviewed_at": "2026-11-30",
+    "version": "9",
+    "distribution": "Publisher-managed Nexus download"
   }
 }

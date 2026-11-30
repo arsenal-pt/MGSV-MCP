@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mgsv-mcp"
-version = "0.3.2"
+version = "0.3.3"
 description = "MGSV wiki, entity research, and modding tool workbench over MCP"
 requires-python = ">=3.11"
 dependencies = ["mcp==2.3.0", "PyYAML==6.0.3"]

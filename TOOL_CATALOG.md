@@ -217,3 +217,16 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | wtv | WTV | documentation | [Reference](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) | [Source](https://developer.nvidia.com/legacy-texture-tools) |
 | wwise | Wwise | documentation | [Reference](https://mgsvmoddingwiki.github.io/Wwise/) | [Source](https://mgsvmoddingwiki.github.io/Wwise/) |
 | zeta | Zeta | documentation | [Reference](https://mgsvmoddingwiki.github.io/Zeta/) | [Source](https://www.zetamgsv.com) |
+
+
+## November 30, 2026 source additions
+
+The historical catalog above retains its original audit scope. New setup also provides these entries through the additional-source manifest. Current generated totals depend on the synchronized upstream snapshots.
+
+| Stable source ID | Purpose | Author or evidence |
+| --- | --- | --- |
+| `repo:wannabecoderluc/foxre-wiki` | Commit-pinned public Fox Engine documentation with bounded discovery and aliases | [WannabeCoderLuc / Luc and contributors](https://github.com/WannabeCoderLuc/foxre-wiki/tree/f14a8a1575671e483d66a613b9a8d2c2c42d3d72) |
+| `foxbrowser` | Manual archive/model/animation inspection reference | [HeyImBlue5909](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531) |
+| `imb-motherbase-research` | Pinned CQC, physical return and stock-NAV2 planner lessons | [Owned WIP research](https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip) |
+
+These entries add research/manual references. The existing 20 converter adapters are unchanged. See [FoxRE integration](docs/FOXRE-INTEGRATION.md) and [Mother Base research](docs/MOTHER-BASE-RESEARCH.md).

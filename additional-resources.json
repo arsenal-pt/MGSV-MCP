@@ -2,6 +2,104 @@
   "schema_version": 1,
   "sources": [
     {
+      "id": "repo:wannabecoderluc/foxre-wiki",
+      "kind": "repository",
+      "name": "FoxRE Fox Engine reverse engineering library",
+      "repository": "WannabeCoderLuc/foxre-wiki",
+      "url": "https://github.com/WannabeCoderLuc/foxre-wiki",
+      "origin": "user-request-2026-10-28",
+      "tags": [
+        "FoxRE",
+        "Fox Engine",
+        "Native Code",
+        "Reverse Engineering",
+        "RAG",
+        "MCP",
+        "File Formats",
+        "Lua"
+      ],
+      "summary": "Full public FoxRE documentation library: engine architecture, formats, modding recipes, evidence claims and tooling/MCP design. Upstream claims remain source-documented research, not local game-build validation. The described private FoxRE MCP/runtime/data are not distributed in this wiki; no executable adapter or installed AI agent is supplied by indexing the documentation.",
+      "documents": [
+        "docs/engine/claims-contradictions.md",
+        "docs/engine/claims.md",
+        "docs/engine/core-architecture.md",
+        "docs/engine/entities.md",
+        "docs/engine/index.md",
+        "docs/engine/messages.md",
+        "docs/engine/modules.md",
+        "docs/engine/reflection.md",
+        "docs/engine/resources.md",
+        "docs/engine/scheduler.md",
+        "docs/engine/script-host.md",
+        "docs/explain/classes-and-entities.md",
+        "docs/explain/frame-loop.md",
+        "docs/explain/game-data.md",
+        "docs/explain/idroid.md",
+        "docs/explain/index.md",
+        "docs/explain/mission-load.md",
+        "docs/explain/routes-and-navmeshes.md",
+        "docs/explain/script-blocks.md",
+        "docs/explain/script-host.md",
+        "docs/explain/verification.md",
+        "docs/formats/fox2.md",
+        "docs/formats/fpk.md",
+        "docs/formats/frt.md",
+        "docs/formats/index.md",
+        "docs/formats/nav2.md",
+        "docs/formats/qar.md",
+        "docs/index.md",
+        "docs/library/background.md",
+        "docs/library/captures.md",
+        "docs/library/external.md",
+        "docs/library/fixtures.md",
+        "docs/library/index.md",
+        "docs/library/mcp-server.md",
+        "docs/library/sources.md",
+        "docs/library/tooling.md",
+        "docs/library/tools.md",
+        "docs/mods/add-a-package.md",
+        "docs/mods/claims.md",
+        "docs/mods/editing-datasets.md",
+        "docs/mods/for-modders.md",
+        "docs/mods/foxtrace.md",
+        "docs/mods/idroid-tables.md",
+        "docs/mods/index.md",
+        "docs/mods/lua-from-packages.md",
+        "docs/mods/lua-natives.md",
+        "docs/mods/script-blocks.md",
+        "docs/start/glossary.md",
+        "docs/start/how-to-read.md",
+        "docs/start/index.md",
+        "docs/start/overview.md",
+        "docs/status/index.md",
+        "docs/status/log.md",
+        "docs/status/numbers.md",
+        "docs/status/roadmap.md"
+      ],
+      "document_discovery": {
+        "roots": [
+          "docs"
+        ],
+        "suffixes": [
+          ".md"
+        ],
+        "include_redirects": true,
+        "site_url": "https://wannabecoderluc.github.io/foxre-wiki/",
+        "max_documents": 500,
+        "max_document_bytes": 2000000,
+        "max_total_bytes": 20000000
+      },
+      "related": [
+        "https://wannabecoderluc.github.io/foxre-wiki/"
+      ],
+      "entry_points": [
+        "docs/library/mcp-server.md",
+        "docs/engine/claims.md",
+        "docs/library/tooling.md",
+        "docs/status/roadmap.md"
+      ]
+    },
+    {
       "id": "repo:unknown321/mgsv_emulator",
       "kind": "repository",
       "name": "MGSV emulator (historical)",
@@ -582,6 +680,50 @@
       "reviewed_revision": "2301912bd8694e5abd81044b0e9b15c811cb5772",
       "reviewed_source_url": "https://github.com/chocmake/chocmake.github.io/blob/2301912bd8694e5abd81044b0e9b15c811cb5772/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt",
       "coverage_note": "Primary note and guide attribution reviewed. Notes blob cc849df018389da78f0d5f76f224eedec174d63e; 122 path/index mappings. Directory header is evidence only for this source archive. No description-list redistribution, source extraction, binary-equivalence claim or native test."
+    },
+    {
+      "id": "foxbrowser",
+      "kind": "web-reference",
+      "name": "FoxBrowser",
+      "url": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2531",
+      "origin": "user-tool-request-2026-11-18",
+      "tags": [
+        "FoxBrowser",
+        "Archives",
+        "Models",
+        "Animation",
+        "GUI"
+      ],
+      "summary": "FoxBrowser is a manual Fox Engine archive and asset browser by HeyImBlue5909. The publisher lists model previews, animation playback and export. Version 9 is the reviewed local installation. Obtain it from Nexus and retain its publisher terms. The MCP supplies reference lookup only. No FoxBrowser binary, downloader, GUI automation or verified asset-conversion adapter is included. Exported model, rig, animation and game compatibility require their own review.",
+      "related": [
+        "https://www.nexusmods.com/metalgearsolidvtpp/mods/2531?tab=posts"
+      ],
+      "reviewed_at": "2026-11-30",
+      "coverage_note": "Publisher listing and author posts reviewed for identity, version and manual usage. The local installation receipt identifies version 9. No publisher page, binary or game asset is mirrored. Broad export claims remain publisher claims, with no new independent conversion or gameplay test."
+    },
+    {
+      "id": "imb-motherbase-research",
+      "kind": "web-reference",
+      "name": "Immersive Mother Base training, routes and planner research",
+      "url": "https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip",
+      "origin": "owned-research-handoff-2026-11-30",
+      "tags": [
+        "Mother Base",
+        "CQC",
+        "Soldier2",
+        "FRT",
+        "NAV2",
+        "Planner",
+        "Telemetry"
+      ],
+      "summary": "Owned Command 1 research separates stock cutscene identities, ordinary NPC motion, physical walking returns and per-actor completion telemetry. Four tested drill classes recorded four rounds and two role cycles at each of two stations on the saved controller. Kick recovery and final visual acceptance remain open. Planner geometry projects horizontal surfaces from existing stock NAV2 exports and applies platform transforms. This does not bake new navigation data for custom floors. See the pinned WIP source and gameplay status for exact scope.",
+      "related": [
+        "https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/companion/floor-planner-wip/Geometry"
+      ],
+      "reviewed_at": "2026-11-30",
+      "reviewed_revision": "8afd8fbde553563e26d7e704482d3c411e441f9a",
+      "reviewed_source_url": "https://github.com/arsenal-pt/immersive-mother-base/blob/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip/gameplay-status.json",
+      "coverage_note": "Authored summary of the owned, pinned public WIP source and its bounded saved gameplay evidence. Counts apply to that controller and Command 1. No game assets, raw telemetry, private archives or new gameplay results are bundled. Other platforms, kick recovery and complete visual acceptance remain separate work."
     }
   ]
 }

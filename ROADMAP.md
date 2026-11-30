@@ -8,3 +8,12 @@
 6. Broaden independently verified native format/editor workflows. Game deployment and gameplay acceptance remain separate tasks.
 
 The purpose is dependable research and staged conversion, not a claim of fully automatic asset extraction, native room creation or complete engine coverage. Maintain source/credit/license provenance for additions. Active development and contributions are welcome.
+
+## Completed in 0.3.3
+
+- Bounded, commit-pinned FoxRE tree discovery, aliases and tested handled-failure rollback.
+- Shared MGSV Modding Wiki/FoxRE/source-revision research baseline.
+- Credited manual FoxBrowser reference and owned Mother Base training/navigation handoff.
+- Parenthetical-link parsing repair with existing animation references and public setup retained.
+
+Future work includes broader independent source-refresh and converter coverage. The live mod's schedules, facilities, range and platform rollout remain tracked in the separate [Immersive Mother Base roadmap](https://github.com/arsenal-pt/immersive-mother-base/blob/codex/november-2026-wip/experimental-sdk/command-platform-wip/Long-Term-Roadmap.md).

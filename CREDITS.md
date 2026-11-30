@@ -81,3 +81,11 @@ These MCP adapters wrap separately obtained upstream programs. Credit for the co
 **arsenal-pt** created/directs/maintains MGSV MCP. **OpenAI Codex** was used for the project's original AI/LLM implementation, tests and original explanatory documentation. Neither role claims ownership of upstream tools, mods, source, research or assets. See [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 Please retain upstream copyright/license notices and project credits when contributing or redistributing covered material. Our GPL-3.0-only license covers eligible original project work; it does not relicense third-party tools/docs or grant permission to reuse assets. Providing credit is not a substitute for permission or license compliance. This is attribution, not an assertion that every linked project is incorporated, executed, compatible, or endorses this repository.
+
+## November 2026 additions
+
+**WannabeCoderLuc / Luc and FoxRE contributors** authored the [FoxRE documentation](https://github.com/WannabeCoderLuc/foxre-wiki/tree/f14a8a1575671e483d66a613b9a8d2c2c42d3d72) now supported by bounded documentation discovery. Their public wiki and privately described research/server remain their work. See [integration scope](docs/FOXRE-INTEGRATION.md).
+
+**HeyImBlue5909** created [FoxBrowser](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531). The MCP includes an authored reference and publisher links. Its application and exported content are not redistributed.
+
+The [Mother Base research note](docs/MOTHER-BASE-RESEARCH.md) credits the Infinite Heaven source, original MGSV authors and separately maintained Immersive Mother Base project. The historical 211-entry attribution index above retains its original audit scope. These newer entries are additional credits.

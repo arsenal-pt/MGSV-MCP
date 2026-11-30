@@ -1,3 +1,17 @@
+# Validation of version 0.3.3
+
+Checked on Windows/Python 3.11 on November 30, 2026.
+
+- All **71 synthetic unit tests passed**. These include bounded documentation discovery, invalid/missing blobs, symlinks, redirects, refresh rollback, version/tool contracts and the new reference/workflow lookups.
+- The initial run exposed two Windows rollback failures. The rebuild transaction committed without closing SQLite, so a retained connection prevented replacing the database after a later exception. Explicit connection closing fixed both existing regression cases. The reader and folder permissions were unchanged.
+- A fresh real stdio MCP connection reported **0.3.3, 25 tools, two resources, one prompt and 20 adapter definitions**. It resolved the FoxRE page through a saved alias, returned its exact source revision, searched FoxBrowser, reported that manual reference without an executable adapter, and resolved the Mother Base workflow references.
+- The protocol check used an isolated authored wiki fixture and the accepted October 28 FoxRE cache at f14a8a1575671e483d66a613b9a8d2c2c42d3d72, containing 56 source documents and 13 redirects. This verifies the new server against that saved snapshot and does not claim a fresh upstream refresh.
+- No native converter, game launch, live server migration or full new-machine setup was performed. Downloaded upstream documentation and private test fixtures are excluded from publication.
+
+Run the unit suite with `python -m pytest -q`. After source setup and FoxRE synchronization, run `python scripts/verify_research.py` for the focused stdio check. The other verify scripts retain their own data/tool prerequisites.
+
+## Historical initial snapshot
+
 # Validation of the initial public snapshot
 
 Public source0.3.2 was checked on Windows/Python3.11 on2026-10-15.

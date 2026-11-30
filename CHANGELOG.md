@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3 — 2026-11-30
+
+Publish the previously local FoxRE integration with bounded commit/tree/blob checks, complete-document discovery, canonical redirect aliases, refresh rollback tests, explicit SQLite connection closing for Windows restoration, and parenthetical Markdown-link repairs. Add a shared MGSV Modding Wiki/FoxRE research baseline, credited manual FoxBrowser lookup, and a Mother Base training/navigation workflow and research handoff. Preserve prior animation references, public setup, attribution and the 25-tool/20-adapter contract. No private upstream cache, game asset, installed utility or local configuration is distributed. Existing v0.3.2 tag is retained.
+
+
 ## Unreleased - reviewed animation references
 
 Add two credited, pinned animation-guide/description references, optional reviewed-source provenance for curated web notes, an `animations` navigation workflow and focused lookup/backward-compatibility tests. A new reference note explains directory types, archive/member matching and player-versus-NPC evidence. Source summaries remain authored and bounded; no game files, full description lists or new converter behavior. Public runtime version0.3.2 and the existingv0.3.2 tag stay unchanged. Existing connections see rebuilt search data; changed Python workflows load on their next reconnect.

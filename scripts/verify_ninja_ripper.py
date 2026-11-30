@@ -42,7 +42,7 @@ async def verify():
             workflow = await call("modding_workflow", {"topic": "ninja-ripper"})
             assert all(not r.get("search_required") for r in workflow["references"])
             status = await call("server_status", {})
-            assert status["server_version"] == "0.3.2"
+            assert status["server_version"] == info.server_info.version
             assert len(status["executable_adapters"]) == 20
             assert all(a["installed"] for a in status["executable_adapters"].values())
             return {"verified_at": datetime.now(timezone.utc).isoformat(), "server_version": info.server_info.version,

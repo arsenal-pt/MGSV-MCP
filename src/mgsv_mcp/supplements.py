@@ -11,7 +11,7 @@ from pathlib import PurePosixPath
 from urllib.error import HTTPError
 from urllib.parse import quote, urlsplit
 
-from . import remote
+from . import remote, repository_documents
 
 API = "https://api.github.com"
 REPO_PATTERN = r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+"
@@ -58,6 +58,7 @@ def sources(config):
         for path in item.get("documents", []):
             if PurePosixPath(path).is_absolute() or ".." in path.split("/") or "\\" in path:
                 raise ValueError("Additional documents must be repository-relative paths.")
+        repository_documents.policy(item)
     return items
 
 
@@ -71,11 +72,17 @@ def cached(config, source_id):
 
 
 def save_snapshot(config, source_id, snapshot):
-    path = cache_path(config, source_id)
+    restore_file(cache_path(config, source_id), json.dumps(snapshot, ensure_ascii=False, indent=2).encode("utf-8"))
+
+
+def restore_file(path, raw):
+    if raw is None:
+        path.unlink(missing_ok=True)
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_suffix("." + uuid.uuid4().hex + ".tmp")
     try:
-        temp.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
+        temp.write_bytes(raw)
         temp.replace(path)
     finally:
         temp.unlink(missing_ok=True)
@@ -102,18 +109,28 @@ def repository_snapshot(item):
     except HTTPError as exc:
         if exc.code != 404:
             raise
+    discovered = {}
     documents = []
-    for path in dict.fromkeys(paths):
-        body = remote.request("https://raw.githubusercontent.com/" + repo + "/" + revision + "/" + quote(path, safe="/")).decode("utf-8-sig")
-        if "\x00" in body:
-            raise ValueError("Additional documentation must be text: " + path)
-        documents.append({"path": path, "body": body,
-                          "url": "https://github.com/" + repo + "/blob/" + revision + "/" + quote(path, safe="/")})
+    if item.get("document_discovery"):
+        roots = item["document_discovery"]["roots"]
+        # Explicit in-root paths are the compatibility list for older connected
+        # servers. New servers derive membership from this pinned tree, allowing
+        # renamed/deleted pages to disappear on a successful complete refresh.
+        extra_paths = [p for p in paths if not any(p.startswith(root + "/") for root in roots)]
+        discovered = repository_documents.discover(item, revision, api, remote.request, extra_paths)
+        documents = discovered["documents"]
+    else:
+        for path in dict.fromkeys(paths):
+            body = remote.request("https://raw.githubusercontent.com/" + repo + "/" + revision + "/" + quote(path, safe="/")).decode("utf-8-sig")
+            if "\x00" in body:
+                raise ValueError("Additional documentation must be text: " + path)
+            documents.append({"path": path, "body": body,
+                              "url": "https://github.com/" + repo + "/blob/" + revision + "/" + quote(path, safe="/")})
     issues = []
     if item.get("review_issues") and meta.get("has_issues"):
         issues = [{"title": i["title"], "url": i["html_url"]}
                   for i in api("/repos/" + repo + "/issues?state=open&per_page=5") if "pull_request" not in i]
-    return {"metadata": repo_metadata(meta), "revision": revision, "documents": documents,
+    return {**discovered, "metadata": repo_metadata(meta), "revision": revision, "documents": documents,
             "readme_found": readme_found, "issues": issues}
 
 
@@ -190,6 +207,10 @@ def refresh(config, source_id=""):
             raise ValueError("Unknown source ID; use list_additional_sources.")
     with _sync_lock:
         results = []
+        # Read generated-artifact backups before any source snapshot changes.
+        # A failed backup read must leave every source snapshot untouched.
+        previous = {path: path.read_bytes() if path.exists() else None
+                    for path in [config.db, config.data / "catalog.json", config.data / "assets.json"]}
         for item in items:
             if item["kind"] == "web-reference":
                 results.append({"id": item["id"], "status": "reference-only",
@@ -203,13 +224,21 @@ def refresh(config, source_id=""):
                 else:
                     snapshot = discovery_snapshot(item)
                 snapshot.update(source_id=item["id"], retrieved_at=datetime.now(timezone.utc).isoformat())
+                path = cache_path(config, item["id"])
+                previous[path] = path.read_bytes() if path.exists() else None
                 save_snapshot(config, item["id"], snapshot)
                 results.append({"id": item["id"], "status": "updated", "documents": len(snapshot.get("documents", [])),
                                 "repositories": len(snapshot.get("repositories", []))})
             except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
                 results.append({"id": item["id"], "status": "error", "error": str(exc),
                                 "previous_snapshot_retained": cache_path(config, item["id"]).exists()})
-        return {"sources": results, "index": rebuild(config),
+        try:
+            index = rebuild(config)
+        except Exception:
+            for path, raw in previous.items():
+                restore_file(path, raw)
+            raise
+        return {"sources": results, "index": index,
                 "note": "Failures retain the last successful snapshot. Web references contain reviewed notes and links, are not scraped on refresh, and retain their actual review date. Discovery lists are not exhaustive coverage of all MGSV projects."}
 
 
@@ -219,8 +248,10 @@ def inventory(config):
         snapshot = cached(config, item["id"])
         result.append(item | {"cached": bool(snapshot), "retrieved_at": snapshot.get("retrieved_at"),
                               "coverage": "curated-reference" if item["kind"] == "web-reference" else "cached-upstream" if snapshot else "pending",
-                              "revision": (item.get("reviewed_revision") if item["kind"] == "web-reference" else snapshot.get("revision")), "metadata": snapshot.get("metadata"),
+                              "revision": (snapshot.get("revision") if snapshot.get("package_id") else item.get("reviewed_revision") if item["kind"] == "web-reference" else snapshot.get("revision")), "metadata": snapshot.get("metadata"),
                               "cached_documents": len(snapshot.get("documents", [])),
+                              "documentation_coverage": snapshot.get("coverage"),
+                              "cached_redirects": len(snapshot.get("redirects", [])),
                               "discovered_repositories": len(snapshot.get("repositories", [])),
                               "truncated": snapshot.get("truncated", False),
                               "incomplete_results": snapshot.get("incomplete_results", False)})
@@ -233,7 +264,8 @@ def documents(config):
         snapshot = cached(config, item["id"])
         # Curated web notes cite the reviewed source, not an unrelated cache or
         # the wiki revision. Legacy references may still have no pinned revision.
-        revision = (item.get("reviewed_revision") if item["kind"] == "web-reference"
+        revision = (snapshot.get("revision") if snapshot.get("package_id")
+                    else item.get("reviewed_revision") if item["kind"] == "web-reference"
                     else snapshot.get("revision"))
         retrieved = snapshot.get("retrieved_at")
         meta = snapshot.get("metadata", {})
@@ -241,10 +273,12 @@ def documents(config):
         body += f"\nSource kind: {item['kind']}\nOrigin: {item.get('origin', 'local manifest')}\n"
         if item["kind"] == "web-reference":
             body += f"Reviewed: {item['reviewed_at']}\nCoverage: {item['coverage_note']}\n"
-            if revision:
+            if revision and item.get("reviewed_source_url"):
                 body += f"Reviewed upstream revision: {revision}\nReviewed source: {item['reviewed_source_url']}\n"
         if snapshot:
             body += f"Retrieved: {retrieved}\nRevision: {revision or 'discovery snapshot; no single commit'}\n"
+        if snapshot.get("coverage"):
+            body += "\nDocumentation coverage:\n" + json.dumps(snapshot["coverage"], ensure_ascii=False, indent=2) + "\n"
         if meta:
             body += "\nRepository metadata:\n" + json.dumps(meta, indent=2, ensure_ascii=False) + "\n"
         for path in item.get("entry_points", []):
@@ -272,7 +306,9 @@ def documents(config):
                                  if item["kind"] == "web-reference" else summary_url)
         result.append(summary)
         for doc in snapshot.get("documents", []):
-            result.append(document("source:" + item["id"] + "/" + doc["path"],
-                                   item["name"] + " / " + doc["path"], doc["body"], doc["url"],
-                                   "package-document" if snapshot.get("package_id") else "repository-document"))
+            entry = document("source:" + item["id"] + "/" + doc["path"],
+                             item["name"] + " / " + doc["path"], doc["body"], doc["url"],
+                             "package-document" if snapshot.get("package_id") else "repository-document")
+            entry["aliases"] = doc.get("aliases", [])
+            result.append(entry)
     return result

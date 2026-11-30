@@ -7,7 +7,7 @@ import sqlite3
 import subprocess
 import threading
 from collections import Counter
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlsplit
@@ -59,6 +59,10 @@ def links(body: str, base: str):
     markdown_spans = []
     for m in re.finditer(r"!?\[([^\]\n]*)\]\(([^\n]*?)\)(?=\s|\{|$|[.,:;])", body):
         target = re.sub(r'\s+"[^"\n]*"$', "", m.group(2)).strip(" <>")
+        # Parenthetical prose can make the destination matcher consume an extra
+        # closing parenthesis. Keep parentheses that belong to a balanced URL.
+        while target.endswith(")") and target.count(")") > target.count("("):
+            target = target[:-1]
         found.append((m.group(1), target, m.start()))
         markdown_spans.append(m.span())
     for m in re.finditer(r'https?://[^\s<>"\[\]{}|]+', body):
@@ -124,7 +128,9 @@ def rebuild(config) -> dict:
     documents.extend(additional_documents(config))
     config.data.mkdir(parents=True, exist_ok=True)
     # Transactional rebuild retains the previous usable index if parsing/insertion fails.
-    with sqlite3.connect(config.db, timeout=60) as db:
+    # The transaction context commits/rolls back but does not close SQLite.
+    # Close explicitly so a later failure can restore the file on Windows.
+    with closing(sqlite3.connect(config.db, timeout=60)) as db, db:
         db.execute("PRAGMA journal_mode=DELETE")
         db.execute("BEGIN IMMEDIATE")
         for table in ["pages", "chunks", "links", "metadata"]:

@@ -2,6 +2,13 @@
 
 # Additional MGSV resources
 
+## November 30, 2026 additions
+
+Added `repo:wannabecoderluc/foxre-wiki` with full bounded documentation-tree discovery and redirect aliases. The reviewed October 28 snapshot had 55 documentation pages plus README and 13 redirects. Current inventory reports the actual revision and coverage after refresh. Read [FoxRE integration](docs/FOXRE-INTEGRATION.md).
+
+Added `foxbrowser` as a credited manual-tool reference and `imb-motherbase-research` as a pinned owned-research summary. Neither entry adds an executable adapter. The existing animation-guide references are preserved. Counts in the historical snapshot below precede these additions.
+
+
 ## 15 October 2026 animation addition
 
 The historical counts below precede two new reviewed web references: `choc-adding-player-motions` and `bobdoleowndu-bossquiet2-layers-notes`. They provide concise authored summaries and pinned source citations, with separate choc/chocmake and BobDoleOwndU credits. Search or fetch `resource:<id>` after rebuilding the index. See [the animation reference note](docs/ANIMATION-REFERENCE.md). No full guide or 122-entry description list is mirrored, and no native behavior is established by indexing them.

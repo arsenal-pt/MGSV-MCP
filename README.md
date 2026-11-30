@@ -8,6 +8,12 @@
 
 **Active development:** Contributions are appreciated, especially reviews of the Python/MCP implementation, path and XML safety, converter round trips, portability, tool compatibility and source attribution. Please build on this official repository through issues and pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
+## November 2026 update
+
+Version **0.3.3** adds the public FoxRE documentation library with bounded, commit-pinned discovery, canonical page aliases and refresh rollback checks. It also adds credited FoxBrowser reference lookup and a Mother Base training/navigation workflow based on the owned WIP research.
+
+Start research with the MGSV Modding Wiki, FoxRE and relevant supplied sources. Read [FoxRE integration and its limits](docs/FOXRE-INTEGRATION.md) and [Mother Base research](docs/MOTHER-BASE-RESEARCH.md). FoxBrowser is obtained separately from its publisher. This update retains the existing 25 MCP tools and 20 converter adapters.
+
 ## What it does
 
 - Searches the MGSV Modding Wiki, virtual entity references and selected additional documentation, with source links and revision metadata.

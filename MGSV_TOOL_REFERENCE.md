@@ -397,3 +397,16 @@ Each catalog ID appears once below. Repository rows may duplicate a named tool o
 - The inventory describes the catalog snapshot, not every link in every external website. `external_resources` can discover additional URLs referenced by the indexed corpus.
 
 This reference does not change the MCP configuration, installed applications, game files or save files.
+
+
+## November 30, 2026 source additions
+
+The historical catalog above retains its original audit scope. New setup also provides these entries through the additional-source manifest. Current generated totals depend on the synchronized upstream snapshots.
+
+| Stable source ID | Purpose | Author or evidence |
+| --- | --- | --- |
+| `repo:wannabecoderluc/foxre-wiki` | Commit-pinned public Fox Engine documentation with bounded discovery and aliases | [WannabeCoderLuc / Luc and contributors](https://github.com/WannabeCoderLuc/foxre-wiki/tree/f14a8a1575671e483d66a613b9a8d2c2c42d3d72) |
+| `foxbrowser` | Manual archive/model/animation inspection reference | [HeyImBlue5909](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531) |
+| `imb-motherbase-research` | Pinned CQC, physical return and stock-NAV2 planner lessons | [Owned WIP research](https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip) |
+
+These entries add research/manual references. The existing 20 converter adapters are unchanged. See [FoxRE integration](docs/FOXRE-INTEGRATION.md) and [Mother Base research](docs/MOTHER-BASE-RESEARCH.md).
