@@ -553,7 +553,7 @@
       "license_note": "No license file found in the reviewed repository; do not infer redistribution permission.",
       "reviewed_revision": "e889474b7aa80a2dacc08e2cca6a997baad2f013",
       "reviewed_source_url": "https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/README.md",
-      "summary": "Publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.",
+      "summary": "Fox_Parser, also known as Fox Parser or FoxParser, is the publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.",
       "documents": [
         "MgsvModBldr.Tools.App/MgsvModBldr.Tools.App.csproj",
         "HANDOFF_GZ_ANIM.md",
@@ -588,7 +588,8 @@
       ],
       "authors": [
         "captainzero93 (GitHub publisher and MIT copyright)",
-        "ChoomRaider (official Nexus listing display author; identity equivalence unverified)",
+        "Choom Raider (Nexus creator display name)",
+        "ChoomRaider (Nexus uploader)",
         "ClearEdge (device/adapter VRAM method)",
         "Infinite Heaven and MGSV_HookSample contributors",
         "TsudaKageyu / MinHook"
@@ -611,7 +612,7 @@
       ],
       "limitations": [
         "No plugin installation, runtime patching or local performance/compatibility test.",
-        "GitHub captainzero93 and Nexus ChoomRaider roles are credited without claiming they are the same person."
+        "GitHub captainzero93, Nexus creator display name Choom Raider and uploader handle ChoomRaider are credited as separate roles; no cross-service identity equivalence is asserted."
       ]
     },
     {

@@ -18,8 +18,8 @@
     },
     {
       "path": "ADDITIONAL_RESOURCES.md",
-      "bytes": 84634,
-      "sha256": "e81125d368df1cb07b74139da3076aabf1148194116502cdc288d2921d36a11b"
+      "bytes": 84692,
+      "sha256": "2b367a7cd23be9d33731e774f5a965d93e8eb44ee11a71e3c7087753b90671c7"
     },
     {
       "path": "CHANGELOG.md",
@@ -38,8 +38,8 @@
     },
     {
       "path": "CREDITS.md",
-      "bytes": 22471,
-      "sha256": "c8cfcc8afa8188e364c70c1cff9611abef4108919c636cdfe74342a20b070923"
+      "bytes": 22486,
+      "sha256": "347bc7cbeec44883e6fc018a9df7ea746ea4763f4de8acf615c95053b3311b1e"
     },
     {
       "path": "INSTALL.md",
@@ -88,8 +88,8 @@
     },
     {
       "path": "additional-resources.json",
-      "bytes": 67307,
-      "sha256": "434fb3b53f9de99c7729f424e33e99182cf824a5fa7f69c1556a48dcf0018a56"
+      "bytes": 67434,
+      "sha256": "bd3362aee41f6dc5fa77016891fe1ea6ea47718739aac80d5ba65fe42a0450f1"
     },
     {
       "path": "config.example.json",
@@ -103,8 +103,8 @@
     },
     {
       "path": "docs/COMMUNITY-UPDATE-20261201.md",
-      "bytes": 17308,
-      "sha256": "173af5b0d377d533598da2322c5ba959d853c6649a0b550cf7bf095a4fcbf20f"
+      "bytes": 17353,
+      "sha256": "92ef026a95771e6ac28e9a65a6bbfd4346031e7c67da78d9c2e924488919813d"
     },
     {
       "path": "docs/FOXRE-INTEGRATION.md",
@@ -308,8 +308,8 @@
     },
     {
       "path": "tool-profiles.json",
-      "bytes": 23060,
-      "sha256": "e4ff87b958fe7d081bde71037b02f30c12d13529221f5f499db50815b38e8dc3"
+      "bytes": 23132,
+      "sha256": "fe641974c789f656523e9536139656e5347ac459f9c3cc507670bc68f1c08318"
     },
     {
       "path": "tool-releases.json",

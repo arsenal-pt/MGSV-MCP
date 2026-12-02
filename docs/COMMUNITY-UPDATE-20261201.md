@@ -11,7 +11,7 @@ MGSV MCP 0.3.4 builds on the curated 0.3.3 source. New references improve retrie
 
 ### Fox_Parser format toolkit
 
-Publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.
+Fox_Parser, also known as Fox Parser or FoxParser, is the publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.
 
 Creators/contributors: captainzero93 (publisher); upstream Fox_Parser contributors. No license file found in the reviewed repository; do not infer redistribution permission.
 
@@ -21,7 +21,7 @@ Creators/contributors: captainzero93 (publisher); upstream Fox_Parser contributo
 
 Runtime Infinite Heaven plugin for Steam TPP 1.0.15.4 EN. Publisher describes reading VRAM from the game's D3D11 device, streamer reconfiguration, cap/degrade patches, texture-upgrade changes and a small-pool fallback. Its documented ceiling is 4095 MB and the 4880-texture handle limit remains. Build/timestamp/original-byte checks are documented guards, not our local safety or performance proof. This is an in-game plugin, not a texture container converter.
 
-Creators/contributors: captainzero93 (GitHub publisher and MIT copyright); ChoomRaider (official Nexus listing display author; identity equivalence unverified); ClearEdge (device/adapter VRAM method); Infinite Heaven and MGSV_HookSample contributors; TsudaKageyu / MinHook. MIT at the reviewed commit; underlying game assets remain separately governed.
+Creators/contributors: captainzero93 (GitHub publisher and MIT copyright); Choom Raider (Nexus creator display name); ChoomRaider (Nexus uploader); ClearEdge (device/adapter VRAM method); Infinite Heaven and MGSV_HookSample contributors; TsudaKageyu / MinHook. MIT at the reviewed commit; underlying game assets remain separately governed.
 
 [Reviewed source](https://github.com/captainzero93/MGSV-TextureStreamerFixes/blob/9d27b597affe7fceb4066f09ea3e150621d480c9/README.md) (`9d27b597affe7fceb4066f09ea3e150621d480c9`). [Related evidence](https://www.nexusmods.com/metalgearsolidvtpp/mods/2622).
 

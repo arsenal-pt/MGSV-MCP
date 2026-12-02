@@ -420,7 +420,7 @@ Coverage: `cached-upstream`. Retrieved: `2026-10-11T20:08:29.360393+00:00`. Revi
 
 ID: `repo:captainzero93/fox_parser` · [Source](https://github.com/captainzero93/Fox_Parser)
 
-Publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.
+Fox_Parser, also known as Fox Parser or FoxParser, is the publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.
 
 Origin: community-update-2026-12-01. Cached documents: 8. Discovered repositories: 0.
 Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:04.400884+00:00`. Revision (commit or package hash): `e889474b7aa80a2dacc08e2cca6a997baad2f013`.
