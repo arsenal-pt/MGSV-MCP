@@ -1,7 +1,7 @@
 {
   "project": "MGSV MCP",
-  "version": "0.3.3",
-  "date": "2026-11-30",
+  "version": "0.3.4",
+  "date": "2026-12-01",
   "license": "GPL-3.0-only for eligible original code/docs; upstream terms preserved",
   "excluded": [
     "local config/client registration",
@@ -18,13 +18,13 @@
     },
     {
       "path": "ADDITIONAL_RESOURCES.md",
-      "bytes": 37935,
-      "sha256": "34c50fdfdf7c3cc4260863b4daeb8f0ea11af1da89f32c7b6ec2555aebca941b"
+      "bytes": 84634,
+      "sha256": "e81125d368df1cb07b74139da3076aabf1148194116502cdc288d2921d36a11b"
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 2758,
-      "sha256": "42533b1010b8f2eacd455bc77aa518cfb86e98f7ac3182072075bf49ac4a482a"
+      "bytes": 3388,
+      "sha256": "31c406fa8986c9979458676eadbd081dff6d024f224c2a6015275f2e289bfea9"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -38,8 +38,8 @@
     },
     {
       "path": "CREDITS.md",
-      "bytes": 16920,
-      "sha256": "bddedd0b1bad8c3306b98d9db099ffae6f37193d799412618a4fa879f23601e6"
+      "bytes": 22471,
+      "sha256": "c8cfcc8afa8188e364c70c1cff9611abef4108919c636cdfe74342a20b070923"
     },
     {
       "path": "INSTALL.md",
@@ -63,8 +63,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10714,
-      "sha256": "6d73a52ad34c80dd4859c2f1f467172851bcb65b5c996337eb0e92dc449cd434"
+      "bytes": 11536,
+      "sha256": "1b218407c0a54c8b2f3b536a8d84bf4009f64adc1b22fb88763808a0072a795b"
     },
     {
       "path": "ROADMAP.md",
@@ -73,8 +73,8 @@
     },
     {
       "path": "TOOL_CATALOG.md",
-      "bytes": 42513,
-      "sha256": "ae406c96fdd7696c095c538bf8d4e46861ce4dfa4b3253c9d4bb711466ed9858"
+      "bytes": 45190,
+      "sha256": "98ba7a5f91f06bc57036919eefea6b6b33224b854fb502b6c834a46e19e66680"
     },
     {
       "path": "TOOL_COVERAGE.md",
@@ -84,12 +84,12 @@
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "a0dc8325e2fbe558e09bf7d61260ca378151b0a3f875dd8b46ecd3693e34c10b"
+      "sha256": "027a61167f091a427fa7844dcac0c5141bafbcbdcadc7e04a93578147ab956f2"
     },
     {
       "path": "additional-resources.json",
-      "bytes": 36115,
-      "sha256": "040f1c1e60a14d31550ca886be2495d420c52b524e696e6bfe7850066c2b02f0"
+      "bytes": 67307,
+      "sha256": "434fb3b53f9de99c7729f424e33e99182cf824a5fa7f69c1556a48dcf0018a56"
     },
     {
       "path": "config.example.json",
@@ -102,9 +102,14 @@
       "sha256": "d4925e19a173bb80ab555f90304908a895cf29b4b6925fd3fe0fca1efe8a08b5"
     },
     {
+      "path": "docs/COMMUNITY-UPDATE-20261201.md",
+      "bytes": 17308,
+      "sha256": "173af5b0d377d533598da2322c5ba959d853c6649a0b550cf7bf095a4fcbf20f"
+    },
+    {
       "path": "docs/FOXRE-INTEGRATION.md",
-      "bytes": 3262,
-      "sha256": "e930f2b3f4cd3341893137ebb668a91f8a5b678df2bce8969495a8e04bb38368"
+      "bytes": 3746,
+      "sha256": "ab77328ed702287215369b27d8d6422d572b62d5fd32e0e0a1ce870891918353"
     },
     {
       "path": "docs/MOTHER-BASE-RESEARCH.md",
@@ -128,8 +133,8 @@
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 3071,
-      "sha256": "759b5228433ccba615dad4589a59cca036452bbcb4b6353f183a32e4fcbf4a04"
+      "bytes": 6015,
+      "sha256": "9d5106ecfb056d342a9491e030c1229008ae71d0e3527a2cd98d3445268977f7"
     },
     {
       "path": "docs/tool-attribution.json",
@@ -144,7 +149,7 @@
     {
       "path": "pyproject.toml",
       "bytes": 516,
-      "sha256": "278e87ec6f643322b828569766e04d2f0ed4bdfb2d6dca2f900d0684ba23783b"
+      "sha256": "6b825a17c7abcd7de037f245da9f75a4eb7c9aa43fe37bc3c660445555513bdf"
     },
     {
       "path": "requirements.lock",
@@ -165,6 +170,11 @@
       "path": "scripts/install_tools.py",
       "bytes": 2759,
       "sha256": "7e1885948a2d0f0adbac8e8b4142f91b9c0f5f0c7d71454635131ff2f8ed7053"
+    },
+    {
+      "path": "scripts/verify_community.py",
+      "bytes": 5412,
+      "sha256": "7b5aa82febff6273fdd8ff4a94174d91e453f952eb417cd2056037fffd77d4e2"
     },
     {
       "path": "scripts/verify_live.py",
@@ -204,12 +214,12 @@
     {
       "path": "src/mgsv_mcp/__init__.py",
       "bytes": 74,
-      "sha256": "aef1882e26a0ecc46eccdd9f919c75b49637873ae6c66ab69c22ff30e9706a04"
+      "sha256": "f9f7be9d14bed8961e359310a62616a81ef2de6ab28a1570e2be9b0092be1a59"
     },
     {
       "path": "src/mgsv_mcp/catalog.py",
-      "bytes": 14232,
-      "sha256": "94162fb04786a75b2bfd2f8fa9398688f25108b2e3160906f8e1483aa4a9c750"
+      "bytes": 15721,
+      "sha256": "3298ff2fd6b42137d113dc22dfded8dff853c6096991c0c1816d95bdad074bee"
     },
     {
       "path": "src/mgsv_mcp/config.py",
@@ -218,8 +228,8 @@
     },
     {
       "path": "src/mgsv_mcp/knowledge.py",
-      "bytes": 16755,
-      "sha256": "9747c48446fb9353444ef997b0355a8a01e8aa5dd366835135ad05db46697a01"
+      "bytes": 16763,
+      "sha256": "c4f64ff6766056c40a2f4e26474c721faada271ceb12bd83b49373ccc1973b4f"
     },
     {
       "path": "src/mgsv_mcp/remote.py",
@@ -234,12 +244,12 @@
     {
       "path": "src/mgsv_mcp/server.py",
       "bytes": 12796,
-      "sha256": "09b9e872c1ad5556043cdeb6769a65fa55b77ca42ff67a0b17f61c3228343cc7"
+      "sha256": "a09972ef4aeed2549ea6d1cfcb59be49db2c83d2e61b1cd3bca32727d9459306"
     },
     {
       "path": "src/mgsv_mcp/supplements.py",
-      "bytes": 16956,
-      "sha256": "1b720af29e4cec1897dcc9040396a6bb907a088b08682a500dd1f604175e5a43"
+      "bytes": 17544,
+      "sha256": "b4b6b1e375645a6b12e5c245c6af5d60145a042f89d423289c6e93e89a31c098"
     },
     {
       "path": "src/mgsv_mcp/workbench.py",
@@ -257,6 +267,11 @@
       "sha256": "f2ad7c321ea9fcc9791148d81d4491e2498208a728ca4e5cb79cc4888a4ac443"
     },
     {
+      "path": "tests/test_community_sources.py",
+      "bytes": 7437,
+      "sha256": "36a7c79f1ec65c02adf003adc56639ce1faf7c19d7eb7941c5bcd59cd333abfb"
+    },
+    {
       "path": "tests/test_knowledge.py",
       "bytes": 3147,
       "sha256": "00fbefc945c96b38c9690b386db9081d4dd21d83ef53c34cce40b815ec391ec8"
@@ -269,7 +284,7 @@
     {
       "path": "tests/test_repository_documents.py",
       "bytes": 12173,
-      "sha256": "df6e51cfdd144a41f8a90e3b1b1a53113fc4d21f010f8be54a977038bf4b4f88"
+      "sha256": "4b7a803fe528d449c121aeaaa840df65f8332f503c270e1511471afc3bfb88b1"
     },
     {
       "path": "tests/test_research_updates.py",
@@ -293,14 +308,13 @@
     },
     {
       "path": "tool-profiles.json",
-      "bytes": 9426,
-      "sha256": "ccb617c6102b29d6dbdbdb9f3b5b68c715fbdca38c40c68ec1f71c92100b9512"
+      "bytes": 23060,
+      "sha256": "e4ff87b958fe7d081bde71037b02f30c12d13529221f5f499db50815b38e8dc3"
     },
     {
       "path": "tool-releases.json",
       "bytes": 5919,
       "sha256": "24d7c279da85379f580d55f5152c73d76c9ea6ddd1d2ca9006f08b50383a0946"
     }
-  ],
-  "revision_note": "Reviewed animation references/workflow and source-specific provenance after v0.3.2; frozen version/tag unchanged."
+  ]
 }

@@ -271,6 +271,16 @@ def documents(config):
         meta = snapshot.get("metadata", {})
         body = f"# {item['name']}\n\n{item['summary']}\n\nSource: {item['url']}\n"
         body += f"\nSource kind: {item['kind']}\nOrigin: {item.get('origin', 'local manifest')}\n"
+        for author in item.get("authors", []):
+            body += f"\nCreator/contributor: {author}\n"
+        if item.get("license_note"):
+            body += f"\nLicense note: {item['license_note']}\n"
+        for key in ["requirements", "limitations"]:
+            for value in item.get(key, []):
+                body += f"\n{key.title()}: {value}\n"
+        if item["kind"] == "repository" and item.get("reviewed_revision"):
+            body += f"\nCurated review revision: {item['reviewed_revision']}\n"
+            body += f"Curated review source: {item['reviewed_source_url']}\n"
         if item["kind"] == "web-reference":
             body += f"Reviewed: {item['reviewed_at']}\nCoverage: {item['coverage_note']}\n"
             if revision and item.get("reviewed_source_url"):

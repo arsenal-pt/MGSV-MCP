@@ -160,8 +160,8 @@ def test_foxre_registry_keeps_current_full_doc_list_for_older_connected_servers(
     from pathlib import Path
     manifest = json.loads((Path(__file__).resolve().parents[1] / "additional-resources.json").read_text())
     fox = next(s for s in manifest["sources"] if s["id"] == "repo:wannabecoderluc/foxre-wiki")
-    assert len(fox["documents"]) == 55
-    assert len(set(fox["documents"])) == 55
+    assert len(fox["documents"]) == 82
+    assert len(set(fox["documents"])) == 82
     assert all(p.startswith("docs/") and p.endswith(".md") for p in fox["documents"])
     assert fox["document_discovery"]["include_redirects"] is True
 

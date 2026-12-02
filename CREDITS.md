@@ -89,3 +89,32 @@ Please retain upstream copyright/license notices and project credits when contri
 **HeyImBlue5909** created [FoxBrowser](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531). The MCP includes an authored reference and publisher links. Its application and exported content are not redistributed.
 
 The [Mother Base research note](docs/MOTHER-BASE-RESEARCH.md) credits the Infinite Heaven source, original MGSV authors and separately maintained Immersive Mother Base project. The historical 211-entry attribution index above retains its original audit scope. These newer entries are additional credits.
+
+
+## Community reference review - 2026-12-01
+
+This additive review preserves the historical 211-entry attribution snapshot above. These references credit published source and methods; no new third-party executable or game asset is bundled. License observations apply to the reviewed commits. [Coverage and limitations](docs/COMMUNITY-UPDATE-20261201.md).
+
+| Source | Creator / contributor roles | License observation |
+|---|---|---|
+| [Fox_Parser format toolkit](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/README.md) | captainzero93 (publisher); upstream Fox_Parser contributors | No license file found in the reviewed repository; do not infer redistribution permission. |
+| [MGSV TextureStreamerFixes](https://github.com/captainzero93/MGSV-TextureStreamerFixes/blob/9d27b597affe7fceb4066f09ea3e150621d480c9/README.md) | captainzero93 (GitHub publisher and MIT copyright); ChoomRaider (official Nexus listing display author; identity equivalence unverified); ClearEdge (device/adapter VRAM method); Infinite Heaven and MGSV_HookSample contributors; TsudaKageyu / MinHook | MIT at the reviewed commit; underlying game assets remain separately governed. |
+| [Obj2Nav2 NAV2 authoring utility](https://github.com/oldbanana12/Obj2Nav2/blob/ecad569749ed673fc6de711187da8a2a8388d29a/README.md) | oldbanana12 / OldBanana12 | No license file found in the reviewed repository. |
+| [Nav2Parser (OldBanana12 fork)](https://github.com/oldbanana12/Nav2Parser/blob/e90a3e9d218a04fb04ad5c0a52effc584aa38987/README.md) | oldbanana12 / OldBanana12; BobDoleOwndU (explicit original project credit) | No license file found in the reviewed fork. |
+| [NAV2 format notes and 010 Editor template](https://github.com/oldbanana12/Nav2/blob/c97659afd9aaf5d9d33353fa9c3afa4f58e45497/README.md) | oldbanana12 / OldBanana12 | No license file found in the reviewed repository. |
+| [nav2_blender visualization add-on](https://github.com/kapuragu/nav2_blender/blob/b9b9f96aab9a65f32ba339b21b6d451ed0add8f3/README.md) | JinMar (original add-on, README); kapuragu (maintainer and MIT copyright); OldBanana12, sai, Bob and other credited format contributors | MIT at the reviewed commit. |
+| [GeomsParser geometry inspector](https://github.com/oldbanana12/GeomsParser/blob/e83fd086affe552b120b32f83e2c0b46ed2fdea0/README.md) | oldbanana12 / OldBanana12 | MIT at the reviewed commit. |
+| [RouteSetTool FRT source reference](https://github.com/kapuragu/RouteSetTool/blob/dd0cf37d7a05584a537d6e5c3eb711d6183b646d/README.md) | kapuragu; youarebritish (FoxKit Route Builder and FoxLib credit) | MIT at the reviewed commit. |
+| [TrapTool publisher source](https://github.com/kapuragu/TrapTool/blob/db64e59e41c96f4c91b4f44654f41acb71dc29b8/README.md) | kapuragu; youarebritish (LbaTool source credit) | MIT at the reviewed commit. |
+| [TcvpTool publisher source](https://github.com/kapuragu/TcvpTool/blob/6e3c961f838cbc117dca17e17783337d922a753f/README.md) | kapuragu; youarebritish (LbaTool source and help credit) | MIT at the reviewed commit. |
+| [TwpfXmlTool weather parameter utility](https://github.com/kapuragu/TwpfXmlTool/blob/f15c365a2ae2169003a0effe30c7b5540a1a3113/README.md) | kapuragu | MIT at the reviewed commit. |
+| [GrxArrayTool publisher source](https://github.com/kapuragu/GrxArrayTool/blob/3c5008c827b84d54cec882571770fea430ff9269/README.md) | kapuragu; youarebritish (LbaTool source and help credit) | MIT at the reviewed commit. |
+| [LpshTool experimental lighting research](https://github.com/kapuragu/LpshTool/blob/e235a9943f61ae303f3131a599d27bcc7da167fc/README.md) | kapuragu | MIT at the reviewed commit. |
+| [V Framework publisher source](https://github.com/Yazed0071/V_Framework/blob/2df0ae5457c467eeeb44691dcb1b617c9788c759/README.md) | Yazed0071; MinHook contributors; Lua 5.1 contributors | MIT at the reviewed commit. |
+| [fntTool glyph/atlas source reference](https://github.com/Yazed0071/fntTool/blob/d09479b8bb151c3a4e0b81e1e87ecf714604347a/README.md) | Yazed0071 | Apache-2.0 at the reviewed commit. |
+| [FoxEngine.TranslationTool maintained fork](https://github.com/kapuragu/FoxEngine.TranslationTool/blob/fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2/README.md) | kapuragu (fork maintainer); TinManTex (fork parent); Atvaark (original source); Joey (sorting research credit) | MIT at the reviewed commit. |
+| [Desert Base custom-map reference](https://www.nexusmods.com/metalgearsolidvtpp/mods/1237?tab=description) | Ventos (creator); laranjinho (uploader); JimLafleur (models/textures); CapLag (tools/research); Joey, Sai, TinManTex, JinMar and Modders' Heaven (publisher credits) | Per-item publisher terms; underlying game assets are separate. |
+| [Florest FoxKit showcase reference](https://www.nexusmods.com/metalgearsolidvtpp/mods/2151) | Ventos; JimLafleur; laranjinho (uploader); Jimlafleur89 (asset credit) | Per-item publisher terms; underlying game assets are separate. |
+| [Tower vanilla-navmesh map workflow](https://www.nexusmods.com/metalgearsolidvtpp/mods/2188) | Ventos (creator); laranjinho (uploader) | Per-item publisher terms; underlying game assets are separate. |
+
+TextureStreamerFixes credits GitHub publisher/MIT copyright captainzero93 and the official Nexus listing display author ChoomRaider as separate roles, without asserting identity equivalence. Fork/original contributors remain distinct. Caplag is credited for the wiki cassette conversion method and Wwise preset. FoxRE's evidence labels retain their source context; reconstructed-engine builds are not retail gameplay proof.

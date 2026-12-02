@@ -17,7 +17,7 @@ import yaml
 BASE = "https://mgsvmoddingwiki.github.io/"
 REPOSITORY = "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io.git"
 _sync_lock = threading.Lock()
-TEXT_ASSETS = {".lua", ".xml", ".txt", ".json", ".sh", ".config"}
+TEXT_ASSETS = {".lua", ".xml", ".txt", ".json", ".sh", ".config", ".wwu"}
 
 
 def git(repo: Path, *args: str) -> str:

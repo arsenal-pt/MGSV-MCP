@@ -35,8 +35,25 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+def community_catalog_policy(config):
+    path = config.root / "additional-resources.json"
+    data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    policy = data.get("community_catalog_policy", {})
+    if not isinstance(policy, dict):
+        raise ValueError("Community catalog policy must be an object.")
+    owners = policy.get("excluded_repository_owners", [])
+    scoped = policy.get("source_ids", [])
+    preserved = policy.get("preserved_catalog_ids", [])
+    if (not all(isinstance(values, list) for values in [owners, scoped, preserved])
+            or any(not isinstance(v, str) or not re.fullmatch(r"[A-Za-z0-9_.-]+", v) for v in owners)
+            or any(not isinstance(v, str) or not v for v in [*scoped, *preserved])):
+        raise ValueError("Invalid community catalog owners, source IDs or preserved IDs.")
+    return {v.casefold() for v in owners}, set(scoped), {v.casefold() for v in preserved}
+
+
 def build_catalog(config, documents):
     entries = {}
+    excluded_owners, filtered_sources, preserved_ids = community_catalog_policy(config)
     def add(key, name, kind, doc, urls=(), context=""):
         entry = entries.setdefault(key, {"id":key, "name":name, "kind":kind,
             "wiki_pages":[], "source_pages":[], "urls":[], "evidence":[], "integration":"documentation"})
@@ -67,7 +84,12 @@ def build_catalog(config, documents):
                     repo = "/".join(path[:2]).removesuffix(".git")
                     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
                         continue
-                    entry=add("repo:"+repo.lower(), repo, "linked-repository", doc,
+                    repo_id = "repo:" + repo.lower()
+                    if (doc.get("source_id") in filtered_sources
+                            and repo.split("/")[0].casefold() in excluded_owners
+                            and repo_id.casefold() not in preserved_ids):
+                        continue
+                    entry=add(repo_id, repo, "linked-repository", doc,
                               ["https://github.com/"+repo], link["context"])
                     entry["repository"] = repo
             elif link["external"] and link["label"] and re.search(r"tool|editor|plugin|audacity|blender|hxd|ghidra|wwise|renderdoc|download", link["label"], re.I):
@@ -101,6 +123,9 @@ def build_catalog(config, documents):
         if source["kind"] == "repository":
             entry["repository"] = source["repository"]
         entry["coverage"] = source["coverage"]
+        for key in ["authors", "license_note", "reviewed_revision", "reviewed_source_url"]:
+            if key in source:
+                entry[key] = source[key]
     profile_path = config.root / "tool-profiles.json"
     if profile_path.exists():
         for tool_id, profile in json.loads(profile_path.read_text(encoding="utf-8")).items():

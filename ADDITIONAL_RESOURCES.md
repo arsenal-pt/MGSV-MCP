@@ -1,25 +1,107 @@
-> Historical development snapshot (October 2026). Installed/downloaded and cache counts below describe that local audit, not a fresh clone. This repository includes no downloaded binaries or cached upstream content. Run `server_status` after your own setup for current state.
-
 # Additional MGSV resources
-
-## November 30, 2026 additions
-
-Added `repo:wannabecoderluc/foxre-wiki` with full bounded documentation-tree discovery and redirect aliases. The reviewed October 28 snapshot had 55 documentation pages plus README and 13 redirects. Current inventory reports the actual revision and coverage after refresh. Read [FoxRE integration](docs/FOXRE-INTEGRATION.md).
-
-Added `foxbrowser` as a credited manual-tool reference and `imb-motherbase-research` as a pinned owned-research summary. Neither entry adds an executable adapter. The existing animation-guide references are preserved. Counts in the historical snapshot below precede these additions.
-
-
-## 15 October 2026 animation addition
-
-The historical counts below precede two new reviewed web references: `choc-adding-player-motions` and `bobdoleowndu-bossquiet2-layers-notes`. They provide concise authored summaries and pinned source citations, with separate choc/chocmake and BobDoleOwndU credits. Search or fetch `resource:<id>` after rebuilding the index. See [the animation reference note](docs/ANIMATION-REFERENCE.md). No full guide or 122-entry description list is mirrored, and no native behavior is established by indexing them.
 
 The supplied repositories and tool references are preserved in `additional-resources.json`, together with reviewed publisher sources and author wikis. This file describes the locally cached snapshot; use `list_additional_sources` for current retrieval times and coverage.
 
 Search the combined corpus with `search` or `search_wiki`. Fetch a source summary using `resource:<source-id>`. `repository_source` reads any catalogued repository at a cited commit; it does not compile or run that project.
 
-The index includes 30 configured sources and 44 cached source documents. These can include repository text and documentation bundled in pinned packages. 7 web references provide reviewed descriptions and links; any bundled documents are identified by their archive hash. NucleusGameFixes has no root README; its MGSV directories are available through source browsing. Profiles and topic pages supply discovery metadata rather than full repository mirrors.
+The index includes 54 configured sources and 167 cached source documents. These can include repository text and documentation bundled in pinned packages. 14 web references provide reviewed descriptions and links; any bundled documents are identified by their archive hash. NucleusGameFixes has no root README; its MGSV directories are available through source browsing. Profiles and topic pages supply discovery metadata rather than full repository mirrors.
 
 Refresh GitHub sources with `python server.py sync-resources`, or select one source with `--source-id`. Wiki refreshes preserve these additions. Individual failures retain previous snapshots. Curated web references retain their actual review date; they are not scraped automatically. No emulator service or Unity/GUI editor is launched by indexing.
+
+## FoxRE Fox Engine reverse engineering library
+
+ID: `repo:wannabecoderluc/foxre-wiki` · [Source](https://github.com/WannabeCoderLuc/foxre-wiki)
+
+Full public FoxRE library reviewed at 6923a407ccc66237823f42f5a7b03219a93090ad: 82 documentation pages plus README and 13 redirect records. Engine, format, ModAPI/toolkit, soldier/world/navigation and private MCP 1.6.0 descriptions retain their source [V]/[I]/[B]/[D] qualifications. [B] may refer to a reconstructed build rather than retail gameplay; [D] has context-dependent design/data meanings. The private server, database, executable backend and assets are not distributed by this wiki or installed by indexing.
+
+Origin: user-request-2026-10-28. Cached documents: 83. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T01:19:24.740471+00:00`. Revision (commit or package hash): `6923a407ccc66237823f42f5a7b03219a93090ad`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/README.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/README.md`
+- [docs/engine/claims-contradictions.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/claims-contradictions.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/claims-contradictions.md`
+- [docs/engine/claims.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/claims.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/claims.md`
+- [docs/engine/core-architecture.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/core-architecture.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/core-architecture.md`
+- [docs/engine/entities.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/entities.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/entities.md`
+- [docs/engine/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/index.md`
+- [docs/engine/messages.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/messages.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/messages.md`
+- [docs/engine/mod-api.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/mod-api.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/mod-api.md`
+- [docs/engine/mod-toolkit.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/mod-toolkit.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/mod-toolkit.md`
+- [docs/engine/modules.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/modules.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/modules.md`
+- [docs/engine/native.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/native.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/native.md`
+- [docs/engine/navigation.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/navigation.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/navigation.md`
+- [docs/engine/reflection.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/reflection.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/reflection.md`
+- [docs/engine/resources.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/resources.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/resources.md`
+- [docs/engine/scheduler.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/scheduler.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/scheduler.md`
+- [docs/engine/script-host.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/script-host.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/script-host.md`
+- [docs/engine/soldier-ai.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/soldier-ai.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/soldier-ai.md`
+- [docs/engine/world.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/engine/world.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/engine/world.md`
+- [docs/explain/classes-and-entities.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/classes-and-entities.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/classes-and-entities.md`
+- [docs/explain/frame-loop.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/frame-loop.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/frame-loop.md`
+- [docs/explain/game-data.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/game-data.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/game-data.md`
+- [docs/explain/idroid.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/idroid.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/idroid.md`
+- [docs/explain/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/index.md`
+- [docs/explain/mission-load.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/mission-load.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/mission-load.md`
+- [docs/explain/mod-api.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/mod-api.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/mod-api.md`
+- [docs/explain/native-backend.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/native-backend.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/native-backend.md`
+- [docs/explain/path-finding.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/path-finding.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/path-finding.md`
+- [docs/explain/routes-and-navmeshes.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/routes-and-navmeshes.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/routes-and-navmeshes.md`
+- [docs/explain/script-blocks.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/script-blocks.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/script-blocks.md`
+- [docs/explain/script-host.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/script-host.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/script-host.md`
+- [docs/explain/soldier-ai.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/soldier-ai.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/soldier-ai.md`
+- [docs/explain/terrain-and-collision.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/terrain-and-collision.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/terrain-and-collision.md`
+- [docs/explain/verification.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/verification.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/verification.md`
+- [docs/explain/world-streaming.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/explain/world-streaming.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/explain/world-streaming.md`
+- [docs/formats/fox2.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/fox2.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/fox2.md`
+- [docs/formats/foxdata.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/foxdata.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/foxdata.md`
+- [docs/formats/fpk.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/fpk.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/fpk.md`
+- [docs/formats/frt.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/frt.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/frt.md`
+- [docs/formats/geom.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/geom.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/geom.md`
+- [docs/formats/htre.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/htre.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/htre.md`
+- [docs/formats/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/index.md`
+- [docs/formats/nav2.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/nav2.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/nav2.md`
+- [docs/formats/qar.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/formats/qar.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/formats/qar.md`
+- [docs/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/index.md`
+- [docs/library/background.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/background.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/background.md`
+- [docs/library/captures.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/captures.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/captures.md`
+- [docs/library/external.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/external.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/external.md`
+- [docs/library/fixtures.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/fixtures.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/fixtures.md`
+- [docs/library/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/index.md`
+- [docs/library/mcp-server.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/mcp-server.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/mcp-server.md`
+- [docs/library/sources.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/sources.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/sources.md`
+- [docs/library/tooling.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/tooling.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/tooling.md`
+- [docs/library/tools.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/tools.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/tools.md`
+- [docs/library/topics.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/topics.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/library/topics.md`
+- [docs/mods/add-a-package.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/add-a-package.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/add-a-package.md`
+- [docs/mods/archives-and-hashes.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/archives-and-hashes.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/archives-and-hashes.md`
+- [docs/mods/claims.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/claims.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/claims.md`
+- [docs/mods/collision-files.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/collision-files.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/collision-files.md`
+- [docs/mods/editing-datasets.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/editing-datasets.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/editing-datasets.md`
+- [docs/mods/for-modders.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/for-modders.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/for-modders.md`
+- [docs/mods/foxtrace.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/foxtrace.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/foxtrace.md`
+- [docs/mods/ground-height.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/ground-height.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/ground-height.md`
+- [docs/mods/idroid-tables.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/idroid-tables.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/idroid-tables.md`
+- [docs/mods/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/index.md`
+- [docs/mods/locators-and-blocks.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/locators-and-blocks.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/locators-and-blocks.md`
+- [docs/mods/lua-from-packages.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/lua-from-packages.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/lua-from-packages.md`
+- [docs/mods/lua-natives.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/lua-natives.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/lua-natives.md`
+- [docs/mods/messages-and-commands.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/messages-and-commands.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/messages-and-commands.md`
+- [docs/mods/mod-api.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/mod-api.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/mod-api.md`
+- [docs/mods/navigation-and-routes.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/navigation-and-routes.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/navigation-and-routes.md`
+- [docs/mods/script-blocks.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/script-blocks.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/script-blocks.md`
+- [docs/mods/soldier-ai.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/soldier-ai.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/soldier-ai.md`
+- [docs/mods/where-things-stand.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/mods/where-things-stand.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/mods/where-things-stand.md`
+- [docs/start/conventions.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/start/conventions.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/start/conventions.md`
+- [docs/start/glossary.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/start/glossary.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/start/glossary.md`
+- [docs/start/how-to-read.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/start/how-to-read.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/start/how-to-read.md`
+- [docs/start/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/start/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/start/index.md`
+- [docs/start/modder-start.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/start/modder-start.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/start/modder-start.md`
+- [docs/start/overview.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/start/overview.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/start/overview.md`
+- [docs/status/index.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/status/index.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/status/index.md`
+- [docs/status/log.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/status/log.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/status/log.md`
+- [docs/status/numbers.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/status/numbers.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/status/numbers.md`
+- [docs/status/roadmap.md](https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/status/roadmap.md) — fetch ID: `source:repo:wannabecoderluc/foxre-wiki/docs/status/roadmap.md`
 
 ## MGSV emulator (historical)
 
@@ -323,7 +405,7 @@ ID: `wiki:bobdoleowndu/fmdl-studio-v2` · [Source](https://github.com/BobDoleOwn
 Author-maintained setup and model editing/export guides. These are indexed at the wiki's own commit, separately from the Unity source repository.
 
 Origin: linked-documentation. Cached documents: 8. Discovered repositories: 0.
-Coverage: `cached-upstream`. Retrieved: `2026-10-10T19:06:08.092253+00:00`. Revision (commit or package hash): `2cdaa4eefe9b8f57357e865870d902e961fb82d9`.
+Coverage: `cached-upstream`. Retrieved: `2026-10-11T20:08:29.360393+00:00`. Revision (commit or package hash): `2cdaa4eefe9b8f57357e865870d902e961fb82d9`.
 
 - [Converting-an-Fmdl-to-COLLADA.md](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Converting-an-Fmdl-to-COLLADA/2cdaa4eefe9b8f57357e865870d902e961fb82d9) — fetch ID: `source:wiki:bobdoleowndu/fmdl-studio-v2/Converting-an-Fmdl-to-COLLADA.md`
 - [Copy-Mesh-Settings-Tool.md](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Copy-Mesh-Settings-Tool/2cdaa4eefe9b8f57357e865870d902e961fb82d9) — fetch ID: `source:wiki:bobdoleowndu/fmdl-studio-v2/Copy-Mesh-Settings-Tool.md`
@@ -333,6 +415,238 @@ Coverage: `cached-upstream`. Retrieved: `2026-10-10T19:06:08.092253+00:00`. Revi
 - [Importing-an-Fmdl.md](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Importing-an-Fmdl/2cdaa4eefe9b8f57357e865870d902e961fb82d9) — fetch ID: `source:wiki:bobdoleowndu/fmdl-studio-v2/Importing-an-Fmdl.md`
 - [Setting-up-Fmdl-Studio-v2.md](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Setting-up-Fmdl-Studio-v2/2cdaa4eefe9b8f57357e865870d902e961fb82d9) — fetch ID: `source:wiki:bobdoleowndu/fmdl-studio-v2/Setting-up-Fmdl-Studio-v2.md`
 - [Using-the-Material-Preset-Editor.md](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki/Using-the-Material-Preset-Editor/2cdaa4eefe9b8f57357e865870d902e961fb82d9) — fetch ID: `source:wiki:bobdoleowndu/fmdl-studio-v2/Using-the-Material-Preset-Editor.md`
+
+## Fox_Parser format toolkit
+
+ID: `repo:captainzero93/fox_parser` · [Source](https://github.com/captainzero93/Fox_Parser)
+
+Publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it.
+
+Origin: community-update-2026-12-01. Cached documents: 8. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:04.400884+00:00`. Revision (commit or package hash): `e889474b7aa80a2dacc08e2cca6a997baad2f013`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/README.md) — fetch ID: `source:repo:captainzero93/fox_parser/README.md`
+- [MgsvModBldr.Tools.App/MgsvModBldr.Tools.App.csproj](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/MgsvModBldr.Tools.App/MgsvModBldr.Tools.App.csproj) — fetch ID: `source:repo:captainzero93/fox_parser/MgsvModBldr.Tools.App/MgsvModBldr.Tools.App.csproj`
+- [HANDOFF_GZ_ANIM.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/HANDOFF_GZ_ANIM.md) — fetch ID: `source:repo:captainzero93/fox_parser/HANDOFF_GZ_ANIM.md`
+- [IHHOOK_TEXTURE_OVERRIDE.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/IHHOOK_TEXTURE_OVERRIDE.md) — fetch ID: `source:repo:captainzero93/fox_parser/IHHOOK_TEXTURE_OVERRIDE.md`
+- [MOG_FORMAT.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/MOG_FORMAT.md) — fetch ID: `source:repo:captainzero93/fox_parser/MOG_FORMAT.md`
+- [MOTIONPOINTS.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/MOTIONPOINTS.md) — fetch ID: `source:repo:captainzero93/fox_parser/MOTIONPOINTS.md`
+- [MTAR_FORMAT.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/MTAR_FORMAT.md) — fetch ID: `source:repo:captainzero93/fox_parser/MTAR_FORMAT.md`
+- [MgsvModBldr.Tools.Ui/FORMATS.md](https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/MgsvModBldr.Tools.Ui/FORMATS.md) — fetch ID: `source:repo:captainzero93/fox_parser/MgsvModBldr.Tools.Ui/FORMATS.md`
+
+## MGSV TextureStreamerFixes
+
+ID: `repo:captainzero93/mgsv-texturestreamerfixes` · [Source](https://github.com/captainzero93/MGSV-TextureStreamerFixes)
+
+Runtime Infinite Heaven plugin for Steam TPP 1.0.15.4 EN. Publisher describes reading VRAM from the game's D3D11 device, streamer reconfiguration, cap/degrade patches, texture-upgrade changes and a small-pool fallback. Its documented ceiling is 4095 MB and the 4880-texture handle limit remains. Build/timestamp/original-byte checks are documented guards, not our local safety or performance proof. This is an in-game plugin, not a texture container converter.
+
+Origin: community-update-2026-12-01. Cached documents: 3. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:05.070086+00:00`. Revision (commit or package hash): `9d27b597affe7fceb4066f09ea3e150621d480c9`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/captainzero93/MGSV-TextureStreamerFixes/blob/9d27b597affe7fceb4066f09ea3e150621d480c9/README.md) — fetch ID: `source:repo:captainzero93/mgsv-texturestreamerfixes/README.md`
+- [RESEARCH.md](https://github.com/captainzero93/MGSV-TextureStreamerFixes/blob/9d27b597affe7fceb4066f09ea3e150621d480c9/RESEARCH.md) — fetch ID: `source:repo:captainzero93/mgsv-texturestreamerfixes/RESEARCH.md`
+- [LICENSE](https://github.com/captainzero93/MGSV-TextureStreamerFixes/blob/9d27b597affe7fceb4066f09ea3e150621d480c9/LICENSE) — fetch ID: `source:repo:captainzero93/mgsv-texturestreamerfixes/LICENSE`
+
+## Obj2Nav2 NAV2 authoring utility
+
+ID: `repo:oldbanana12/obj2nav2` · [Source](https://github.com/oldbanana12/Obj2Nav2)
+
+Converts a Wavefront OBJ walkable surface into output.nav2. OldBanana12's documented workflow uses game scale and coordinates, triangulated simple surfaces, clearance around obstacles, Blender Z/game Y awareness and actor spawns above the mesh. GEOMS geometry can serve as a placement/boundary guide; Nav2Parser can inspect the result. Native pathing tests are still required. This is a verified public utility reference, not an identification of the unresolved Rollin tool.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:05.630703+00:00`. Revision (commit or package hash): `ecad569749ed673fc6de711187da8a2a8388d29a`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/oldbanana12/Obj2Nav2/blob/ecad569749ed673fc6de711187da8a2a8388d29a/README.md) — fetch ID: `source:repo:oldbanana12/obj2nav2/README.md`
+- [Obj2Nav2/Obj2Nav2.csproj](https://github.com/oldbanana12/Obj2Nav2/blob/ecad569749ed673fc6de711187da8a2a8388d29a/Obj2Nav2/Obj2Nav2.csproj) — fetch ID: `source:repo:oldbanana12/obj2nav2/Obj2Nav2/Obj2Nav2.csproj`
+
+## Nav2Parser (OldBanana12 fork)
+
+ID: `repo:oldbanana12/nav2parser` · [Source](https://github.com/oldbanana12/Nav2Parser)
+
+NAV2 inspector that exports mesh/graph OBJ and PNG views and offers interactive CLI inspection. The README explicitly credits the original BobDoleOwndU project. Some structures remain uncertain, and projected graph views are awkward for vertically layered maps. Inspection/export does not establish NAV2 authoring or a round-trip writer.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:06.157156+00:00`. Revision (commit or package hash): `e90a3e9d218a04fb04ad5c0a52effc584aa38987`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/oldbanana12/Nav2Parser/blob/e90a3e9d218a04fb04ad5c0a52effc584aa38987/README.md) — fetch ID: `source:repo:oldbanana12/nav2parser/README.md`
+- [Nav2Parser.csproj](https://github.com/oldbanana12/Nav2Parser/blob/e90a3e9d218a04fb04ad5c0a52effc584aa38987/Nav2Parser.csproj) — fetch ID: `source:repo:oldbanana12/nav2parser/Nav2Parser.csproj`
+
+## NAV2 format notes and 010 Editor template
+
+ID: `repo:oldbanana12/nav2` · [Source](https://github.com/oldbanana12/Nav2)
+
+Historical NAV2 format research and a 010 Editor template, linking Obj2Nav2 and Nav2Parser. Mesh groups, segments, navigation graphs and encoded coordinates are described alongside explicitly uncertain fields. Keep these historical interpretations separate from FoxRE's separately pinned evidence.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:06.705479+00:00`. Revision (commit or package hash): `c97659afd9aaf5d9d33353fa9c3afa4f58e45497`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/oldbanana12/Nav2/blob/c97659afd9aaf5d9d33353fa9c3afa4f58e45497/README.md) — fetch ID: `source:repo:oldbanana12/nav2/README.md`
+- [nav2.bt](https://github.com/oldbanana12/Nav2/blob/c97659afd9aaf5d9d33353fa9c3afa4f58e45497/nav2.bt) — fetch ID: `source:repo:oldbanana12/nav2/nav2.bt`
+
+## nav2_blender visualization add-on
+
+ID: `repo:kapuragu/nav2_blender` · [Source](https://github.com/kapuragu/nav2_blender)
+
+JinMar's Fox Engine NAV2 Blender importer as maintained by kapuragu. The README credits OldBanana12's research and the community's binary templates. Source metadata names Blender 3.3.0. The inspected import operator provides visualization geometry; an authoring exporter and compatibility with newer Blender versions are not established.
+
+Origin: community-update-2026-12-01. Cached documents: 3. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:07.339734+00:00`. Revision (commit or package hash): `b9b9f96aab9a65f32ba339b21b6d451ed0add8f3`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/nav2_blender/blob/b9b9f96aab9a65f32ba339b21b6d451ed0add8f3/README.md) — fetch ID: `source:repo:kapuragu/nav2_blender/README.md`
+- [LICENSE](https://github.com/kapuragu/nav2_blender/blob/b9b9f96aab9a65f32ba339b21b6d451ed0add8f3/LICENSE) — fetch ID: `source:repo:kapuragu/nav2_blender/LICENSE`
+- [__init__.py](https://github.com/kapuragu/nav2_blender/blob/b9b9f96aab9a65f32ba339b21b6d451ed0add8f3/__init__.py) — fetch ID: `source:repo:kapuragu/nav2_blender/__init__.py`
+
+## GeomsParser geometry inspector
+
+ID: `repo:oldbanana12/geomsparser` · [Source](https://github.com/oldbanana12/GeomsParser)
+
+OldBanana12's GEOMS inspector exports geometry to geoms.obj. The author calls it a naive parser that ignores unknown structures. Obj2Nav2 links it as an optional guide for map boundaries/collision when constructing a walkable surface; this is geometry reference, not a GEOMS writer or native collision test.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:07.826852+00:00`. Revision (commit or package hash): `e83fd086affe552b120b32f83e2c0b46ed2fdea0`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/oldbanana12/GeomsParser/blob/e83fd086affe552b120b32f83e2c0b46ed2fdea0/README.md) — fetch ID: `source:repo:oldbanana12/geomsparser/README.md`
+- [LICENSE](https://github.com/oldbanana12/GeomsParser/blob/e83fd086affe552b120b32f83e2c0b46ed2fdea0/LICENSE) — fetch ID: `source:repo:oldbanana12/geomsparser/LICENSE`
+
+## RouteSetTool FRT source reference
+
+ID: `repo:kapuragu/routesettool` · [Source](https://github.com/kapuragu/RouteSetTool)
+
+Documented FRT/XML converter with format 3 for TPP/Survive and optional format 2 for GZ. The README describes GZ event conversion, route/reference whitelisting and file combination; the reviewed v1 release notes add parameter JSON/user dictionary support. These are publisher capabilities, requiring owned-file round trips and runtime route checks before use as proof.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:08.369092+00:00`. Revision (commit or package hash): `dd0cf37d7a05584a537d6e5c3eb711d6183b646d`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/RouteSetTool/blob/dd0cf37d7a05584a537d6e5c3eb711d6183b646d/README.md) — fetch ID: `source:repo:kapuragu/routesettool/README.md`
+- [LICENSE](https://github.com/kapuragu/RouteSetTool/blob/dd0cf37d7a05584a537d6e5c3eb711d6183b646d/LICENSE) — fetch ID: `source:repo:kapuragu/routesettool/LICENSE`
+
+## TrapTool publisher source
+
+ID: `repo:kapuragu/traptool` · [Source](https://github.com/kapuragu/TrapTool)
+
+Publisher source for TRAP GeoTrap/XML conversion, based on youarebritish's LbaTool. The documented tag list retains unnamed hashes and uncertain behavior. This source reference complements the existing traptool adapter; it does not upgrade its separately recorded installed binary or add a second executable route.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:08.809801+00:00`. Revision (commit or package hash): `db64e59e41c96f4c91b4f44654f41acb71dc29b8`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/TrapTool/blob/db64e59e41c96f4c91b4f44654f41acb71dc29b8/README.md) — fetch ID: `source:repo:kapuragu/traptool/README.md`
+- [LICENSE](https://github.com/kapuragu/TrapTool/blob/db64e59e41c96f4c91b4f44654f41acb71dc29b8/LICENSE) — fetch ID: `source:repo:kapuragu/traptool/LICENSE`
+
+## TcvpTool publisher source
+
+ID: `repo:kapuragu/tcvptool` · [Source](https://github.com/kapuragu/TcvpTool)
+
+Publisher source for TppCoverPoint TCVP/XML conversion, credited to youarebritish's LbaTool. The v0.6 release distinguishes TPP short parameters from GZ byte parameters, so XML/game version matters. This source review complements the existing tcvptool adapter without changing its installed release.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:09.266511+00:00`. Revision (commit or package hash): `6e3c961f838cbc117dca17e17783337d922a753f`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/TcvpTool/blob/6e3c961f838cbc117dca17e17783337d922a753f/README.md) — fetch ID: `source:repo:kapuragu/tcvptool/README.md`
+- [LICENSE](https://github.com/kapuragu/TcvpTool/blob/6e3c961f838cbc117dca17e17783337d922a753f/LICENSE) — fetch ID: `source:repo:kapuragu/tcvptool/LICENSE`
+
+## TwpfXmlTool weather parameter utility
+
+ID: `repo:kapuragu/twpfxmltool` · [Source](https://github.com/kapuragu/TwpfXmlTool)
+
+Public TWPF Weather Parameter/XML reader and writer. Reviewed v1.1 release notes correct the swapped density_noise0_ratio and density_envelope0_add names. This supersedes historical advice that no weather writer exists; retain that earlier advice as dated history. No local conversion or weather behavior is proved by indexing the source.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:10.071302+00:00`. Revision (commit or package hash): `f15c365a2ae2169003a0effe30c7b5540a1a3113`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/TwpfXmlTool/blob/f15c365a2ae2169003a0effe30c7b5540a1a3113/README.md) — fetch ID: `source:repo:kapuragu/twpfxmltool/README.md`
+- [LICENSE](https://github.com/kapuragu/TwpfXmlTool/blob/f15c365a2ae2169003a0effe30c7b5540a1a3113/LICENSE) — fetch ID: `source:repo:kapuragu/twpfxmltool/LICENSE`
+
+## GrxArrayTool publisher source
+
+ID: `repo:kapuragu/grxarraytool` · [Source](https://github.com/kapuragu/GrxArrayTool)
+
+Publisher source for GRXLA/GRXOC light-array decompilation and compilation, based on LbaTool. The reviewed v0.2 release corrects terminology and limits multiple LightArea/IrradiationPoint structures. This reference complements the existing grxarraytool adapter without silently replacing its binary.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:10.507516+00:00`. Revision (commit or package hash): `3c5008c827b84d54cec882571770fea430ff9269`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/GrxArrayTool/blob/3c5008c827b84d54cec882571770fea430ff9269/README.md) — fetch ID: `source:repo:kapuragu/grxarraytool/README.md`
+- [LICENSE](https://github.com/kapuragu/GrxArrayTool/blob/3c5008c827b84d54cec882571770fea430ff9269/LICENSE) — fetch ID: `source:repo:kapuragu/grxarraytool/LICENSE`
+
+## LpshTool experimental lighting research
+
+ID: `repo:kapuragu/lpshtool` · [Source](https://github.com/kapuragu/LpshTool)
+
+Experimental Light Probe Spherical Harmonics tool. The README explicitly labels it experimental and no release was identified. Its exact read/write behavior and local correctness remain unverified; retain it as a research source rather than a qualified automated converter.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:11.370662+00:00`. Revision (commit or package hash): `e235a9943f61ae303f3131a599d27bcc7da167fc`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/LpshTool/blob/e235a9943f61ae303f3131a599d27bcc7da167fc/README.md) — fetch ID: `source:repo:kapuragu/lpshtool/README.md`
+- [LICENSE](https://github.com/kapuragu/LpshTool/blob/e235a9943f61ae303f3131a599d27bcc7da167fc/LICENSE) — fetch ID: `source:repo:kapuragu/lpshtool/LICENSE`
+
+## V Framework publisher source
+
+ID: `repo:yazed0071/v_framework` · [Source](https://github.com/Yazed0071/V_Framework)
+
+Publisher framework source corresponding to the expanded current wiki guides for route events, UI, buddy outfits, custom weapons and outfits. It includes build-specific native hooks and Lua support. Publisher README and current wiki installation placement differ; this entry preserves both sources rather than selecting an unverified deployment path.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:11.821023+00:00`. Revision (commit or package hash): `2df0ae5457c467eeeb44691dcb1b617c9788c759`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/Yazed0071/V_Framework/blob/2df0ae5457c467eeeb44691dcb1b617c9788c759/README.md) — fetch ID: `source:repo:yazed0071/v_framework/README.md`
+- [LICENSE](https://github.com/Yazed0071/V_Framework/blob/2df0ae5457c467eeeb44691dcb1b617c9788c759/LICENSE) — fetch ID: `source:repo:yazed0071/v_framework/LICENSE`
+
+## fntTool glyph/atlas source reference
+
+ID: `repo:yazed0071/fnttool` · [Source](https://github.com/Yazed0071/fntTool)
+
+FNT/XML glyph and atlas inspection/conversion source. This .fnt utility is distinct from the existing .ffnt adapter; neither the file format nor its executable is an alias for ffnttool.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:12.340717+00:00`. Revision (commit or package hash): `d09479b8bb151c3a4e0b81e1e87ecf714604347a`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/Yazed0071/fntTool/blob/d09479b8bb151c3a4e0b81e1e87ecf714604347a/README.md) — fetch ID: `source:repo:yazed0071/fnttool/README.md`
+- [LICENSE](https://github.com/Yazed0071/fntTool/blob/d09479b8bb151c3a4e0b81e1e87ecf714604347a/LICENSE) — fetch ID: `source:repo:yazed0071/fnttool/LICENSE`
+
+## FoxEngine.TranslationTool maintained fork
+
+ID: `repo:kapuragu/foxengine.translationtool` · [Source](https://github.com/kapuragu/FoxEngine.TranslationTool)
+
+Translation-tool fork linked by the current wiki Localization guide, with release v0.2.9 / asset v0.2.9b and credited sorting research. The README warns that missing XML values can crash repacking. Keep this latest source/documentation separate from the older pinned translation executables used by existing adapters.
+
+Origin: community-update-2026-12-01. Cached documents: 2. Discovered repositories: 0.
+Coverage: `cached-upstream`. Retrieved: `2026-12-02T00:56:12.845416+00:00`. Revision (commit or package hash): `fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2`.
+
+Upstream description: (none). Archived: None. Default branch: `None`.
+
+- [README.md](https://github.com/kapuragu/FoxEngine.TranslationTool/blob/fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2/README.md) — fetch ID: `source:repo:kapuragu/foxengine.translationtool/README.md`
+- [LICENSE](https://github.com/kapuragu/FoxEngine.TranslationTool/blob/fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2/LICENSE) — fetch ID: `source:repo:kapuragu/foxengine.translationtool/LICENSE`
 
 ## Ninja Ripper 1.7.1 (free legacy)
 
@@ -414,4 +728,81 @@ Origin: tool-audit-2026-10-10. Cached documents: 0. Discovered repositories: 0.
 Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `none`.
 
 Reviewed: 2026-10-10. Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site.
+
+## Adding Player Motions (choc / chocmake)
+
+ID: `choc-adding-player-motions` · [Source](https://chocmake.github.io/guides/mgsv-adding-player-motions/#usage)
+
+Authored summary of choc / chocmake's player-motion guide: this.packages identifies FPK load paths; this.motions identifies GANI playback paths. Runtime GANI references use a leading /Assets/ and .gani extension. Keep those separately from extensionless extraction/hash names. Motion groups organize sequences but do not prove paired contact or NPC compatibility. Infinite Heaven uses its Motions/Play motion and configurable Quick Menu; unknown321's alternative controls are a separate setup. Hold may loop a supported clip or freeze another on its last frame. MtarTool -n records an extraction's order, but even an otherwise unchanged repack can reorder entries. Keep archive hash, tool/dictionary revision, exact member path/hash and original ordinal together. Check loaded FPKs, paths/groups, dictionaries and XML/member consistency when troubleshooting; successful packing can still use alternate hashed names. These are source-documented player workflows, not new gameplay tests or an established base-versus-layer decoding contract.
+
+Origin: user-animation-reference-review-2026-10-15. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `2301912bd8694e5abd81044b0e9b15c811cb5772`.
+
+Reviewed: 2026-10-15. Primary guide/source reviewed at pinned commit; concise authored summary, no full guide mirrored. Guide last edited 2026-06-05. The guide credits animation-note contributors separately. No native player or NPC test performed; controls depend on the selected mod/configuration.
+
+## BossQuiet2_layers GANI descriptions (BobDoleOwndU)
+
+ID: `bobdoleowndu-bossquiet2-layers-notes` · [Source](https://chocmake.github.io/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt)
+
+BobDoleOwndU's description reference is credited in choc / chocmake's resource table. Its own source chain is chunk2.dat > Assets/tpp/pack/mission2/story/s10050/s10050_area.fpk > Assets/tpp/motion/mtar/bossquiet2/BossQuiet2_layers.mtar. This is a logical source-container chain, not a local installation or deployment directory. Match the exact archive/version and GANI path/hash before attaching a description to a catalogue entry. Ordinal IDs alone are insufficient. The supplied note has no archive or clip payload hashes; its filename does not establish a layer/base animation contract. The list is linked rather than copied. Current Immersive Mother Base CQC/LMG catalogue matching is recorded in that project's research; this source does not describe every animation or imply NPC compatibility.
+
+Origin: user-animation-reference-review-2026-10-15. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `2301912bd8694e5abd81044b0e9b15c811cb5772`.
+
+Reviewed: 2026-10-15. Primary note and guide attribution reviewed. Notes blob cc849df018389da78f0d5f76f224eedec174d63e; 122 path/index mappings. Directory header is evidence only for this source archive. No description-list redistribution, source extraction, binary-equivalence claim or native test.
+
+## FoxBrowser
+
+ID: `foxbrowser` · [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531)
+
+FoxBrowser is a manual Fox Engine archive and asset browser by HeyImBlue5909. The publisher lists model previews, animation playback and export. Version 9 is the reviewed local installation. Obtain it from Nexus and retain its publisher terms. The MCP supplies reference lookup only. No FoxBrowser binary, downloader, GUI automation or verified asset-conversion adapter is included. Exported model, rig, animation and game compatibility require their own review.
+
+Origin: user-tool-request-2026-11-18. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `none`.
+
+Reviewed: 2026-11-30. Publisher listing and author posts reviewed for identity, version and manual usage. The local installation receipt identifies version 9. No publisher page, binary or game asset is mirrored. Broad export claims remain publisher claims, with no new independent conversion or gameplay test.
+
+## Immersive Mother Base training, routes and planner research
+
+ID: `imb-motherbase-research` · [Source](https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip)
+
+Owned Command 1 research separates stock cutscene identities, ordinary NPC motion, physical walking returns and per-actor completion telemetry. Four tested drill classes recorded four rounds and two role cycles at each of two stations on the saved controller. Kick recovery and final visual acceptance remain open. Planner geometry projects horizontal surfaces from existing stock NAV2 exports and applies platform transforms. This does not bake new navigation data for custom floors. See the pinned WIP source and gameplay status for exact scope.
+
+Origin: owned-research-handoff-2026-11-30. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `8afd8fbde553563e26d7e704482d3c411e441f9a`.
+
+Reviewed: 2026-11-30. Authored summary of the owned, pinned public WIP source and its bounded saved gameplay evidence. Counts apply to that controller and Command 1. No game assets, raw telemetry, private archives or new gameplay results are bundled. Other platforms, kick recovery and complete visual acceptance remain separate work.
+
+## Desert Base custom-map reference
+
+ID: `web:ventos/desert-base` · [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/1237?tab=description)
+
+Ventos's unfinished FoxKit experiment reuses MGO afn0 terrain/OBR/OBRB with custom lighting and Infinite Heaven. The publisher warns that soldier route/navmesh behavior is incorrect. Broad reuse/improvement permission on that item does not grant rights to underlying game assets. Reference only; no archive mirrored or native test.
+
+Origin: community-update-2026-12-01. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `none`.
+
+Reviewed: 2026-12-01. Reviewed publisher description and credited roles; concise authored reference, not a site/archive mirror. Native behavior and asset permissions are not independently reproduced.
+
+## Florest FoxKit showcase reference
+
+ID: `web:ventos/florest` · [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2151)
+
+FoxKit showcase by Ventos and JimLafleur, uploaded by laranjinho, using Infinite Heaven, location 68/free-roam 30119. Publisher describes FMDL/GEOM/PARTS, OBR, lighting, reused NAV2/NTA/cover points, TRAP, VFX, TWPF, GPFP, FSTB and LBA. First-load crashes are a documented possibility. Restrictive per-item permission requires author approval for reupload, modification, conversion or asset use; no mod assets are mirrored.
+
+Origin: community-update-2026-12-01. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `none`.
+
+Reviewed: 2026-12-01. Reviewed publisher description and credited roles; concise authored reference, not a site/archive mirror. Native behavior and asset permissions are not independently reproduced.
+
+## Tower vanilla-navmesh map workflow
+
+ID: `web:ventos/tower` · [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2188)
+
+Ventos's Tower v1.0 (2025-03-15) describes building FoxKit terrain/models around a vanilla navmesh so soldiers can walk. It depends on Infinite Heaven and uses location 69/free-roam 30120. This is documented navmesh reuse, not a new NAV2 baker or our own pathing result. The item permits modification/added missions subject to its per-item terms and underlying asset rights; no archive or assets are mirrored.
+
+Origin: community-update-2026-12-01. Cached documents: 0. Discovered repositories: 0.
+Coverage: `curated-reference`. Retrieved: `None`. Revision (commit or package hash): `none`.
+
+Reviewed: 2026-12-01. Reviewed publisher description and credited roles; concise authored reference, not a site/archive mirror. Native behavior and asset permissions are not independently reproduced.
 

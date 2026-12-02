@@ -1,14 +1,14 @@
-> Historical development snapshot (October 2026). Installed/downloaded and cache counts below describe that local audit, not a fresh clone. This repository includes no downloaded binaries or cached upstream content. Run `server_status` after your own setup for current state.
-
 # MGSV tool and reference catalog
 
-Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` and cached additional sources. 211 entries. Only **executable-adapter** entries have callable converters.
+Snapshot exported from wiki commit `edb80ca12f98e23e3424b9254e6cd74bcd4d7a38` and cached additional sources. 229 entries. Only **executable-adapter** entries have callable converters.
 
 | ID | Name | Integration | Evidence | Publisher/source |
 |---|---|---|---|---|
 | archive-transferrer | Archive Transferrer | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Monolith/) | [Source](https://mgsvmoddingwiki.github.io/File_Monolith/) |
 | archive-unpacker | Archive Unpacker | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Monolith/) | [Source](https://mgsvmoddingwiki.github.io/File_Monolith/) |
 | autopftxstool | AutoPftxsTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/AutoPftxsTool/) | [Source](https://github.com/BobDoleOwndU/AutoPftxsTool) |
+| bobdoleowndu-bossquiet2-layers-notes | BossQuiet2_layers GANI descriptions (BobDoleOwndU) | documentation | [Reference](https://chocmake.github.io/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt) | [Source](https://chocmake.github.io/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt) |
+| choc-adding-player-motions | Adding Player Motions (choc / chocmake) | documentation | [Reference](https://chocmake.github.io/guides/mgsv-adding-player-motions/#usage) | [Source](https://chocmake.github.io/guides/mgsv-adding-player-motions/#usage) |
 | fcnptool | FcnpTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/FCNP/) | [Source](https://github.com/BobDoleOwndU/FcnpTool) |
 | ffnttool | FfntTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/FfntTool/) | [Source](https://github.com/Atvaark/FoxEngine.TranslationTool) |
 | file-monolith | File Monolith | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Monolith/) | [Source](https://github.com/Morbidslinky/FileMonolith) |
@@ -16,6 +16,7 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | filename-updater | Filename Updater | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Monolith/) | [Source](https://mgsvmoddingwiki.github.io/File_Monolith/) |
 | fmdl-studio-v2 | FMDL Studio V2 | documentation | [Reference](https://mgsvmoddingwiki.github.io/FMDL_Studio_V2/) | [Source](https://github.com/BobDoleOwndU/FMDL-Studio-v2) |
 | formatting-reference | Formatting Reference | documentation | [Reference](https://mgsvmoddingwiki.github.io/Meta/Formatting_Reference/) | [Source](https://mgsvmoddingwiki.github.io/) |
+| foxbrowser | FoxBrowser | documentation | [Reference](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531) |
 | foxkit | FoxKit | documentation | [Reference](https://mgsvmoddingwiki.github.io/FoxKit/) | [Source](https://github.com/Joey35233/FoxKit-3) |
 | foxtool | FoxTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/FoxTool/) | [Source](https://github.com/Atvaark/FoxTool) |
 | fsmtool | FsmTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/FsmTool/) | [Source](https://github.com/BobDoleOwndU/FsmTool) |
@@ -27,6 +28,7 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | gzstool-gz | GzsTool (Ground Zeroes v0.2) | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/GzsTool/) | [Source](https://github.com/Atvaark/GzsTool) |
 | ihhook | IHHook | documentation | [Reference](https://mgsvmoddingwiki.github.io/IHHook/) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/1226) |
 | imagemagick | ImageMagick | documentation | [Reference](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) | [Source](https://imagemagick.org) |
+| imb-motherbase-research | Immersive Mother Base training, routes and planner research | documentation | [Reference](https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip) | [Source](https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip) |
 | infinite-heaven | Infinite Heaven | documentation | [Reference](https://mgsvmoddingwiki.github.io/Infinite_Heaven/) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/45) |
 | langtool | LangTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/LangTool/) | [Source](https://github.com/Atvaark/FoxEngine.TranslationTool) |
 | lbatool | LbaTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/LBA/) | [Source](https://github.com/youarebritish/LbaTool) |
@@ -39,10 +41,8 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | link:download-web-archive-org | Download | documentation | [Reference](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) | [Source](https://web.archive.org/web/20130125163329/https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop) |
 | link:file-monolith-modmaker-toolset-recommended-www-nexusmods-com | File Monolith Modmaker Toolset (Recommended) | documentation | [Reference](https://mgsvmoddingwiki.github.io/Localization/) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/739) |
 | link:fmdl-studio-v2-merging-models-w-blender-www-youtube-com | Fmdl Studio v2: Merging Models w/ Blender | documentation | [Reference](https://mgsvmoddingwiki.github.io/Guides/) | [Source](https://www.youtube.com/watch?v=0Z5Pt9EkUZM) |
-| link:fpk-tool-web-archive-org | FPK Tool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://web.archive.org/web/20230517070053/https://forum.xentax.com/viewtopic.php?t=12407&start=690#p110644) |
 | link:hxd-mh-nexus-de | HxD | documentation | [Reference](https://mgsvmoddingwiki.github.io/Adding_'pack_small'_files_to_an_custom_map/) | [Source](https://mh-nexus.de/en/downloads.php?product=HxD20) |
 | link:mgsv-sound-replacement-tool-www-nexusmods-com | MGSV Sound Replacement Tool | documentation | [Reference](https://mgsvmoddingwiki.github.io/How_to_replace_sounds/) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/826) |
-| link:qar-tool-web-archive-org | QAR Tool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://web.archive.org/web/20230516145600/https://forum.xentax.com/viewtopic.php?t=12407&start=1440#p124477) |
 | link:ravioli-game-tools-www-scampers-org | Ravioli Game tools | documentation | [Reference](https://mgsvmoddingwiki.github.io/How_to_replace_sounds/) | [Source](https://www.scampers.org/steve/sms/other.htm) |
 | link:sound-replacement-tool-www-nexusmods-com | Sound Replacement Tool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/826) |
 | link:sound-swapping-and-the-wwise-format-bobdoleowndu-github-io | Sound Swapping and the Wwise Format | documentation | [Reference](https://mgsvmoddingwiki.github.io/Guides/) | [Source](https://bobdoleowndu.github.io/mgsv/documentation/soundswapping.html) |
@@ -73,6 +73,7 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | repo:alicealys/mgo3-rce | alicealys/mgo3-rce | documentation | [Reference](https://github.com/topics/mgsv) | [Source](https://github.com/alicealys/mgo3-rce) |
 | repo:alicealys/tpp-mod | alicealys/tpp-mod | documentation | [Reference](https://github.com/alicealys/tpp-server-emulator/blob/992fca953c996a193b3673e5559f7f20b4a3d7d5/docs/usage.md) | [Source](https://github.com/alicealys/tpp-mod) |
 | repo:alicealys/tpp-server-emulator | TPP server emulator | documentation | [Reference](https://github.com/unknown321/mgsv_emulator) | [Source](https://github.com/alicealys/tpp-server-emulator) |
+| repo:arsenal-pt/immersive-mother-base | arsenal-pt/immersive-mother-base | documentation | [Reference](https://chocmake.github.io/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt) | [Source](https://github.com/arsenal-pt/immersive-mother-base) |
 | repo:atom0s/steamless | atom0s/Steamless | documentation | [Reference](https://mgsvmoddingwiki.github.io/Decrypting_Ground_Zeroes_EXE/) | [Source](https://github.com/atom0s/Steamless) |
 | repo:atvaark/foxengine.translationtool | Atvaark/FoxEngine.TranslationTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/FfntTool/) | [Source](https://github.com/Atvaark/FoxEngine.TranslationTool) |
 | repo:atvaark/foxtool | Atvaark/FoxTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/Adding_'pack_small'_files_to_an_custom_map/) | [Source](https://github.com/Atvaark/FoxTool) |
@@ -90,6 +91,8 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | repo:bobdoleowndu/mtartool | BobDoleOwndU/MtarTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/MtarTool/) | [Source](https://github.com/BobDoleOwndU/MtarTool) |
 | repo:bobdoleowndu/nav2parser | BobDoleOwndU/Nav2Parser | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/BobDoleOwndU/Nav2Parser) |
 | repo:bobdoleowndu/quickhash | BobDoleOwndU/QuickHash | documentation | [Reference](https://mgsvmoddingwiki.github.io/Retexturing_the_Bionic_Arm/Path_Replacer_Script/) | [Source](https://github.com/BobDoleOwndU/QuickHash) |
+| repo:captainzero93/fox_parser | Fox_Parser format toolkit | documentation | [Reference](https://github.com/captainzero93/Fox_Parser) | [Source](https://github.com/captainzero93/Fox_Parser) |
+| repo:captainzero93/mgsv-texturestreamerfixes | MGSV TextureStreamerFixes | documentation | [Reference](https://github.com/captainzero93/MGSV-TextureStreamerFixes) | [Source](https://github.com/captainzero93/MGSV-TextureStreamerFixes) |
 | repo:chocmake/chocmake.github.io | chocmake/chocmake.github.io | documentation | [Reference](https://mgsvmoddingwiki.github.io/GANI/) | [Source](https://github.com/chocmake/chocmake.github.io) |
 | repo:chocmake/mgsv-custom-texture-path-hex-replacer | chocmake/MGSV-Custom-Texture-Path-Hex-Replacer | documentation | [Reference](https://mgsvmoddingwiki.github.io/Guides/) | [Source](https://github.com/chocmake/MGSV-Custom-Texture-Path-Hex-Replacer) |
 | repo:chocmake/mgsv-normal-map-channels-converter | MGSV Normal Map Channels Converter | documentation | [Reference](https://github.com/chocmake/MGSV-Normal-Map-Channels-Converter) | [Source](https://github.com/chocmake/MGSV-Normal-Map-Channels-Converter) |
@@ -115,27 +118,34 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | repo:josephzoeller/filemonolith | JosephZoeller/FileMonolith | documentation | [Reference](https://mgsvmoddingwiki.github.io/Unpacking_and_Organizing_Game_Files/) | [Source](https://github.com/JosephZoeller/FileMonolith) |
 | repo:josephzoeller/gzstool | JosephZoeller/GzsTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Monolith/) | [Source](https://github.com/JosephZoeller/GzsTool) |
 | repo:josephzoeller/soc | JosephZoeller/SOC | documentation | [Reference](https://mgsvmoddingwiki.github.io/Create_a_Custom_Map/) | [Source](https://github.com/JosephZoeller/SOC) |
-| repo:kapuragu/foxengine.translationtool | kapuragu/FoxEngine.TranslationTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/Localization/) | [Source](https://github.com/kapuragu/FoxEngine.TranslationTool) |
+| repo:kapuragu/foxengine.translationtool | FoxEngine.TranslationTool maintained fork | documentation | [Reference](https://mgsvmoddingwiki.github.io/Localization/) | [Source](https://github.com/kapuragu/FoxEngine.TranslationTool) |
 | repo:kapuragu/foxenginetemplates | kapuragu/FoxEngineTemplates | documentation | [Reference](https://mgsvmoddingwiki.github.io/Entity/) | [Source](https://github.com/kapuragu/FoxEngineTemplates) |
-| repo:kapuragu/grxarraytool | kapuragu/GrxArrayTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/GrxArrayTool) |
+| repo:kapuragu/grxarraytool | GrxArrayTool publisher source | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/GrxArrayTool) |
 | repo:kapuragu/infiniteheaven | kapuragu/InfiniteHeaven | documentation | [Reference](https://mgsvmoddingwiki.github.io/EquipParameters/) | [Source](https://github.com/kapuragu/InfiniteHeaven) |
+| repo:kapuragu/lpshtool | LpshTool experimental lighting research | documentation | [Reference](https://github.com/kapuragu/LpshTool) | [Source](https://github.com/kapuragu/LpshTool) |
 | repo:kapuragu/mgsv-lookup-strings | kapuragu/mgsv-lookup-strings | documentation | [Reference](https://mgsvmoddingwiki.github.io/Quark_System/) | [Source](https://github.com/kapuragu/mgsv-lookup-strings) |
+| repo:kapuragu/nav2_blender | nav2_blender visualization add-on | documentation | [Reference](https://github.com/kapuragu/nav2_blender) | [Source](https://github.com/kapuragu/nav2_blender) |
 | repo:kapuragu/rdftool | kapuragu/RdfTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/RdfTool) |
+| repo:kapuragu/routesettool | RouteSetTool FRT source reference | documentation | [Reference](https://github.com/kapuragu/RouteSetTool) | [Source](https://github.com/kapuragu/RouteSetTool) |
 | repo:kapuragu/spchtool | kapuragu/SpchTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/SpchTool) |
 | repo:kapuragu/stptool | kapuragu/StpTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/StpTool) |
-| repo:kapuragu/tcvptool | kapuragu/TcvpTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/TcvpTool) |
-| repo:kapuragu/traptool | kapuragu/TrapTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/TrapTool) |
+| repo:kapuragu/tcvptool | TcvpTool publisher source | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/TcvpTool) |
+| repo:kapuragu/traptool | TrapTool publisher source | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/kapuragu/TrapTool) |
+| repo:kapuragu/twpfxmltool | TwpfXmlTool weather parameter utility | documentation | [Reference](https://github.com/kapuragu/TwpfXmlTool) | [Source](https://github.com/kapuragu/TwpfXmlTool) |
 | repo:krovskiy/midi-to-appeal | krovskiy/midi-to-appeal | documentation | [Reference](https://github.com/topics/mgsv) | [Source](https://github.com/krovskiy/midi-to-appeal) |
 | repo:matoking/protontricks | Matoking/protontricks | documentation | [Reference](https://mgsvmoddingwiki.github.io/Ghidra_tips/) | [Source](https://github.com/Matoking/protontricks) |
 | repo:mctrollin/fox_engine_mtar_tools_blender | Fox Engine MTAR Tools for Blender | documentation | [Reference](https://mgsvmoddingwiki.github.io/GANI/) | [Source](https://github.com/mctrollin/fox_engine_mtar_tools_blender) |
-| repo:mgsvmoddingwiki/mgsvmoddingwiki.github.io | mgsvmoddingwiki/mgsvmoddingwiki.github.io | documentation | [Reference](https://mgsvmoddingwiki.github.io/Meta/Creating_Editing_Pages/) | [Source](https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io) |
+| repo:mgsvmoddingwiki/mgsvmoddingwiki.github.io | mgsvmoddingwiki/mgsvmoddingwiki.github.io | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io) |
 | repo:morbidslinky/filemonolith | File Monolith toolset | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Monolith/) | [Source](https://github.com/Morbidslinky/FileMonolith) |
 | repo:morbidslinky/soc | SideOp Companion (SOC) | documentation | [Reference](https://github.com/morbidslinky/SOC) | [Source](https://github.com/morbidslinky/SOC) |
 | repo:mxmstr/mgsv_emulator | mxmstr/mgsv_emulator | documentation | [Reference](https://github.com/unknown321/mgsv_emulator/blob/adb0f91db5077ed9ad260b288e9bc76bd3d2805d/README.md) | [Source](https://github.com/mxmstr/mgsv_emulator) |
 | repo:mxmstr/nucleusgamefixes | Nucleus Game Fixes: MGSV research | documentation | [Reference](https://github.com/unknown321/mgsv_emulator/blob/adb0f91db5077ed9ad260b288e9bc76bd3d2805d/README.md) | [Source](https://github.com/mxmstr/NucleusGameFixes) |
 | repo:nasanhak/git-tuppm-src | NasaNhak/git-tuppm-src | documentation | [Reference](https://mgsvmoddingwiki.github.io/Guides/) | [Source](https://github.com/NasaNhak/git-tuppm-src) |
 | repo:noskap/snakebitegz | noskap/SnakeBiteGZ | documentation | [Reference](https://mgsvmoddingwiki.github.io/Ground_Zeroes/) | [Source](https://github.com/noskap/SnakeBiteGZ) |
-| repo:oldbanana12/nav2 | oldbanana12/Nav2 | documentation | [Reference](https://mgsvmoddingwiki.github.io/NAV2/) | [Source](https://github.com/oldbanana12/Nav2) |
+| repo:oldbanana12/geomsparser | GeomsParser geometry inspector | documentation | [Reference](https://github.com/oldbanana12/Obj2Nav2) | [Source](https://github.com/oldbanana12/GeomsParser) |
+| repo:oldbanana12/nav2 | NAV2 format notes and 010 Editor template | documentation | [Reference](https://mgsvmoddingwiki.github.io/NAV2/) | [Source](https://github.com/oldbanana12/Nav2) |
+| repo:oldbanana12/nav2parser | Nav2Parser (OldBanana12 fork) | documentation | [Reference](https://github.com/oldbanana12/Obj2Nav2) | [Source](https://github.com/oldbanana12/Nav2Parser) |
+| repo:oldbanana12/obj2nav2 | Obj2Nav2 NAV2 authoring utility | documentation | [Reference](https://github.com/oldbanana12/Obj2Nav2) | [Source](https://github.com/oldbanana12/Obj2Nav2) |
 | repo:oneclick/rubyinstaller2 | oneclick/rubyinstaller2 | documentation | [Reference](https://mgsvmoddingwiki.github.io/Meta/Running_a_Local_Server/) | [Source](https://github.com/oneclick/rubyinstaller2) |
 | repo:paintdotnet/release | paintdotnet/release | documentation | [Reference](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) | [Source](https://github.com/paintdotnet/release) |
 | repo:pkukkapalli/emblemsnake | pkukkapalli/emblemsnake | documentation | [Reference](https://github.com/topics/mgsv) | [Source](https://github.com/pkukkapalli/emblemsnake) |
@@ -160,6 +170,7 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | repo:tinmantex/mtartool | TinManTex/MtarTool | documentation | [Reference](https://mgsvmoddingwiki.github.io/Hash_Wrangling/) | [Source](https://github.com/TinManTex/MtarTool) |
 | repo:tinmantex/snakebite | SnakeBite and MakeBite source | documentation | [Reference](https://mgsvmoddingwiki.github.io/SnakeBite_Mod_Manager/) | [Source](https://github.com/TinManTex/SnakeBite) |
 | repo:topher-au/snakebite | topher-au/SnakeBite | documentation | [Reference](https://github.com/TinManTex/SnakeBite) | [Source](https://github.com/topher-au/SnakeBite) |
+| repo:tsudakageyu/minhook | TsudaKageyu/minhook | documentation | [Reference](https://github.com/Yazed0071/V_Framework/blob/2df0ae5457c467eeeb44691dcb1b617c9788c759/README.md) | [Source](https://github.com/TsudaKageyu/minhook) |
 | repo:unknown321/datfpk | unknown321/datfpk | documentation | [Reference](https://mgsvmoddingwiki.github.io/Lang_Files/) | [Source](https://github.com/unknown321/datfpk) |
 | repo:unknown321/dynamite | unknown321/dynamite | documentation | [Reference](https://mgsvmoddingwiki.github.io/External_modding_resources/) | [Source](https://github.com/unknown321/dynamite) |
 | repo:unknown321/fuse | fuse | documentation | [Reference](https://mgsvmoddingwiki.github.io/External_modding_resources/) | [Source](https://github.com/unknown321/fuse) |
@@ -178,9 +189,11 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | repo:vgmstream/vgmstream | vgmstream/vgmstream | documentation | [Reference](https://mgsvmoddingwiki.github.io/How_To_Find_&_Change_Audio_Files/) | [Source](https://github.com/vgmstream/vgmstream) |
 | repo:vgmstream/vgmstream-releases | vgmstream/vgmstream-releases | documentation | [Reference](https://mgsvmoddingwiki.github.io/How_to_replace_sortie_prep_music_in_less_than_five_minutes/) | [Source](https://github.com/vgmstream/vgmstream-releases) |
 | repo:victordou/mgsv-cht-patch | victordou/MGSV-CHT-Patch | documentation | [Reference](https://github.com/topics/mgsv) | [Source](https://github.com/victordou/MGSV-CHT-Patch) |
+| repo:wannabecoderluc/foxre-wiki | FoxRE Fox Engine reverse engineering library | documentation | [Reference](https://github.com/WannabeCoderLuc/foxre-wiki) | [Source](https://github.com/WannabeCoderLuc/foxre-wiki) |
 | repo:wdfk-prog/mgsv-spp-soldier-progression-zeta | wdfk-prog/mgsv-spp-soldier-progression-zeta | documentation | [Reference](https://github.com/topics/mgsv) | [Source](https://github.com/wdfk-prog/mgsv-spp-soldier-progression-zeta) |
 | repo:x64dbg/x64dbg | x64dbg/x64dbg | documentation | [Reference](https://mgsvmoddingwiki.github.io/Ghidra_tips/) | [Source](https://github.com/x64dbg/x64dbg) |
-| repo:yazed0071/v_framework | Yazed0071/V_Framework | documentation | [Reference](https://mgsvmoddingwiki.github.io/Links_to_Useful_Github_Repos/) | [Source](https://github.com/Yazed0071/V_Framework) |
+| repo:yazed0071/fnttool | fntTool glyph/atlas source reference | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/Yazed0071/fntTool) |
+| repo:yazed0071/v_framework | V Framework publisher source | documentation | [Reference](https://mgsvmoddingwiki.github.io/Links_to_Useful_Github_Repos/) | [Source](https://github.com/Yazed0071/V_Framework) |
 | repo:youarebritish/foxkit | FoxKit (youarebritish) | documentation | [Reference](https://mgsvmoddingwiki.github.io/Creating_a_basic_custom_route/) | [Source](https://github.com/youarebritish/FoxKit) |
 | repo:youarebritish/foxkitprototype | youarebritish/FoxKitPrototype | documentation | [Reference](https://github.com/youarebritish) | [Source](https://github.com/youarebritish/FoxKitPrototype) |
 | repo:youarebritish/foxlib | youarebritish/FoxLib | documentation | [Reference](https://mgsvmoddingwiki.github.io/File_Formats/) | [Source](https://github.com/youarebritish/FoxLib) |
@@ -211,22 +224,12 @@ Snapshot exported from wiki commit `2326cdf753a6fcfefb1867dd66ed97a078d4d114` an
 | using-fmdl-studio-with-blender | Using FMDL Studio with Blender | documentation | [Reference](https://mgsvmoddingwiki.github.io/Using_FMDL_Studio_with_Blender/) | [Source](https://mgsvmoddingwiki.github.io/Using_FMDL_Studio_with_Blender/) |
 | v-framework | V Framework | documentation | [Reference](https://mgsvmoddingwiki.github.io/V_Framework/) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2486) |
 | vfxtool | VfxTool | executable-adapter | [Reference](https://mgsvmoddingwiki.github.io/VFX/) | [Source](https://github.com/youarebritish/VfxTool) |
+| web:ventos/desert-base | Desert Base custom-map reference | documentation | [Reference](https://www.nexusmods.com/metalgearsolidvtpp/mods/1237?tab=description) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/1237?tab=description) |
+| web:ventos/florest | Florest FoxKit showcase reference | documentation | [Reference](https://www.nexusmods.com/metalgearsolidvtpp/mods/2151) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2151) |
+| web:ventos/tower | Tower vanilla-navmesh map workflow | documentation | [Reference](https://www.nexusmods.com/metalgearsolidvtpp/mods/2188) | [Source](https://www.nexusmods.com/metalgearsolidvtpp/mods/2188) |
 | wiki:bobdoleowndu/fmdl-studio-v2 | FMDL Studio V2 author guides | documentation | [Reference](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) | [Source](https://github.com/BobDoleOwndU/FMDL-Studio-v2/wiki) |
 | wiki:morbidslinky/soc | SideOp Companion guides | documentation | [Reference](https://github.com/morbidslinky/SOC/wiki) | [Source](https://github.com/morbidslinky/SOC/wiki) |
 | working-with-dds-files | Working With DDS Files | documentation | [Reference](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) | [Source](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) |
 | wtv | WTV | documentation | [Reference](https://mgsvmoddingwiki.github.io/Working_With_DDS_Files/) | [Source](https://developer.nvidia.com/legacy-texture-tools) |
 | wwise | Wwise | documentation | [Reference](https://mgsvmoddingwiki.github.io/Wwise/) | [Source](https://mgsvmoddingwiki.github.io/Wwise/) |
 | zeta | Zeta | documentation | [Reference](https://mgsvmoddingwiki.github.io/Zeta/) | [Source](https://www.zetamgsv.com) |
-
-
-## November 30, 2026 source additions
-
-The historical catalog above retains its original audit scope. New setup also provides these entries through the additional-source manifest. Current generated totals depend on the synchronized upstream snapshots.
-
-| Stable source ID | Purpose | Author or evidence |
-| --- | --- | --- |
-| `repo:wannabecoderluc/foxre-wiki` | Commit-pinned public Fox Engine documentation with bounded discovery and aliases | [WannabeCoderLuc / Luc and contributors](https://github.com/WannabeCoderLuc/foxre-wiki/tree/f14a8a1575671e483d66a613b9a8d2c2c42d3d72) |
-| `foxbrowser` | Manual archive/model/animation inspection reference | [HeyImBlue5909](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531) |
-| `imb-motherbase-research` | Pinned CQC, physical return and stock-NAV2 planner lessons | [Owned WIP research](https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip) |
-
-These entries add research/manual references. The existing 20 converter adapters are unchanged. See [FoxRE integration](docs/FOXRE-INTEGRATION.md) and [Mother Base research](docs/MOTHER-BASE-RESEARCH.md).

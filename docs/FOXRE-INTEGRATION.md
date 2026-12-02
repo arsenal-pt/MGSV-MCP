@@ -27,3 +27,8 @@ Individual fetch errors retain the previous snapshot. A failed combined index re
 FoxRE describes another project's private engine research and MCP implementation. Indexing its public documentation supplies cited reference knowledge. Its private server, engine, knowledge databases, runtime adapters and reported tests are not installed by this update. See the [pinned MCP guide](https://github.com/WannabeCoderLuc/foxre-wiki/blob/f14a8a1575671e483d66a613b9a8d2c2c42d3d72/docs/library/mcp-server.md) and [project background](https://github.com/WannabeCoderLuc/foxre-wiki/blob/f14a8a1575671e483d66a613b9a8d2c2c42d3d72/docs/library/background.md).
 
 For every MGSV task, start with the MGSV Modding Wiki, FoxRE and relevant supplied sources. Keep upstream claims, owned build measurements, offline tests and actual gameplay results distinct. Include source revisions and the outstanding evidence question in a research handoff.
+
+
+## 2026-12-01 review
+
+The earlier import above is retained history. Current reviewed source is `6923a407ccc66237823f42f5a7b03219a93090ad`: 82 documentation pages plus README and 13 redirects. [Community update](COMMUNITY-UPDATE-20261201.md) records newer ModAPI/toolkit, soldier/world/navigation and private MCP/backend descriptions, evidence qualifiers and coverage limits. Full imported text remains private cache; no private upstream server or runtime implementation is bundled.

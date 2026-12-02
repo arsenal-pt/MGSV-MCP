@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.4 - 2026-12-01
+
+- Refresh the complete public FoxRE and official wiki documentation, including current V Framework aliases and read-only Wwise WWU preset text.
+- Add credited public navigation, format, lighting, font, framework and texture sources plus Ventos map methods; preserve all 20 converter definitions and installed versions.
+- Scope confirmed-owner exclusions to newly mined community tools, preserving prior entries, owned research and upstream text.
+- Make creator/license/requirements/limits and editorial review provenance searchable. Keep historical attribution and explicit Discord/deferred-project gaps.
+
+
 ## 0.3.3 — 2026-11-30
 
 Publish the previously local FoxRE integration with bounded commit/tree/blob checks, complete-document discovery, canonical redirect aliases, refresh rollback tests, explicit SQLite connection closing for Windows restoration, and parenthetical Markdown-link repairs. Add a shared MGSV Modding Wiki/FoxRE research baseline, credited manual FoxBrowser lookup, and a Mother Base training/navigation workflow and research handoff. Preserve prior animation references, public setup, attribution and the 25-tool/20-adapter contract. No private upstream cache, game asset, installed utility or local configuration is distributed. Existing v0.3.2 tag is retained.

@@ -349,5 +349,273 @@
     "reviewed_at": "2026-11-30",
     "version": "9",
     "distribution": "Publisher-managed Nexus download"
+  },
+  "repo:captainzero93/fox_parser": {
+    "aliases": [
+      "Fox_Parser",
+      "FoxParser",
+      "modbldr-tools"
+    ],
+    "repository": "captainzero93/Fox_Parser",
+    "capabilities": [
+      "Publisher's CLI/drag-drop format toolkit for scoped archive and texture edits. The README describes FTEX/DDS metadata sidecars, partial-mip gathering, loose high-mip indexing, header-first scans, scoped texture propagation and non-destructive dictionary merges. Credits upstream Fox_Parser, GzsTool, FtexTool, datfpk and community dictionaries. Publisher fidelity/regression assurances are source claims; this MCP has not built or executed it."
+    ],
+    "requirements": [
+      ".NET 10 source target; modbldr-tools application"
+    ],
+    "limitations": [
+      "Documentation/source integration only; no automated adapter, local build, archive round trip or gameplay proof.",
+      "Treat publisher no-corruption assurances as claims to verify on owned copies.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:captainzero93/mgsv-texturestreamerfixes": {
+    "aliases": [
+      "TextureStreamerFixes",
+      "TextureStreamer plugin"
+    ],
+    "repository": "captainzero93/MGSV-TextureStreamerFixes",
+    "capabilities": [
+      "Runtime Infinite Heaven plugin for Steam TPP 1.0.15.4 EN. Publisher describes reading VRAM from the game's D3D11 device, streamer reconfiguration, cap/degrade patches, texture-upgrade changes and a small-pool fallback. Its documented ceiling is 4095 MB and the 4880-texture handle limit remains. Build/timestamp/original-byte checks are documented guards, not our local safety or performance proof. This is an in-game plugin, not a texture container converter."
+    ],
+    "requirements": [
+      "Steam TPP 1.0.15.4 EN; Infinite Heaven; IHHook not required by publisher",
+      "Visual Studio 2022 or later, x64, for source builds"
+    ],
+    "limitations": [
+      "No plugin installation, runtime patching or local performance/compatibility test.",
+      "GitHub captainzero93 and Nexus ChoomRaider roles are credited without claiming they are the same person.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:oldbanana12/obj2nav2": {
+    "aliases": [
+      "Obj2Nav2"
+    ],
+    "repository": "oldbanana12/Obj2Nav2",
+    "capabilities": [
+      "Converts a Wavefront OBJ walkable surface into output.nav2. OldBanana12's documented workflow uses game scale and coordinates, triangulated simple surfaces, clearance around obstacles, Blender Z/game Y awareness and actor spawns above the mesh. GEOMS geometry can serve as a placement/boundary guide; Nav2Parser can inspect the result. Native pathing tests are still required. This is a verified public utility reference, not an identification of the unresolved Rollin tool."
+    ],
+    "requirements": [
+      ".NET Framework 4.7.2 source target"
+    ],
+    "limitations": [
+      "No converter execution or native pathing proof; inspect coordinate conventions and keep editable source meshes.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:oldbanana12/nav2parser": {
+    "aliases": [
+      "OldBanana12 Nav2Parser"
+    ],
+    "repository": "oldbanana12/Nav2Parser",
+    "capabilities": [
+      "NAV2 inspector that exports mesh/graph OBJ and PNG views and offers interactive CLI inspection. The README explicitly credits the original BobDoleOwndU project. Some structures remain uncertain, and projected graph views are awkward for vertically layered maps. Inspection/export does not establish NAV2 authoring or a round-trip writer."
+    ],
+    "requirements": [
+      ".NET Framework 4.7.2 source target"
+    ],
+    "limitations": [
+      "No binary downloaded/run; no authoring-exporter or local compatibility claim.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:oldbanana12/nav2": {
+    "aliases": [
+      "OldBanana12 NAV2 research"
+    ],
+    "repository": "oldbanana12/Nav2",
+    "capabilities": [
+      "Historical NAV2 format research and a 010 Editor template, linking Obj2Nav2 and Nav2Parser. Mesh groups, segments, navigation graphs and encoded coordinates are described alongside explicitly uncertain fields. Keep these historical interpretations separate from FoxRE's separately pinned evidence."
+    ],
+    "requirements": [
+      "010 Editor for the template"
+    ],
+    "limitations": [
+      "Research reference; no template execution, parser correctness or format round-trip proof.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/nav2_blender": {
+    "aliases": [
+      "nav2_blender"
+    ],
+    "repository": "kapuragu/nav2_blender",
+    "capabilities": [
+      "JinMar's Fox Engine NAV2 Blender importer as maintained by kapuragu. The README credits OldBanana12's research and the community's binary templates. Source metadata names Blender 3.3.0. The inspected import operator provides visualization geometry; an authoring exporter and compatibility with newer Blender versions are not established."
+    ],
+    "requirements": [
+      "Blender 3.3.0 in add-on metadata"
+    ],
+    "limitations": [
+      "No Blender add-on execution/import test, NAV2 export claim or confirmed Rollin identity.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:oldbanana12/geomsparser": {
+    "aliases": [
+      "GeomsParser"
+    ],
+    "repository": "oldbanana12/GeomsParser",
+    "capabilities": [
+      "OldBanana12's GEOMS inspector exports geometry to geoms.obj. The author calls it a naive parser that ignores unknown structures. Obj2Nav2 links it as an optional guide for map boundaries/collision when constructing a walkable surface; this is geometry reference, not a GEOMS writer or native collision test."
+    ],
+    "requirements": [],
+    "limitations": [
+      "No binary downloaded/run, round trip or gameplay geometry proof.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/routesettool": {
+    "aliases": [
+      "RouteSetTool"
+    ],
+    "repository": "kapuragu/RouteSetTool",
+    "capabilities": [
+      "Documented FRT/XML converter with format 3 for TPP/Survive and optional format 2 for GZ. The README describes GZ event conversion, route/reference whitelisting and file combination; the reviewed v1 release notes add parameter JSON/user dictionary support. These are publisher capabilities, requiring owned-file round trips and runtime route checks before use as proof."
+    ],
+    "requirements": [],
+    "limitations": [
+      "No new adapter or binary installation; conversion and event compatibility unverified locally.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/traptool": {
+    "aliases": [
+      "TrapTool publisher source"
+    ],
+    "repository": "kapuragu/TrapTool",
+    "capabilities": [
+      "Publisher source for TRAP GeoTrap/XML conversion, based on youarebritish's LbaTool. The documented tag list retains unnamed hashes and uncertain behavior. This source reference complements the existing traptool adapter; it does not upgrade its separately recorded installed binary or add a second executable route."
+    ],
+    "requirements": [
+      ".NET Framework 4.7.2"
+    ],
+    "limitations": [
+      "Existing adapter and installation evidence remain separate from this latest source review.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/tcvptool": {
+    "aliases": [
+      "TcvpTool publisher source"
+    ],
+    "repository": "kapuragu/TcvpTool",
+    "capabilities": [
+      "Publisher source for TppCoverPoint TCVP/XML conversion, credited to youarebritish's LbaTool. The v0.6 release distinguishes TPP short parameters from GZ byte parameters, so XML/game version matters. This source review complements the existing tcvptool adapter without changing its installed release."
+    ],
+    "requirements": [
+      ".NET Framework 4.5"
+    ],
+    "limitations": [
+      "No binary upgrade or new local cover-point compatibility test.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/twpfxmltool": {
+    "aliases": [
+      "TwpfXmlTool",
+      "TwpfTool"
+    ],
+    "repository": "kapuragu/TwpfXmlTool",
+    "capabilities": [
+      "Public TWPF Weather Parameter/XML reader and writer. Reviewed v1.1 release notes correct the swapped density_noise0_ratio and density_envelope0_add names. This supersedes historical advice that no weather writer exists; retain that earlier advice as dated history. No local conversion or weather behavior is proved by indexing the source."
+    ],
+    "requirements": [],
+    "limitations": [
+      "No executable adapter or binary installed; use version-bound schema/round-trip checks.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/grxarraytool": {
+    "aliases": [
+      "GrxArrayTool publisher source"
+    ],
+    "repository": "kapuragu/GrxArrayTool",
+    "capabilities": [
+      "Publisher source for GRXLA/GRXOC light-array decompilation and compilation, based on LbaTool. The reviewed v0.2 release corrects terminology and limits multiple LightArea/IrradiationPoint structures. This reference complements the existing grxarraytool adapter without silently replacing its binary."
+    ],
+    "requirements": [
+      ".NET Framework 4.7.2"
+    ],
+    "limitations": [
+      "No binary upgrade or local lighting/gameplay acceptance.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/lpshtool": {
+    "aliases": [
+      "LpshTool"
+    ],
+    "repository": "kapuragu/LpshTool",
+    "capabilities": [
+      "Experimental Light Probe Spherical Harmonics tool. The README explicitly labels it experimental and no release was identified. Its exact read/write behavior and local correctness remain unverified; retain it as a research source rather than a qualified automated converter."
+    ],
+    "requirements": [],
+    "limitations": [
+      "No release installation, verified write contract or executable adapter.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:yazed0071/v_framework": {
+    "aliases": [
+      "V Framework source"
+    ],
+    "repository": "Yazed0071/V_Framework",
+    "capabilities": [
+      "Publisher framework source corresponding to the expanded current wiki guides for route events, UI, buddy outfits, custom weapons and outfits. It includes build-specific native hooks and Lua support. Publisher README and current wiki installation placement differ; this entry preserves both sources rather than selecting an unverified deployment path."
+    ],
+    "requirements": [],
+    "limitations": [
+      "Documentation/source only; no native hooks, plugin installation, framework compatibility or gameplay tests.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:yazed0071/fnttool": {
+    "aliases": [
+      "fntTool",
+      ".fnt font tool"
+    ],
+    "repository": "Yazed0071/fntTool",
+    "capabilities": [
+      "FNT/XML glyph and atlas inspection/conversion source. This .fnt utility is distinct from the existing .ffnt adapter; neither the file format nor its executable is an alias for ffnttool."
+    ],
+    "requirements": [],
+    "limitations": [
+      "No new executable adapter, font conversion execution or game font validation.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
+  },
+  "repo:kapuragu/foxengine.translationtool": {
+    "aliases": [
+      "kapuragu TranslationTool"
+    ],
+    "repository": "kapuragu/FoxEngine.TranslationTool",
+    "capabilities": [
+      "Translation-tool fork linked by the current wiki Localization guide, with release v0.2.9 / asset v0.2.9b and credited sorting research. The README warns that missing XML values can crash repacking. Keep this latest source/documentation separate from the older pinned translation executables used by existing adapters."
+    ],
+    "requirements": [
+      ".NET Framework 4.5 in publisher README"
+    ],
+    "limitations": [
+      "No binary upgrade or executable adapter change; missing-value and version-sensitive repacking need owned-copy validation.",
+      "No verified automated adapter for this source entry; installation is not established by this update."
+    ],
+    "reviewed_at": "2026-12-01"
   }
 }

@@ -42,7 +42,7 @@ The server exposes **25 MCP tools**. Read the [complete callable-tool list](docs
 
 FoxKit, FMDL Studio, SnakeBite/MakeBite, Infinite Heaven/IHHook, frameworks, editors and Ninja Ripper are also discoverable references. A catalog entry does not mean the MCP can drive that program. FvTwool and legacy Ninja Ripper have optional local presence checks/manual workflows, not automated GUI control.
 
-The historical development snapshot contained **211 catalog entries and 1,485 indexed documents**. These are dated local audit counts, not a fresh-clone guarantee. [TOOL_CATALOG.md](TOOL_CATALOG.md), [MGSV_TOOL_REFERENCE.md](MGSV_TOOL_REFERENCE.md), [TOOL_COVERAGE.md](TOOL_COVERAGE.md) and [ADDITIONAL_RESOURCES.md](ADDITIONAL_RESOURCES.md) preserve that reference snapshot. Current counts and installed status come from `server_status` after setup.
+The historical development snapshot contained **211 catalog entries and 1,485 indexed documents**. These are dated local audit counts, not a fresh-clone guarantee. [TOOL_COVERAGE.md](TOOL_COVERAGE.md) and the attribution index retain historical audit evidence. [TOOL_CATALOG.md](TOOL_CATALOG.md) and [ADDITIONAL_RESOURCES.md](ADDITIONAL_RESOURCES.md) describe the current reviewed cached references; each source keeps its own revision and retrieval date. Current counts and installed status come from `server_status` after setup.
 
 ## Quick start on Windows
 
@@ -102,3 +102,8 @@ The documentation/indexing code is Python; the pinned full environment and execu
 This work builds on the MGSV modding community, particularly the [MGSV Modding Wiki](https://mgsvmoddingwiki.github.io/) and the upstream converter/tool authors. See [CREDITS.md](CREDITS.md) for linked sources. Cached wiki/repository text and downloaded tools are fetched locally and remain under their own terms; no game files, caches, binaries, saves or private workbench history are included.
 
 Eligible original project code and explanatory documentation use **GPL-3.0-only**. Distributed covered modifications must provide corresponding source under GPL terms; commercial use is allowed. Contributions to this repository and prominent credit to **arsenal-pt / MGSV MCP** are appreciated. GPL does not require pushing changes to this particular repository. Upstream materials retain their own licenses. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
+
+
+## December 2026 community references
+
+Version 0.3.4 refreshes the full public FoxRE library and Modding Wiki, adds credited navigation/format/lighting/font/framework/texture sources and Ventos map-method references. The 20 defined converters stay separately pinned; new tools are documentation-only. See [current community coverage](docs/COMMUNITY-UPDATE-20261201.md) for source revisions, creator roles, permissions and limits. The five supplied Discord channels were not reviewed. The user deferred the exact Rollin/NavMesh and fire-support/APOM projects; verified public utilities are not substituted for those identities. Confirmed user handles are excluded from newly mined tools while prior catalog entries and owned research remain.

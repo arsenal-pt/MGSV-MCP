@@ -19,7 +19,7 @@ READ = ToolAnnotations(readOnlyHint=True,destructiveHint=False,idempotentHint=Tr
 NETWORK = ToolAnnotations(readOnlyHint=True,destructiveHint=False,idempotentHint=True,openWorldHint=True)
 WRITE = ToolAnnotations(readOnlyHint=False,destructiveHint=False,idempotentHint=False,openWorldHint=False)
 RUN = ToolAnnotations(readOnlyHint=False,destructiveHint=True,idempotentHint=False,openWorldHint=False)
-VERSION = "0.3.3"
+VERSION = "0.3.4"
 
 
 def expose_errors(fn):
