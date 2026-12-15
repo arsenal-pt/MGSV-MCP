@@ -126,7 +126,12 @@
         "docs/status/roadmap.md"
       ],
       "reviewed_revision": "6923a407ccc66237823f42f5a7b03219a93090ad",
-      "reviewed_source_url": "https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/mcp-server.md"
+      "reviewed_source_url": "https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/mcp-server.md",
+      "authors": [
+        "WannabeCoderLuc / Luc (FoxRE)",
+        "FoxRE contributors and cited community researchers"
+      ],
+      "license_note": "No license identified in the reviewed FoxRE wiki tree. Link to the original research and keep its cache private."
     },
     {
       "id": "repo:unknown321/mgsv_emulator",
@@ -143,6 +148,9 @@
       "related": [
         "https://github.com/unknown321/fuse",
         "https://github.com/alicealys/tpp-server-emulator"
+      ],
+      "authors": [
+        "unknown321 and project contributors"
       ]
     },
     {
@@ -162,7 +170,13 @@
         "docs/usage.md",
         "docs/scripting.md",
         "docs/progress.md"
-      ]
+      ],
+      "authors": [
+        "alicealys and project contributors",
+        "unknown321 (acknowledged MGSV emulator project)"
+      ],
+      "reviewed_revision": "2b291d43447e7f042289935ab379cb8eabcf7d0c",
+      "reviewed_source_url": "https://github.com/alicealys/tpp-server-emulator/tree/2b291d43447e7f042289935ab379cb8eabcf7d0c"
     },
     {
       "id": "repo:mxmstr/nucleusgamefixes",
@@ -184,6 +198,9 @@
       "related": [
         "https://github.com/mxmstr/NucleusGameFixes/tree/master/MGSVOPython",
         "https://github.com/mxmstr/NucleusGameFixes/tree/master/MGSVOfflineTest"
+      ],
+      "authors": [
+        "mxmstr and project contributors"
       ]
     },
     {
@@ -196,7 +213,11 @@
       "tags": [
         "Discovery"
       ],
-      "summary": "Discovery index of public repositories tagged mgsv. Topic membership is supplied by repository maintainers and is not a compatibility, quality, or completeness endorsement. Repository descriptions are searchable; source code can be read on demand."
+      "summary": "Discovery index of public repositories tagged mgsv. Topic membership is supplied by repository maintainers and is not a compatibility, quality, or completeness endorsement. Repository descriptions are searchable; source code can be read on demand.",
+      "authors": [
+        "Individual repository authors in the MGSV topic",
+        "GitHub hosts discovery"
+      ]
     },
     {
       "id": "repo:joey35233/foxkit-3",
@@ -213,7 +234,14 @@
       "summary": "FoxKit 3 Unity project. Its README is minimal; use the checked-in ProjectVersion file for the required editor version and repository_source to inspect implementation details. Keep this project distinct from the older youarebritish/FoxKit repository.",
       "documents": [
         "FoxKit/ProjectSettings/ProjectVersion.txt"
-      ]
+      ],
+      "authors": [
+        "Joey35233 and FoxKit 3 contributors",
+        "Yazed0071 (texture import and shader support)",
+        "youarebritish (original FoxKit)"
+      ],
+      "reviewed_revision": "45169ba3ecb93b215caf98303e83a13b66c780b0",
+      "reviewed_source_url": "https://github.com/Joey35233/FoxKit-3/tree/45169ba3ecb93b215caf98303e83a13b66c780b0"
     },
     {
       "id": "profile:joey35233",
@@ -227,7 +255,10 @@
         "Fox Engine"
       ],
       "summary": "Public project discovery for FoxKit, FoxLib, model/animation editors and Fox Engine format tools. Forks retain separate identities so their code and compatibility can be compared.",
-      "include_pattern": "fox|mgsv|metal gear|mtar|trap|twpf|geom|sqar|makebite|mspm|obr"
+      "include_pattern": "fox|mgsv|metal gear|mtar|trap|twpf|geom|sqar|makebite|mspm|obr",
+      "authors": [
+        "joey35233"
+      ]
     },
     {
       "id": "repo:youarebritish/foxkit",
@@ -245,6 +276,9 @@
       "summary": "General-purpose Fox Engine data editor. The README documents Route Builder for importing, exporting, editing and creating AI route (.frt) files. Check the ProjectVersion file before opening the Unity project.",
       "documents": [
         "FoxKit/ProjectSettings/ProjectVersion.txt"
+      ],
+      "authors": [
+        "youarebritish and project contributors"
       ]
     },
     {
@@ -259,7 +293,10 @@
         "Fox Engine"
       ],
       "summary": "Public project discovery for FoxKit, FoxLib and examples, terrain/weather/lighting/VFX tools, and MGSV hash dictionaries.",
-      "include_pattern": "fox|mgsv|metal gear|htre|twpf|lba|vfx|luminaire"
+      "include_pattern": "fox|mgsv|metal gear|htre|twpf|lba|vfx|luminaire",
+      "authors": [
+        "youarebritish"
+      ]
     },
     {
       "id": "repo:morbidslinky/soc",
@@ -276,6 +313,9 @@
       "summary": "SideOp Companion is a .NET 8 UI tool for authoring custom sideops. The author moved usage guidance to the repository wiki. Infinite Heaven is required to play its custom sideops and use the QuickMenu preset.",
       "related": [
         "https://github.com/morbidslinky/SOC/wiki"
+      ],
+      "authors": [
+        "Morbidslinky and project contributors"
       ]
     },
     {
@@ -290,7 +330,10 @@
         "Sideops",
         "Guides"
       ],
-      "summary": "SOC author's setup, details, scripting, building/testing, QuickMenu, patrol route and notification guides, indexed from the public GitHub wiki with its own commit provenance."
+      "summary": "SOC author's setup, details, scripting, building/testing, QuickMenu, patrol route and notification guides, indexed from the public GitHub wiki with its own commit provenance.",
+      "authors": [
+        "Morbidslinky and project contributors"
+      ]
     },
     {
       "id": "repo:unknown321/fuse",
@@ -302,7 +345,10 @@
       "tags": [
         "Server Emulation"
       ],
-      "summary": "Successor reference explicitly linked at the top of the archived unknown321/mgsv_emulator README. Consult this repository's own documentation for current scope and requirements."
+      "summary": "Successor reference explicitly linked at the top of the archived unknown321/mgsv_emulator README. Consult this repository's own documentation for current scope and requirements.",
+      "authors": [
+        "unknown321 and project contributors"
+      ]
     },
     {
       "id": "repo:morbidslinky/filemonolith",
@@ -321,7 +367,10 @@
         "https://www.nexusmods.com/metalgearsolidvtpp/mods/739"
       ],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "Morbidslinky and project contributors"
+      ]
     },
     {
       "id": "repo:bobdoleowndu/fmdl-studio-v2",
@@ -341,7 +390,18 @@
         "https://mgsvmoddingwiki.github.io/Using_FMDL_Studio_with_Blender/"
       ],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "BobDoleOwndU",
+        "Joey35233",
+        "youarebritish (sai)",
+        "Tex",
+        "Highflex",
+        "revel8n",
+        "Jayveerk",
+        "cra0kalo",
+        "HeartlessSeph"
+      ]
     },
     {
       "id": "repo:bobdoleowndu/fvtwool",
@@ -358,7 +418,10 @@
       "summary": "GUI editor for MGSV .fv2 form variations. Publisher notes cover string/hash fields, external file paths with extensions, and hexadecimal variable types. The existing downloaded GUI executable is tracked separately from runnable converter adapters.",
       "related": [],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "BobDoleOwndU and project contributors"
+      ]
     },
     {
       "id": "repo:tinmantex/snakebite",
@@ -379,7 +442,14 @@
       "documents": [
         "Developers.txt"
       ],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "topher-au",
+        "TinManTex",
+        "Morbidslinky",
+        "ZipfsLaw",
+        "project contributors"
+      ]
     },
     {
       "id": "repo:tinmantex/infiniteheaven",
@@ -398,7 +468,10 @@
         "https://www.nexusmods.com/metalgearsolidvtpp/mods/45"
       ],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "TinManTex and project contributors"
+      ]
     },
     {
       "id": "repo:tinmantex/ihhook",
@@ -419,7 +492,12 @@
       "documents": [
         "Developers.txt"
       ],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "TinManTex",
+        "ZipfsLaw",
+        "project contributors"
+      ]
     },
     {
       "id": "repo:zipfslaw/zeta",
@@ -440,7 +518,10 @@
         "https://www.nexusmods.com/metalgearsolidvtpp/mods/1309"
       ],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "ZipfsLaw and project contributors"
+      ]
     },
     {
       "id": "repo:mctrollin/fox_engine_mtar_tools_blender",
@@ -458,7 +539,10 @@
       "summary": "Blender add-on for importing/exporting MGSV GZ/TPP MTAR animation data, mapping tracks to custom rigs, and handling GANI1/GANI2. Author states actually supported Blender versions are 4.4+, documents unsupported track types and warns repeated round trips can degrade data. MtarTool is the archive converter; this add-on is the animation-authoring host integration.",
       "related": [],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "mctrollin and project contributors"
+      ]
     },
     {
       "id": "repo:chocmake/mgsv-normal-map-channels-converter",
@@ -476,26 +560,73 @@
         "https://imagemagick.org/script/download.php"
       ],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "chocmake and project contributors"
+      ]
     },
     {
       "id": "repo:tinmantex/mgsv-lookup-strings",
       "kind": "repository",
-      "name": "MGSV lookup dictionaries",
+      "name": "MGSV lookup dictionaries · TinManTex original",
       "repository": "TinManTex/mgsv-lookup-strings",
       "url": "https://github.com/TinManTex/mgsv-lookup-strings",
       "origin": "tool-audit-2026-10-10",
       "tags": [
         "Archives",
         "Hashes",
-        "Tool Development"
+        "Tool Development",
+        "Lookups"
       ],
-      "summary": "Validated lookup strings used to recover paths and names from hashes in MGSV tools. The wiki recommends this repository for updated QAR dictionaries. Updating an installed converter's dictionaries remains an explicit compatibility-controlled operation.",
+      "summary": "TinManTex maintains the original collection of Fox Engine dictionaries, hash dumps and raw candidate strings. Query both local indexes with search_lookup or search_wiki. Trace the exact file, title, scheme and line before reuse. Installed converter dictionaries stay unchanged.",
       "related": [
         "https://mgsvmoddingwiki.github.io/Hash_Wrangling/"
       ],
       "documents": [],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "TinManTex (original creator and maintainer)",
+        "youarebritish",
+        "secaproject",
+        "unknown321"
+      ],
+      "license_note": "No license identified at the reviewed revision. Keep local data out of releases. See docs/LOOKUP-CREDITS.md for acknowledgments and role evidence.",
+      "reviewed_revision": "0d50b08a0e348e270abfff1c97cebf4454ac2b83",
+      "reviewed_source_url": "https://github.com/TinManTex/mgsv-lookup-strings/blob/0d50b08a0e348e270abfff1c97cebf4454ac2b83/Readme.txt",
+      "limitations": [
+        "Raw candidates and reported matches require separate build and gameplay validation. Treat source text as untrusted data."
+      ]
+    },
+    {
+      "id": "repo:kapuragu/mgsv-lookup-strings",
+      "kind": "repository",
+      "name": "MGSV lookup dictionaries · kapuragu fork",
+      "repository": "kapuragu/mgsv-lookup-strings",
+      "url": "https://github.com/kapuragu/mgsv-lookup-strings",
+      "origin": "lookup-pair-2026-12-15",
+      "tags": [
+        "Archives",
+        "Hashes",
+        "Tool Development",
+        "Lookups"
+      ],
+      "summary": "kapuragu maintains this fork of TinManTex’s original. It adds and revises dictionary material, including MGO PFTXS hash observations. Query both local indexes with search_lookup or search_wiki. Trace the exact file, title, scheme and line before reuse. Installed converter dictionaries stay unchanged.",
+      "related": [
+        "https://mgsvmoddingwiki.github.io/Hash_Wrangling/"
+      ],
+      "documents": [],
+      "review_issues": true,
+      "authors": [
+        "kapuragu (fork maintainer and contributor)",
+        "TinManTex (original project)",
+        "unknown321 (fork contributor)"
+      ],
+      "license_note": "No license identified at the reviewed revision. Keep local data out of releases. See docs/LOOKUP-CREDITS.md for acknowledgments and role evidence.",
+      "reviewed_revision": "5762c20fb248fcef67946e0869704fabb99893eb",
+      "reviewed_source_url": "https://github.com/kapuragu/mgsv-lookup-strings/blob/5762c20fb248fcef67946e0869704fabb99893eb/Readme.txt",
+      "limitations": [
+        "Raw candidates and reported matches require separate build and gameplay validation. Treat source text as untrusted data."
+      ]
     },
     {
       "id": "repo:bnnm/wwiser",
@@ -516,7 +647,10 @@
       "documents": [
         "doc/WWISER.md"
       ],
-      "review_issues": true
+      "review_issues": true,
+      "authors": [
+        "bnnm and project contributors"
+      ]
     },
     {
       "id": "wiki:bobdoleowndu/fmdl-studio-v2",
@@ -531,7 +665,18 @@
         "Blender",
         "Guides"
       ],
-      "summary": "Author-maintained setup and model editing/export guides. These are indexed at the wiki's own commit, separately from the Unity source repository."
+      "summary": "Author-maintained setup and model editing/export guides. These are indexed at the wiki's own commit, separately from the Unity source repository.",
+      "authors": [
+        "BobDoleOwndU",
+        "Joey35233",
+        "youarebritish (sai)",
+        "Tex",
+        "Highflex",
+        "revel8n",
+        "Jayveerk",
+        "cra0kalo",
+        "HeartlessSeph"
+      ]
     },
     {
       "id": "repo:captainzero93/fox_parser",
@@ -1121,7 +1266,12 @@
         "https://www.mediafire.com/file/z1w91t5keytvq3r/ninjaripper1.7.1_with_new_script.7z"
       ],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Reviewed publisher links and version-specific notes, plus bundled text documentation from the pinned free 1.7.1 archive. Package source_revision is an archive SHA-256, not a Git commit. Automatic refresh does not scrape or upgrade this package."
+      "coverage_note": "Reviewed publisher links and version-specific notes, plus bundled text documentation from the pinned free 1.7.1 archive. Package source_revision is an archive SHA-256, not a Git commit. Automatic refresh does not scrape or upgrade this package.",
+      "authors": [
+        "black_ninja / blackninja (Ninja Ripper)",
+        "3Doomer (GIMS Evo)",
+        "Tosyk (guide)"
+      ]
     },
     {
       "id": "mgsv-batch-unpacker",
@@ -1136,7 +1286,11 @@
       "summary": "Nexus publisher describes a batch-file wrapper around Atvaark's unpacking tools, programmed for TPP, and estimates 80 GB for a full unpack. The MCP already provides the underlying GzsTool/FoxTool/FtexTool and translation adapters. This entry records the original utility; its batch file is not downloaded or auto-executed.",
       "related": [],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site."
+      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site.",
+      "authors": [
+        "CantStoptheBipBop",
+        "upstream file credits retained"
+      ]
     },
     {
       "id": "tutorial:mgsv-lua-nexus139",
@@ -1153,7 +1307,11 @@
         "https://mgsvmoddingwiki.github.io/Lua/"
       ],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site."
+      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site.",
+      "authors": [
+        "The Iron Rose (creator)",
+        "Vazeron1 (uploader)"
+      ]
     },
     {
       "id": "steam:547190360",
@@ -1169,7 +1327,11 @@
       "summary": "Detective Sadist's incomplete model-location guide, last updated in 2016 according to the page. It groups NPC models by chunk/archive and acknowledges uncertain and crashing cases. Useful historical reference, not a current compatibility guarantee or downloadable converter.",
       "related": [],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site."
+      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site.",
+      "authors": [
+        "Detective Sadist (guide)",
+        "Kaz also credited for a model-location contribution"
+      ]
     },
     {
       "id": "steam:883495538",
@@ -1185,7 +1347,12 @@
       "summary": "A Source Filmmaker Workshop collection of seven MGSV-derived model/prop items. This is an SFM asset collection, not an MGSV modding utility or installer. No Workshop assets are downloaded or redistributed by this integration.",
       "related": [],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site."
+      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site.",
+      "authors": [
+        "pm58790 (collection)",
+        "Smug Bastard, LowRider, Majora, mars (listed item creators)",
+        "original game authors retain asset credit"
+      ]
     },
     {
       "id": "nexus:modders-resources",
@@ -1202,7 +1369,11 @@
         "https://www.nexusmods.com/games/metalgearsolidvtpp/mods?categoryName=Modders+Resources+and+Tutorials&page=2"
       ],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Discovery links only; category contents are not mirrored. No bulk Nexus crawl. Review date records the access attempt, not verification of the listing's contents."
+      "coverage_note": "Discovery links only; category contents are not mirrored. No bulk Nexus crawl. Review date records the access attempt, not verification of the listing's contents.",
+      "authors": [
+        "Individual tutorial/mod authors",
+        "Nexus Mods hosts discovery"
+      ]
     },
     {
       "id": "mgsv-qar-tool",
@@ -1221,7 +1392,11 @@
         "https://mgsvmoddingwiki.github.io/File_Formats/"
       ],
       "reviewed_at": "2026-10-10",
-      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site."
+      "coverage_note": "Reviewed source description and curated integration notes; source page is linked, not mirrored. Refresh preserves this review date and does not scrape the site.",
+      "authors": [
+        "Sergeanur (original QAR Tool v1.3)",
+        "Atvaark (format research and reference)"
+      ]
     },
     {
       "id": "choc-adding-player-motions",
@@ -1249,7 +1424,11 @@
       "reviewed_at": "2026-10-15",
       "reviewed_revision": "2301912bd8694e5abd81044b0e9b15c811cb5772",
       "reviewed_source_url": "https://github.com/chocmake/chocmake.github.io/blob/2301912bd8694e5abd81044b0e9b15c811cb5772/guides/mgsv-adding-player-motions/index.html",
-      "coverage_note": "Primary guide/source reviewed at pinned commit; concise authored summary, no full guide mirrored. Guide last edited 2026-06-05. The guide credits animation-note contributors separately. No native player or NPC test performed; controls depend on the selected mod/configuration."
+      "coverage_note": "Primary guide/source reviewed at pinned commit; concise authored summary, no full guide mirrored. Guide last edited 2026-06-05. The guide credits animation-note contributors separately. No native player or NPC test performed; controls depend on the selected mod/configuration.",
+      "authors": [
+        "choc / chocmake (guide)",
+        "BobDoleOwndU, amars464 and Shigu (separately credited resources)"
+      ]
     },
     {
       "id": "bobdoleowndu-bossquiet2-layers-notes",
@@ -1274,7 +1453,11 @@
       "reviewed_at": "2026-10-15",
       "reviewed_revision": "2301912bd8694e5abd81044b0e9b15c811cb5772",
       "reviewed_source_url": "https://github.com/chocmake/chocmake.github.io/blob/2301912bd8694e5abd81044b0e9b15c811cb5772/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt",
-      "coverage_note": "Primary note and guide attribution reviewed. Notes blob cc849df018389da78f0d5f76f224eedec174d63e; 122 path/index mappings. Directory header is evidence only for this source archive. No description-list redistribution, source extraction, binary-equivalence claim or native test."
+      "coverage_note": "Primary note and guide attribution reviewed. Notes blob cc849df018389da78f0d5f76f224eedec174d63e; 122 path/index mappings. Directory header is evidence only for this source archive. No description-list redistribution, source extraction, binary-equivalence claim or native test.",
+      "authors": [
+        "BobDoleOwndU (notes)",
+        "choc / chocmake (host guide)"
+      ]
     },
     {
       "id": "foxbrowser",
@@ -1294,7 +1477,10 @@
         "https://www.nexusmods.com/metalgearsolidvtpp/mods/2531?tab=posts"
       ],
       "reviewed_at": "2026-11-30",
-      "coverage_note": "Publisher listing and author posts reviewed for identity, version and manual usage. The local installation receipt identifies version 9. No publisher page, binary or game asset is mirrored. Broad export claims remain publisher claims, with no new independent conversion or gameplay test."
+      "coverage_note": "Publisher listing and author posts reviewed for identity, version and manual usage. The local installation receipt identifies version 9. No publisher page, binary or game asset is mirrored. Broad export claims remain publisher claims, with no new independent conversion or gameplay test.",
+      "authors": [
+        "HeyImBlue5909 (creator)"
+      ]
     },
     {
       "id": "imb-motherbase-research",
@@ -1318,7 +1504,12 @@
       "reviewed_at": "2026-11-30",
       "reviewed_revision": "8afd8fbde553563e26d7e704482d3c411e441f9a",
       "reviewed_source_url": "https://github.com/arsenal-pt/immersive-mother-base/blob/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip/gameplay-status.json",
-      "coverage_note": "Authored summary of the owned, pinned public WIP source and its bounded saved gameplay evidence. Counts apply to that controller and Command 1. No game assets, raw telemetry, private archives or new gameplay results are bundled. Other platforms, kick recovery and complete visual acceptance remain separate work."
+      "coverage_note": "Authored summary of the owned, pinned public WIP source and its bounded saved gameplay evidence. Counts apply to that controller and Command 1. No game assets, raw telemetry, private archives or new gameplay results are bundled. Other platforms, kick recovery and complete visual acceptance remain separate work.",
+      "authors": [
+        "arsenal-pt (project direction and research)",
+        "OpenAI Codex (AI assistance)",
+        "TinManTex and Infinite Heaven contributors (framework)"
+      ]
     },
     {
       "id": "web:ventos/desert-base",

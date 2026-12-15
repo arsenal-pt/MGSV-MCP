@@ -1,4 +1,4 @@
-param([switch]$SkipTools, [switch]$RegisterCodex)
+param([switch]$SkipTools, [switch]$SkipLookups, [switch]$RegisterCodex)
 $ErrorActionPreference = 'Stop'
 $mgsvRoot = $PSScriptRoot
 $mgsvPython = Join-Path $mgsvRoot '.venv\Scripts\python.exe'
@@ -12,6 +12,11 @@ if ($LASTEXITCODE -ne 0) { throw 'Dependency installation failed.' }
 if ($LASTEXITCODE -ne 0) { throw 'Wiki sync failed.' }
 & $mgsvPython (Join-Path $mgsvRoot 'server.py') sync-resources
 if ($LASTEXITCODE -ne 0) { Write-Warning 'Some additional sources could not refresh. Prior snapshots are retained; retry sync-resources later.' }
+if (-not $SkipLookups) {
+    Write-Host 'Indexing the TinManTex and kapuragu lookup collections locally. Allow several minutes and 4 GiB free.'
+    & $mgsvPython (Join-Path $mgsvRoot 'scripts\update_sources.py') refresh --scope lookup
+    if ($LASTEXITCODE -ne 0) { Write-Warning 'Lookup refresh failed. Run lookup_status for details and retry scripts\update_sources.py refresh.' }
+}
 if (-not $SkipTools) {
     & $mgsvPython (Join-Path $mgsvRoot 'scripts\install_tools.py')
     if ($LASTEXITCODE -ne 0) { throw 'Tool installation failed.' }

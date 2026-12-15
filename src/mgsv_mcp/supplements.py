@@ -199,13 +199,14 @@ def wiki_snapshot(config, item):
 
 
 def refresh(config, source_id=""):
-    from .knowledge import _sync_lock, rebuild
+    from .knowledge import rebuild
+    from .maintenance import writer
     items = sources(config)
     if source_id:
         items = [s for s in items if s["id"].lower() == source_id.lower()]
         if not items:
             raise ValueError("Unknown source ID; use list_additional_sources.")
-    with _sync_lock:
+    with writer(config):
         results = []
         # Read generated-artifact backups before any source snapshot changes.
         # A failed backup read must leave every source snapshot untouched.

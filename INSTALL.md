@@ -6,6 +6,10 @@ Install Git and uv from their official sources. Clone this repository, change in
 
 The full setup without `-SkipTools` downloads the releases pinned in `tool-releases.json`. It does not download game assets or install mods. Each converter has its own upstream runtime requirements. Some reference-only/GUI/framework tools need separate installation and cannot be run through these adapters.
 
+## Local lookup collections
+
+By default, setup downloads Git objects for [TinManTex's original and kapuragu's fork](docs/LOOKUP-CREDITS.md) and builds one local SQLite index. Allow 4 GiB free for the initial build and more for later revisions. No upstream files ship in the source package. Add `-SkipLookups` to omit this index and continue using the wiki. Add it later with `python scripts/update_sources.py refresh` from the virtual environment. Check `lookup_status` and [the storage guide](docs/LOOKUP-GUIDE.md) for coverage and rollback.
+
 ## Client command
 
 The setup generates ignored `mcp.client.json` with the absolute interpreter and `server.py` paths. Use that entry in a local-stdio-capable MCP client. The shipped example contains placeholders and must be adjusted. Keep stdout for MCP traffic; diagnostics belong on stderr. This server does not provide a hosted HTTP endpoint or assistant/model service.
@@ -17,6 +21,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock
 .\.venv\Scripts\python.exe server.py sync
 .\.venv\Scripts\python.exe server.py sync-resources
+.\.venv\Scripts\python.exe scripts\update_sources.py refresh --scope lookup
 ```
 
 ## Local file configuration

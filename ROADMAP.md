@@ -1,5 +1,9 @@
 # Roadmap
 
+## Delivered in 0.4.0
+
+[Dual lookup and attribution](docs/RELEASE-0.4.0.md) are available through existing workflows and seven new read-only tools. Source refresh is independent of software publication. Review new contributor roles and changed terms before preparing another release.
+
 1. Improve independent review and synthetic regression coverage of AI-written source and boundaries.
 2. Expand accurate primary-source references and robust targeted refresh/error reporting.
 3. Add authored format fixtures and byte/field-level round-trip checks for more converter variants.

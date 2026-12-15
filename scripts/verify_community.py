@@ -1,5 +1,6 @@
 """Verify the currently reviewed community corpus through a real MCP stdio client."""
 import asyncio
+import os
 import json
 import sys
 from datetime import datetime, timezone
@@ -22,7 +23,7 @@ async def verify():
     expected = [s for s in manifest["sources"] if s.get("origin") == "community-update-2026-12-01"]
     params = StdioServerParameters(
         command=sys.executable, args=[str(ROOT / "server.py")],
-        env={"MGSV_MCP_HOME": str(ROOT), "PYTHONIOENCODING": "utf-8"})
+        env={"MGSV_MCP_HOME": os.environ.get("MGSV_MCP_HOME", str(ROOT)), "PYTHONIOENCODING": "utf-8"})
     checks = []
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as client:
@@ -59,10 +60,10 @@ async def verify():
             checks.append("Format/texture/NAV2/GEOMS/TWPF and map-method knowledge is searchable")
             for alias in ["V_Framework_Lua_API", "V_Framework_Custom_Outfits", "V_Framework_Custom_Weapons"]:
                 doc = await call("read_wiki_page", {"page": "https://mgsvmoddingwiki.github.io/" + alias + "/", "max_lines": 3})
-                assert doc["source_revision"] == "edb80ca12f98e23e3424b9254e6cd74bcd4d7a38"
+                assert doc["source_revision"] == "9eb6b498d41a5957afc883630b78fb44f4ccd422"
             preset = await call("read_wiki_page", {"page": "assets/Fox Conversion Settings.wwu", "max_lines": 5})
             assert preset["kind"] == "attachment"
-            assert preset["source_revision"] == "edb80ca12f98e23e3424b9254e6cd74bcd4d7a38"
+            assert preset["source_revision"] == "9eb6b498d41a5957afc883630b78fb44f4ccd422"
             checks.append("Old V Framework URLs resolve after migration; authored WWU preset is indexed as text")
             for query in ["GzsTool", "BossQuiet2"]:
                 assert (await call("search_wiki", {"query": query}))["results"]
@@ -83,6 +84,6 @@ async def verify():
 
 if __name__ == "__main__":
     result = asyncio.run(verify())
-    target = ROOT / "data/community-verification.json"
+    target = Path(os.environ.get("MGSV_MCP_HOME", ROOT)) / "data/community-verification.json"
     target.write_text(json.dumps(result, indent=2), encoding="utf-8")
     print(json.dumps(result, indent=2))

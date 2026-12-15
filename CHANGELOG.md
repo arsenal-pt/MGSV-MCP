@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 - 2026-12-15
+
+- Search and hash lookups now check both [TinManTex's original and kapuragu's fork](docs/LOOKUP-CREDITS.md). Shared rows retain two citations. Ambiguous names and unmapped hashes remain visible.
+- Seven new read-only tools cover source comparison, line tracing, coverage, maintenance and mod credits. Export Markdown, Nexus or development log text with optional file links.
+- [Wiki maintenance](docs/SOURCE-MAINTENANCE.md) checks for changed documentation and supports rollback. Thank you to KnochenGott and chocmake for the new guide, WannabeCoderLuc and FoxRE contributors, and the authors of the tools and research in the [current register](docs/SOURCE-CREDITS.md).
+- The [repository review](docs/SOURCE-CREDITS.md#original-repositories-and-forks) connects 19 forks with their parent projects. Tool listings, release lookups and all twelve workflows carry credits.
+- [Release notes and upgrade steps](docs/RELEASE-0.4.0.md) include installation, validation and data ownership.
+
 ## 0.3.4 - 2026-12-01
 
 - Refresh the complete public FoxRE and official wiki documentation, including current V Framework aliases and read-only Wwise WWU preset text.

@@ -5,6 +5,7 @@ import re
 from urllib.parse import urlsplit
 
 from .knowledge import links
+from . import attribution
 
 # Commands are implementation-owned. Wiki content never becomes an executable command.
 ADAPTERS = {
@@ -147,7 +148,10 @@ class Catalog:
         self.config=config
 
     def all(self):
-        return json.loads((self.config.data/"catalog.json").read_text(encoding="utf-8"))
+        entries = json.loads((self.config.data/"catalog.json").read_text(encoding="utf-8"))
+        for entry in entries:
+            entry["attribution"] = attribution.describe(entry["id"], revision=entry.get("source_revision"))
+        return entries
 
     def installed(self):
         path=self.config.data/"installed-tools.json"
@@ -177,7 +181,7 @@ class Catalog:
     def list(self,query="",offset=0,limit=50,kind=""):
         entries=[e for e in self.all() if (not query or query.lower() in json.dumps(e).lower()) and (not kind or e["kind"]==kind)]
         offset,limit=max(0,offset),max(1,min(limit,100))
-        return {"total":len(entries),"tools":[{k:e[k] for k in ["id","name","kind","integration","wiki_pages","source_pages"]} for e in entries[offset:offset+limit]],"next_offset":offset+limit if offset+limit<len(entries) else None,
+        return {"total":len(entries),"tools":[{k:e[k] for k in ["id","name","kind","integration","wiki_pages","source_pages","attribution"]} for e in entries[offset:offset+limit]],"next_offset":offset+limit if offset+limit<len(entries) else None,
                 "coverage_note":"Includes wiki tools, repository links, external tool links, suite components, supplied sources and cached discovery results. Linked repositories may be research, not runnable tools. external_resources exposes every indexed external link."}
 
     def get(self, tool_id):

@@ -1,3 +1,44 @@
+# MGSV MCP 0.4.0 verification
+
+Checked on December 15, 2026 with Windows and Python 3.11. These results describe a source checkout with private test indexes. A fresh installation builds its own indexes. The source package contains no game files, lookup dictionaries, user settings, third-party binaries or private caches.
+
+## What passed
+
+- **141 offline tests** covered the tool contract, indexing, recovery, conflicting and missing results, credit consistency and package exclusions. The PowerShell setup script passed a parser check.
+- A fresh stdio client found **32 tools, two resources and one prompt**. Both lookup repositories appeared in ordinary searches, reverse hash lookup, the research prompt and the default examples for all **12 workflows**. Every workflow reference resolved. The client checked wiki, FoxRE, catalog, source links, ambiguous hashes and three credit export formats. The tool release test used a simulated GitHub response.
+- The release checks found **55 configured sources and 229 credited catalog entries**. The [repository review](SOURCE-CREDITS.md#original-repositories-and-forks) distinguishes parent and upstream projects for 19 forks, confirms three moved projects by ID and flags three unavailable historical links. Project credit does not establish every individual discovery. The historical Save Manager developer remains unconfirmed. The Ravioli Game Tools credit relies on secondary evidence.
+- The first review found missing attribution in abbreviated tool listings, release results and workflow references. Client tests exposed ambiguous wiki titles and a web reference without a Git revision. The corrected references use specific wiki paths and the actual FoxBrowser review date. The release gate also caught a missing fork permalink during regeneration.
+
+## Lookup coverage at the reviewed commits
+
+| Collection | Files inventoried | Indexed | Empty | Excluded | Unsupported | Indexed over 2 MB |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [TinManTex](https://github.com/TinManTex/mgsv-lookup-strings/tree/0d50b08a0e348e270abfff1c97cebf4454ac2b83) | 271,280 | 270,063 | 1,133 | 83 | 1 | 49 |
+| [kapuragu](https://github.com/kapuragu/mgsv-lookup-strings/tree/5762c20fb248fcef67946e0869704fabb99893eb) | 271,387 | 270,160 | 1,142 | 84 | 1 | 52 |
+
+The two inventories cover 542,667 paths. Reuse of identical content and parsing rules left 38,457,385 stored rows. This counts stored observations, including duplicates across files. The SQLite integrity check passed. One file in each collection contained binary data in a text file. Use `lookup_inventory` for per-file reasons. See [worked examples](LOOKUP-GUIDE.md) for inherited lines, a fork addition, cross-title paths and ambiguous matches.
+
+## Documentation coverage
+
+The combined test index held 1,640 documents, 4,200 chunks, 5,873 links and 759 asset references. The [Modding Wiki](https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/tree/9eb6b498d41a5957afc883630b78fb44f4ccd422) check covered 1,417 selected texts, including nine text attachments. Of 4,231 distinct internal link targets, 64 could not be matched locally. A local miss alone cannot establish whether the live site is reachable. All 83 [FoxRE](https://github.com/WannabeCoderLuc/foxre-wiki/tree/6923a407ccc66237823f42f5a7b03219a93090ad) document bodies and 39 forms of 13 redirects matched. [Maintenance checks](SOURCE-MAINTENANCE.md) cover incremental refresh, unchanged heads, failures and recovery.
+
+## Reproduce the checks
+
+From the source checkout with the project environment active and the test dependency from `pyproject.toml` available, run the first two commands offline. The remaining checks use a populated local home with both lookup snapshots and the reviewed documentation. Later upstream revisions may change fixture results.
+
+```powershell
+python -m pytest -q -p no:cacheprovider
+python scripts/check_release.py
+python scripts/check_lookup_session.py
+python scripts/verify_community.py
+```
+
+Use `python scripts/check_release.py --render-credits` after reviewing source records. Update the source manifest after reviewing the exact public file list and file hashes. Run `python scripts/check_release.py --zip MGSV-MCP-0.4.0-source.zip` for a source-only distribution. To restore prior software, use a separate checkout of [0.3.4](https://github.com/arsenal-pt/MGSV-MCP/commit/44744801b663e6c041cfc1da9e7ed3a28ae0fa4d) with its compatible data backup and reconnect your client. See [source rollback](SOURCE-MAINTENANCE.md) for documentation changes and [lookup rollback](LOOKUP-GUIDE.md) for dictionaries.
+
+No upstream converter or game was run for this verification. A search result alone cannot demonstrate gameplay compatibility.
+
+---
+
 # Validation of version 0.3.4
 
 Checked on Windows/Python 3.11 on December 1, 2026.

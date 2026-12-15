@@ -16,3 +16,10 @@ Contributions should be compatible with GPL-3.0-only for eligible original code.
 ## Preserve upstream attribution
 
 When adding or changing an adapter/reference, name the original creator and credited contributors, link the primary project, distinguish fork maintenance from original authorship, and update CREDITS.md plus the attribution index/records. Preserve applicable upstream notices. If an author is unknown, mark the gap explicitly and supply evidence with corrections; do not infer sole authorship from a repository owner.
+
+
+## Credit corrections
+
+If we missed you, used the wrong name or described a contribution inaccurately, please [open an issue](https://github.com/arsenal-pt/MGSV-MCP/issues/new) or propose an edit. Include your preferred public handle, the project or entry, your role and a public link to the relevant work. A commit, readme, guide or release page is helpful. Please keep personal details, private messages and game files out of the report.
+
+For maintainers, update the source entry and its evidence in the [credit register](docs/tool-attribution.json). Preserve earlier authors, identify the work added by a fork, and keep uploader, researcher and creator roles separate. Check the [lookup guide](docs/LOOKUP-CREDITS.md) for lookup-specific exports. Rebuild the readable credit table and run the release checks before publishing. Thank you for helping us keep this record accurate.

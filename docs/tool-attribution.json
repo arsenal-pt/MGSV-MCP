@@ -1,6 +1,6 @@
 {
   "date": "2026-10-15",
-  "scope": "Historical211-entry catalog; references and fork ownership are distinguished from original authorship",
+  "scope": "Historical 211-entry catalog with two lookup attribution records reviewed separately on 2026-12-15",
   "wiki_revision": "2326cdf753a6fcfefb1867dd66ed97a078d4d114",
   "evidence": "Pinned wiki dev infoboxes, linked public repository identities and named upstream README/publisher credits; incomplete historical authorship explicitly marked",
   "entries": [
@@ -128,9 +128,9 @@
     {
       "id": "foxkit",
       "name": "FoxKit",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "named project credit",
-      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/FoxKit.md",
+      "credit": "youarebritish (FoxKit 1), Joey35233 (FoxKit 3), Yazed0071 (texture and shader support) and project contributors",
+      "attribution_type": "Version-specific wiki credits and the FoxKit 3 contribution history",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/9eb6b498d41a5957afc883630b78fb44f4ccd422/wiki/FoxKit.md#L1-L9",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/FoxKit/",
         "https://github.com/Joey35233/FoxKit-3",
@@ -193,9 +193,9 @@
     {
       "id": "grxarraytool",
       "name": "GrxArrayTool",
-      "credit": "kapuragu and project contributors",
-      "attribution_type": "named project credit",
-      "source": "https://github.com/kapuragu/GrxArrayTool",
+      "credit": "kapuragu, youarebritish (LbaTool source and help credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/GrxArrayTool/blob/3c5008c827b84d54cec882571770fea430ff9269/README.md",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/GRXLA/",
         "https://github.com/kapuragu/GrxArrayTool"
@@ -405,9 +405,9 @@
     {
       "id": "link:fmdl-studio-v2-merging-models-w-blender-www-youtube-com",
       "name": "Fmdl Studio v2: Merging Models w/ Blender",
-      "credit": "MGSV Modding Wiki contributors (documentation); original tool creator not identified in retained page",
-      "attribution_type": "documentation credit; tool authorship unresolved",
-      "source": "https://mgsvmoddingwiki.github.io/Guides/",
+      "credit": "splee5556 (tutorial), BobDoleOwndU and FMDL Studio v2 contributors (tool)",
+      "attribution_type": "video channel and separately credited tool",
+      "source": "https://www.youtube.com/watch?v=0Z5Pt9EkUZM",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Guides/",
         "https://www.youtube.com/watch?v=0Z5Pt9EkUZM"
@@ -467,9 +467,9 @@
     {
       "id": "link:ravioli-game-tools-www-scampers-org",
       "name": "Ravioli Game tools",
-      "credit": "Ravioli Game Tools author at the Scampers project; individual name not verified",
-      "attribution_type": "upstream project credit; individual authorship unresolved",
-      "source": "https://www.scampers.org/steve/sms/other.htm",
+      "credit": "Ravioli Game Tools at Scampers, attributed to Stefan Mayr by AlternativeTo",
+      "attribution_type": "secondary developer credit",
+      "source": "https://alternativeto.net/software/ravioli-game-tools/about/",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/How_to_replace_sounds/",
         "https://www.scampers.org/steve/sms/other.htm"
@@ -585,9 +585,9 @@
     {
       "id": "metal-gear-solid-v-save-manager",
       "name": "Metal Gear Solid V Save Manager",
-      "credit": "MGSV Modding Wiki contributors (documentation); original tool creator not identified in retained page",
-      "attribution_type": "documentation credit; tool authorship unresolved",
-      "source": "https://mgsvmoddingwiki.github.io/Metal_Gear_Solid_V_Save_Manager/",
+      "credit": "MGSV Modding Wiki contributors (documentation), thatsafy/MGSV_Save_Switcher (historical repository)",
+      "attribution_type": "project link preserved in the original wiki. Individual developer unconfirmed",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/098dfd98aab8e20c1a04eee08a69647363525613/wiki/Metal_Gear_Solid_V_Save_Manager.md",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Metal_Gear_Solid_V_Save_Manager/"
       ],
@@ -607,9 +607,9 @@
     {
       "id": "mgsv-qar-tool",
       "name": "MGSV QAR Tool (Sergeanur, legacy)",
-      "credit": "Atvaark and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/Atvaark/TPP.FileFormats",
+      "credit": "Sergeanur (original QAR Tool v1.3), Atvaark (format research and reference)",
+      "attribution_type": "Tool author identified by Atvaark in the pinned README",
+      "source": "https://github.com/Atvaark/TPP.FileFormats/blob/57909d78ee6090723882311190c381843b1b4814/README.md#L15-L17",
       "project_urls": [
         "https://github.com/Atvaark/TPP.FileFormats"
       ],
@@ -1154,8 +1154,8 @@
     {
       "id": "repo:joey35233/fmdl-studio-v2",
       "name": "Joey35233/FMDL-Studio-v2",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "Joey35233 (fork) and the original team including BobDoleOwndU, Joey35233, youarebritish (sai), Tex, Highflex, revel8n, Jayveerk, cra0kalo, HeartlessSeph",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/Joey35233/FMDL-Studio-v2",
       "project_urls": [
         "https://github.com/Joey35233",
@@ -1166,8 +1166,8 @@
     {
       "id": "repo:joey35233/foxkit",
       "name": "Joey35233/FoxKit",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "Joey35233 (fork), youarebritish and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/Joey35233/FoxKit",
       "project_urls": [
         "https://github.com/Joey35233",
@@ -1204,8 +1204,8 @@
     {
       "id": "repo:joey35233/foxlib",
       "name": "Joey35233/FoxLib",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "Joey35233 (fork), youarebritish and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/Joey35233/FoxLib",
       "project_urls": [
         "https://github.com/Joey35233",
@@ -1265,8 +1265,8 @@
     {
       "id": "repo:joey35233/mtartool",
       "name": "Joey35233/MtarTool",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "Joey35233 (fork), BobDoleOwndU and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/Joey35233/MtarTool",
       "project_urls": [
         "https://github.com/Joey35233",
@@ -1301,8 +1301,8 @@
     {
       "id": "repo:joey35233/traptool",
       "name": "Joey35233/TrapTool",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "Joey35233 (fork), kapuragu and upstream contributors, youarebritish (LbaTool source credit)",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/Joey35233/TrapTool",
       "project_urls": [
         "https://github.com/Joey35233",
@@ -1313,8 +1313,8 @@
     {
       "id": "repo:joey35233/twpftool",
       "name": "Joey35233/TwpfTool",
-      "credit": "Joey35233 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "Joey35233 (fork), youarebritish and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/Joey35233/TwpfTool",
       "project_urls": [
         "https://github.com/Joey35233",
@@ -1325,9 +1325,9 @@
     {
       "id": "repo:josephzoeller/filemonolith",
       "name": "JosephZoeller/FileMonolith",
-      "credit": "JosephZoeller and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/JosephZoeller/FileMonolith",
+      "credit": "Morbidslinky and project contributors",
+      "attribution_type": "Moved project verified by GitHub repository ID",
+      "source": "https://github.com/morbidslinky/FileMonolith",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Unpacking_and_Organizing_Game_Files/",
         "https://github.com/JosephZoeller/FileMonolith"
@@ -1337,9 +1337,9 @@
     {
       "id": "repo:josephzoeller/gzstool",
       "name": "JosephZoeller/GzsTool",
-      "credit": "JosephZoeller and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/JosephZoeller/GzsTool",
+      "credit": "morbidslinky (fork), TinManTex (parent fork), Atvaark and upstream contributors, BobDoleOwndU (earlier fork)",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
+      "source": "https://github.com/morbidslinky/GzsTool",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/File_Monolith/",
         "https://github.com/morbidslinky/FileMonolith/blob/cd5440857238c21aa9e6174803d211cf3543b630/README.md",
@@ -1351,8 +1351,8 @@
       "id": "repo:josephzoeller/soc",
       "name": "JosephZoeller/SOC",
       "credit": "Morbidslinky and project contributors",
-      "attribution_type": "named project credit",
-      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/SideOp_Companion.md",
+      "attribution_type": "Moved project verified by GitHub repository ID",
+      "source": "https://github.com/morbidslinky/SOC",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Create_a_Custom_Map/",
         "https://mgsvmoddingwiki.github.io/SideOp_Companion/",
@@ -1363,9 +1363,9 @@
     {
       "id": "repo:kapuragu/foxengine.translationtool",
       "name": "kapuragu/FoxEngine.TranslationTool",
-      "credit": "kapuragu and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/kapuragu/FoxEngine.TranslationTool",
+      "credit": "kapuragu (fork maintainer), TinManTex (fork parent), Atvaark (original source), Joey (sorting research credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/FoxEngine.TranslationTool/blob/fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2/README.md",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Localization/",
         "https://github.com/kapuragu/FoxEngine.TranslationTool"
@@ -1417,14 +1417,60 @@
     {
       "id": "repo:kapuragu/mgsv-lookup-strings",
       "name": "kapuragu/mgsv-lookup-strings",
-      "credit": "kapuragu and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/kapuragu/mgsv-lookup-strings",
+      "credit": "kapuragu (fork maintainer and contributor) of TinManTex's original project with unknown321 and community contributors",
+      "attribution_type": "repository history and project notes",
+      "source": "https://github.com/kapuragu/mgsv-lookup-strings/blob/5762c20fb248fcef67946e0869704fabb99893eb/Readme.txt",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Quark_System/",
         "https://github.com/kapuragu/mgsv-lookup-strings"
       ],
-      "repository": "kapuragu/mgsv-lookup-strings"
+      "repository": "kapuragu/mgsv-lookup-strings",
+      "lookup": {
+        "owner": "kapuragu",
+        "repository": "kapuragu/mgsv-lookup-strings",
+        "revision": "5762c20fb248fcef67946e0869704fabb99893eb",
+        "url": "https://github.com/kapuragu/mgsv-lookup-strings/tree/5762c20fb248fcef67946e0869704fabb99893eb",
+        "role": "fork maintainer and contributor",
+        "credit": "kapuragu (fork maintainer and contributor) of TinManTex's original project with unknown321 and community contributors",
+        "original": "TinManTex",
+        "contributors": [
+          "unknown321"
+        ],
+        "inherited_contributors": [
+          "youarebritish",
+          "secaproject",
+          "unknown321"
+        ],
+        "acknowledgments": [
+          "Bob",
+          "Joey",
+          "joey",
+          "sai",
+          "retali8",
+          "Highflex",
+          "unknown"
+        ],
+        "related_work": {},
+        "license": "No license identified at the reviewed pins. No redistribution permission inferred.",
+        "reviewed_revision": "5762c20fb248fcef67946e0869704fabb99893eb",
+        "review_current": true,
+        "evidence": {
+          "project": "https://github.com/kapuragu/mgsv-lookup-strings/blob/5762c20fb248fcef67946e0869704fabb99893eb/Readme.txt#L1-L16",
+          "history": "https://github.com/kapuragu/mgsv-lookup-strings/commits/5762c20fb248fcef67946e0869704fabb99893eb",
+          "origin": "https://github.com/TinManTex/mgsv-lookup-strings/commit/1b621dd0bc4c96535bb489d5edf7727df3a7054e"
+        }
+      },
+      "contribution_evidence": {
+        "kapuragu": "https://github.com/kapuragu/mgsv-lookup-strings/commit/5762c20fb248fcef67946e0869704fabb99893eb",
+        "unknown321": "https://github.com/kapuragu/mgsv-lookup-strings/commit/fdf6c677b389b6189b40af7dcb69f54c40b16837",
+        "Joey": "https://github.com/kapuragu/mgsv-lookup-strings/commit/c053e12c6b78db876d8f5c48ded83428eae9da63",
+        "sai": "https://github.com/kapuragu/mgsv-lookup-strings/commit/c053e12c6b78db876d8f5c48ded83428eae9da63",
+        "retali8": "https://github.com/kapuragu/mgsv-lookup-strings/commit/17d8afb13fde3e56d8e0fe6956c93b6ca6297cd8",
+        "Highflex": "https://github.com/kapuragu/mgsv-lookup-strings/commit/b8d06a4c1256d1676a6ac732810bebeffe95bd11",
+        "unknown": "https://github.com/kapuragu/mgsv-lookup-strings/commit/eaa89326a13c24c2f600177b657745d9e1ff96b3",
+        "Bob": "https://github.com/kapuragu/mgsv-lookup-strings/commit/568369124b502e565b081076c8f204ef6386072f",
+        "joey": "https://github.com/kapuragu/mgsv-lookup-strings/commit/d41d5e11730ffef542d76cefbd6c072f863b72a7"
+      }
     },
     {
       "id": "repo:kapuragu/rdftool",
@@ -1573,8 +1619,8 @@
     {
       "id": "repo:mxmstr/mgsv_emulator",
       "name": "mxmstr/mgsv_emulator",
-      "credit": "mxmstr and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "mxmstr (fork), unknown321 and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/mxmstr/mgsv_emulator",
       "project_urls": [
         "https://github.com/unknown321/mgsv_emulator/blob/adb0f91db5077ed9ad260b288e9bc76bd3d2805d/README.md",
@@ -1683,7 +1729,7 @@
       "id": "repo:ryochan7/ds4windows",
       "name": "Ryochan7/DS4Windows",
       "credit": "Ryochan7 and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "attribution_type": "Historical project credit. GitHub returned 404 on 2026-12-15. Current maintainership unverified.",
       "source": "https://github.com/Ryochan7/DS4Windows",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Troubleshooting/",
@@ -1720,7 +1766,7 @@
       "id": "repo:thehuntingparty/expl-map-tpp",
       "name": "TheHuntingParty/EXPL-MAP-TPP",
       "credit": "TheHuntingParty and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "attribution_type": "Historical project credit. GitHub returned 404 on 2026-12-15. Current maintainership unverified.",
       "source": "https://github.com/TheHuntingParty/EXPL-MAP-TPP",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Custom_Locations_List/",
@@ -1745,7 +1791,7 @@
       "id": "repo:thehuntingparty/tpp-sahelanthropus",
       "name": "TheHuntingParty/TPP-sahelanthropus",
       "credit": "TheHuntingParty and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "attribution_type": "Historical project credit. GitHub returned 404 on 2026-12-15. Current maintainership unverified.",
       "source": "https://github.com/TheHuntingParty/TPP-sahelanthropus",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Custom_Locations_List/",
@@ -1782,8 +1828,8 @@
     {
       "id": "repo:tinmantex/foxengine.translationtool",
       "name": "TinManTex/FoxEngine.TranslationTool",
-      "credit": "TinManTex and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "TinManTex (fork), Atvaark and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/TinManTex/FoxEngine.TranslationTool",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Hash_Wrangling/",
@@ -1794,8 +1840,8 @@
     {
       "id": "repo:tinmantex/gzstool",
       "name": "TinManTex/GzsTool",
-      "credit": "TinManTex and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "TinManTex (fork), BobDoleOwndU (parent fork), Atvaark and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/TinManTex/GzsTool",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Hash_Wrangling/",
@@ -1860,9 +1906,9 @@
     {
       "id": "repo:tinmantex/mgsv-lookup-strings",
       "name": "MGSV lookup dictionaries",
-      "credit": "TinManTex and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/TinManTex/mgsv-lookup-strings",
+      "credit": "TinManTex (original repository creator and maintainer) with youarebritish, secaproject, unknown321 and community contributors",
+      "attribution_type": "repository history and project notes",
+      "source": "https://github.com/TinManTex/mgsv-lookup-strings/tree/0d50b08a0e348e270abfff1c97cebf4454ac2b83",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/External_modding_resources/",
         "https://mgsvmoddingwiki.github.io/FRT/",
@@ -1870,7 +1916,75 @@
         "https://mgsvmoddingwiki.github.io/Hash_Wrangling/",
         "https://mgsvmoddingwiki.github.io/LangTool/"
       ],
-      "repository": "TinManTex/mgsv-lookup-strings"
+      "repository": "TinManTex/mgsv-lookup-strings",
+      "lookup": {
+        "owner": "TinManTex",
+        "repository": "TinManTex/mgsv-lookup-strings",
+        "revision": "0d50b08a0e348e270abfff1c97cebf4454ac2b83",
+        "url": "https://github.com/TinManTex/mgsv-lookup-strings/tree/0d50b08a0e348e270abfff1c97cebf4454ac2b83",
+        "role": "original repository creator and maintainer",
+        "credit": "TinManTex (original repository creator and maintainer) with youarebritish, secaproject, unknown321 and community contributors",
+        "original": "TinManTex",
+        "contributors": [
+          "youarebritish",
+          "secaproject",
+          "unknown321"
+        ],
+        "inherited_contributors": [],
+        "acknowledgments": [
+          "meowsandstuff",
+          "meowsanstuff",
+          "cap",
+          "lambda",
+          "Half Way Lambda",
+          "bob",
+          "morb",
+          "Morbidslinky",
+          "caplag",
+          "callibratedmisshap",
+          "Trikzme",
+          "sai",
+          "emoose",
+          "Mana",
+          "MGSV-QAR-Dictionary-Project contributors",
+          "bobdoleowndu"
+        ],
+        "related_work": {
+          "cstBipBop (dictionary generation methods)": "https://github.com/TinManTex/mgsv-lookup-strings/blob/0d50b08a0e348e270abfff1c97cebf4454ac2b83/Wrangling%20Hashes.txt#L93-L100",
+          "kapuragu (RdfTool) and TinManTex (tool fork)": "https://github.com/TinManTex/mgsv-lookup-strings/blob/0d50b08a0e348e270abfff1c97cebf4454ac2b83/rdf/Info.txt#L2-L4",
+          "kapuragu (SpchTool) and TinManTex (tool fork)": "https://github.com/TinManTex/mgsv-lookup-strings/blob/0d50b08a0e348e270abfff1c97cebf4454ac2b83/spch/Info.txt#L2-L6"
+        },
+        "license": "No license identified at the reviewed pins. No redistribution permission inferred.",
+        "reviewed_revision": "0d50b08a0e348e270abfff1c97cebf4454ac2b83",
+        "review_current": true,
+        "evidence": {
+          "project": "https://github.com/TinManTex/mgsv-lookup-strings/blob/0d50b08a0e348e270abfff1c97cebf4454ac2b83/Readme.txt#L1-L16",
+          "history": "https://github.com/TinManTex/mgsv-lookup-strings/commits/0d50b08a0e348e270abfff1c97cebf4454ac2b83",
+          "origin": "https://github.com/TinManTex/mgsv-lookup-strings/commit/1b621dd0bc4c96535bb489d5edf7727df3a7054e"
+        }
+      },
+      "contribution_evidence": {
+        "TinManTex": "https://github.com/TinManTex/mgsv-lookup-strings/commit/1b621dd0bc4c96535bb489d5edf7727df3a7054e",
+        "youarebritish": "https://github.com/TinManTex/mgsv-lookup-strings/commit/f90e6bbc32f003630a61224637f2db29080b7271",
+        "secaproject": "https://github.com/TinManTex/mgsv-lookup-strings/commit/104f457dbd0384a801850eb36a81371f667920a4",
+        "unknown321": "https://github.com/TinManTex/mgsv-lookup-strings/commit/412c57f500f59779406f454c6257751ab1826807",
+        "meowsandstuff": "https://github.com/TinManTex/mgsv-lookup-strings/commit/1e225aa48c1b75f3d2fc27903c6a0a3d9fc781b8",
+        "meowsanstuff": "https://github.com/TinManTex/mgsv-lookup-strings/commit/af0177d927918f18dbcbb6ef3c0a61e6c0da4214",
+        "cap": "https://github.com/TinManTex/mgsv-lookup-strings/commit/de31de9b077ec9a04c8f23e68dfaa412d92861a7",
+        "lambda": "https://github.com/TinManTex/mgsv-lookup-strings/commit/9ab520981e3657eadc0ee23985b188b429fde594",
+        "Half Way Lambda": "https://github.com/TinManTex/mgsv-lookup-strings/commit/dd85959ec46646382a3b987c1da2fde235d4227b",
+        "bob": "https://github.com/TinManTex/mgsv-lookup-strings/commit/54424f4e5b50a9c5b81b705755d7c4b17ab42cc5",
+        "morb": "https://github.com/TinManTex/mgsv-lookup-strings/commit/54424f4e5b50a9c5b81b705755d7c4b17ab42cc5",
+        "Morbidslinky": "https://github.com/TinManTex/mgsv-lookup-strings/commit/8a200ad66ea0934449dd4f9d5e818c3f210f0649",
+        "caplag": "https://github.com/TinManTex/mgsv-lookup-strings/commit/8a200ad66ea0934449dd4f9d5e818c3f210f0649",
+        "callibratedmisshap": "https://github.com/TinManTex/mgsv-lookup-strings/commit/b464badf63bc44490c0d18d74c7a97682422865e",
+        "Trikzme": "https://github.com/TinManTex/mgsv-lookup-strings/commit/dd6d307126f9bb66a12853909d5be43faf92d163",
+        "sai": "https://github.com/TinManTex/mgsv-lookup-strings/commit/a730b320dda28259cbc3c6a0e49565aea3aa4a0a",
+        "emoose": "https://github.com/TinManTex/mgsv-lookup-strings/commit/d319f9b0964be58eac2accbfca50149bb69b454f",
+        "Mana": "https://github.com/TinManTex/mgsv-lookup-strings/commit/4bbbc0245dced6dee7e9b04cc96b8c07c0623049",
+        "MGSV-QAR-Dictionary-Project contributors": "https://github.com/TinManTex/mgsv-lookup-strings/commit/8f849ae5e2310d375ddb9707735b74eceb59f4fe",
+        "bobdoleowndu": "https://github.com/TinManTex/mgsv-lookup-strings/commit/57f7de278937af2c397c646bd8a198046159bb12"
+      }
     },
     {
       "id": "repo:tinmantex/mgsv_buildmod",
@@ -1900,8 +2014,8 @@
     {
       "id": "repo:tinmantex/mtartool",
       "name": "TinManTex/MtarTool",
-      "credit": "TinManTex and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "TinManTex (fork), BobDoleOwndU and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/TinManTex/MtarTool",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/Hash_Wrangling/",
@@ -1912,7 +2026,7 @@
     {
       "id": "repo:tinmantex/snakebite",
       "name": "SnakeBite and MakeBite source",
-      "credit": "topher-au; TinManTex; Morbidslinky; ZipfsLaw; project contributors",
+      "credit": "topher-au, TinManTex, Morbidslinky, ZipfsLaw, project contributors",
       "attribution_type": "named project credit",
       "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/SnakeBite_Mod_Manager.md",
       "project_urls": [
@@ -2248,8 +2362,8 @@
     {
       "id": "repo:youarebritish/foxlibdumper",
       "name": "youarebritish/FoxLibDumper",
-      "credit": "youarebritish and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "youarebritish (fork), TinManTex and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/youarebritish/FoxLibDumper",
       "project_urls": [
         "https://github.com/youarebritish",
@@ -2309,9 +2423,9 @@
     {
       "id": "repo:youarebritish/mgsv-lookup-strings",
       "name": "youarebritish/mgsv-lookup-strings",
-      "credit": "youarebritish and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
-      "source": "https://github.com/youarebritish/mgsv-lookup-strings",
+      "credit": "youarebritish and contributors (separate fork of the TinManTex collection)",
+      "attribution_type": "discovery reference, outside the indexed pair",
+      "source": "https://api.github.com/repos/youarebritish/mgsv-lookup-strings",
       "project_urls": [
         "https://github.com/youarebritish",
         "https://github.com/youarebritish/mgsv-lookup-strings"
@@ -2321,8 +2435,8 @@
     {
       "id": "repo:youarebritish/mgsv-qar-dictionary-project",
       "name": "youarebritish/MGSV-QAR-Dictionary-Project",
-      "credit": "youarebritish and project contributors",
-      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "credit": "youarebritish (fork), emoose and upstream contributors",
+      "attribution_type": "GitHub fork and upstream project, see the repository review",
       "source": "https://github.com/youarebritish/MGSV-QAR-Dictionary-Project",
       "project_urls": [
         "https://github.com/youarebritish",
@@ -2482,9 +2596,9 @@
     {
       "id": "tcvptool",
       "name": "TcvpTool",
-      "credit": "kapuragu and project contributors",
-      "attribution_type": "named project credit",
-      "source": "https://github.com/kapuragu/TcvpTool",
+      "credit": "kapuragu, youarebritish (LbaTool source and help credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/TcvpTool/blob/6e3c961f838cbc117dca17e17783337d922a753f/README.md",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/File_Formats/",
         "https://github.com/kapuragu/TcvpTool"
@@ -2516,9 +2630,9 @@
     {
       "id": "traptool",
       "name": "TrapTool",
-      "credit": "kapuragu and project contributors",
-      "attribution_type": "named project credit",
-      "source": "https://github.com/kapuragu/TrapTool",
+      "credit": "kapuragu, youarebritish (LbaTool source credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/TrapTool/blob/db64e59e41c96f4c91b4f44654f41acb71dc29b8/README.md",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/TRAP/",
         "https://github.com/kapuragu/TrapTool"
@@ -2550,9 +2664,9 @@
     {
       "id": "v-framework",
       "name": "V Framework",
-      "credit": "Yazed0071 and project contributors",
-      "attribution_type": "wiki creator credit",
-      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/V_Framework.md",
+      "credit": "Yazed0071, MinHook contributors, Lua 5.1 contributors",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/Yazed0071/V_Framework/blob/2df0ae5457c467eeeb44691dcb1b617c9788c759/README.md",
       "project_urls": [
         "https://mgsvmoddingwiki.github.io/V_Framework/",
         "https://www.nexusmods.com/metalgearsolidvtpp/mods/2486",
@@ -2642,5 +2756,805 @@
       ],
       "repository": "ZipfsLaw/Zeta"
     }
-  ]
+  ],
+  "current_review": "2026-12-15",
+  "current": [
+    {
+      "id": "repo:wannabecoderluc/foxre-wiki",
+      "name": "FoxRE Fox Engine reverse engineering library",
+      "credit": "WannabeCoderLuc / Luc (FoxRE), FoxRE contributors and cited community researchers",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/WannabeCoderLuc/foxre-wiki/blob/6923a407ccc66237823f42f5a7b03219a93090ad/docs/library/mcp-server.md",
+      "license_note": "No license identified in the reviewed FoxRE wiki tree. Link to the original research and keep its cache private.",
+      "reviewed_revision": "6923a407ccc66237823f42f5a7b03219a93090ad"
+    },
+    {
+      "id": "repo:unknown321/mgsv_emulator",
+      "name": "MGSV emulator (historical)",
+      "credit": "unknown321 and project contributors",
+      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "source": "https://github.com/unknown321/mgsv_emulator",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:alicealys/tpp-server-emulator",
+      "name": "TPP server emulator",
+      "credit": "alicealys and project contributors, unknown321 (acknowledged MGSV emulator project)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/alicealys/tpp-server-emulator/tree/2b291d43447e7f042289935ab379cb8eabcf7d0c",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_revision": "2b291d43447e7f042289935ab379cb8eabcf7d0c"
+    },
+    {
+      "id": "repo:mxmstr/nucleusgamefixes",
+      "name": "Nucleus Game Fixes: MGSV research",
+      "credit": "mxmstr and project contributors",
+      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "source": "https://github.com/mxmstr/NucleusGameFixes",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "topic:mgsv",
+      "name": "MGSV GitHub topic",
+      "credit": "Individual repository authors in the MGSV topic, GitHub hosts discovery",
+      "attribution_type": "discovery index, not one tool author",
+      "source": "https://github.com/topics/mgsv",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:joey35233/foxkit-3",
+      "name": "FoxKit 3",
+      "credit": "Joey35233 and FoxKit 3 contributors, Yazed0071 (texture import and shader support), youarebritish (original FoxKit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/Joey35233/FoxKit-3/tree/45169ba3ecb93b215caf98303e83a13b66c780b0",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_revision": "45169ba3ecb93b215caf98303e83a13b66c780b0"
+    },
+    {
+      "id": "profile:joey35233",
+      "name": "Joey35233 MGSV projects",
+      "credit": "joey35233",
+      "attribution_type": "named profile discovery source",
+      "source": "https://github.com/Joey35233",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:youarebritish/foxkit",
+      "name": "FoxKit (youarebritish)",
+      "credit": "youarebritish and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/FoxKit.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "profile:youarebritish",
+      "name": "youarebritish MGSV projects",
+      "credit": "youarebritish",
+      "attribution_type": "named profile discovery source",
+      "source": "https://github.com/youarebritish",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:morbidslinky/soc",
+      "name": "SideOp Companion (SOC)",
+      "credit": "Morbidslinky and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/SideOp_Companion.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "wiki:morbidslinky/soc",
+      "name": "SideOp Companion guides",
+      "credit": "Morbidslinky and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/SideOp_Companion.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:unknown321/fuse",
+      "name": "fuse",
+      "credit": "unknown321 and project contributors",
+      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "source": "https://github.com/unknown321/fuse",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:morbidslinky/filemonolith",
+      "name": "File Monolith toolset",
+      "credit": "Morbidslinky and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/File_Monolith.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:bobdoleowndu/fmdl-studio-v2",
+      "name": "FMDL Studio V2 publisher source",
+      "credit": "BobDoleOwndU, Joey35233, youarebritish (sai), Tex, Highflex, revel8n, Jayveerk, cra0kalo, HeartlessSeph",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/BobDoleOwndU/FMDL-Studio-v2/blob/d580b94215cc007df6c38bdb0bfce6a0f30e4701/README.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:bobdoleowndu/fvtwool",
+      "name": "FvTwool publisher source",
+      "credit": "BobDoleOwndU and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/FvTwool.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:tinmantex/snakebite",
+      "name": "SnakeBite and MakeBite source",
+      "credit": "topher-au, TinManTex, Morbidslinky, ZipfsLaw, project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/SnakeBite_Mod_Manager.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:tinmantex/infiniteheaven",
+      "name": "Infinite Heaven source",
+      "credit": "TinManTex and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/Infinite_Heaven.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:tinmantex/ihhook",
+      "name": "IHHook source and developer notes",
+      "credit": "TinManTex, ZipfsLaw, project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/IHHook.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:zipfslaw/zeta",
+      "name": "Zeta framework source",
+      "credit": "ZipfsLaw and project contributors",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/blob/2326cdf753a6fcfefb1867dd66ed97a078d4d114/wiki/Zeta.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:mctrollin/fox_engine_mtar_tools_blender",
+      "name": "Fox Engine MTAR Tools for Blender",
+      "credit": "mctrollin and project contributors",
+      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "source": "https://github.com/mctrollin/fox_engine_mtar_tools_blender",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:chocmake/mgsv-normal-map-channels-converter",
+      "name": "MGSV Normal Map Channels Converter",
+      "credit": "chocmake and project contributors",
+      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "source": "https://github.com/chocmake/MGSV-Normal-Map-Channels-Converter",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:tinmantex/mgsv-lookup-strings",
+      "name": "MGSV lookup dictionaries · TinManTex original",
+      "credit": "TinManTex (original repository creator and maintainer) with youarebritish, secaproject, unknown321 and community contributors",
+      "attribution_type": "repository history and project notes",
+      "source": "https://github.com/TinManTex/mgsv-lookup-strings/blob/0d50b08a0e348e270abfff1c97cebf4454ac2b83/Readme.txt",
+      "license_note": "No license identified at the reviewed revision. Keep local data out of releases. See docs/LOOKUP-CREDITS.md for acknowledgments and role evidence.",
+      "reviewed_revision": "0d50b08a0e348e270abfff1c97cebf4454ac2b83"
+    },
+    {
+      "id": "repo:kapuragu/mgsv-lookup-strings",
+      "name": "MGSV lookup dictionaries · kapuragu fork",
+      "credit": "kapuragu (fork maintainer and contributor) of TinManTex's original project with unknown321 and community contributors",
+      "attribution_type": "repository history and project notes",
+      "source": "https://github.com/kapuragu/mgsv-lookup-strings/blob/5762c20fb248fcef67946e0869704fabb99893eb/Readme.txt",
+      "license_note": "No license identified at the reviewed revision. Keep local data out of releases. See docs/LOOKUP-CREDITS.md for acknowledgments and role evidence.",
+      "reviewed_revision": "5762c20fb248fcef67946e0869704fabb99893eb"
+    },
+    {
+      "id": "repo:bnnm/wwiser",
+      "name": "wwiser Wwise bank inspector",
+      "credit": "bnnm and project contributors",
+      "attribution_type": "repository owner/maintainers; not a complete authorship claim",
+      "source": "https://github.com/bnnm/wwiser",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "wiki:bobdoleowndu/fmdl-studio-v2",
+      "name": "FMDL Studio V2 author guides",
+      "credit": "BobDoleOwndU, Joey35233, youarebritish (sai), Tex, Highflex, revel8n, Jayveerk, cra0kalo, HeartlessSeph",
+      "attribution_type": "named project credit",
+      "source": "https://github.com/BobDoleOwndU/FMDL-Studio-v2/blob/d580b94215cc007df6c38bdb0bfce6a0f30e4701/README.md",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:captainzero93/fox_parser",
+      "name": "Fox_Parser format toolkit",
+      "credit": "captainzero93 (publisher); upstream Fox_Parser contributors",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/captainzero93/Fox_Parser/blob/e889474b7aa80a2dacc08e2cca6a997baad2f013/README.md",
+      "license_note": "No license file found in the reviewed repository; do not infer redistribution permission.",
+      "reviewed_revision": "e889474b7aa80a2dacc08e2cca6a997baad2f013"
+    },
+    {
+      "id": "repo:captainzero93/mgsv-texturestreamerfixes",
+      "name": "MGSV TextureStreamerFixes",
+      "credit": "captainzero93 (GitHub publisher and MIT copyright), Choom Raider (Nexus creator display name), ChoomRaider (Nexus uploader), ClearEdge (device/adapter VRAM method), Infinite Heaven and MGSV_HookSample contributors, TsudaKageyu / MinHook",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/captainzero93/MGSV-TextureStreamerFixes/blob/9d27b597affe7fceb4066f09ea3e150621d480c9/README.md",
+      "license_note": "MIT at the reviewed commit; underlying game assets remain separately governed.",
+      "reviewed_revision": "9d27b597affe7fceb4066f09ea3e150621d480c9"
+    },
+    {
+      "id": "repo:oldbanana12/obj2nav2",
+      "name": "Obj2Nav2 NAV2 authoring utility",
+      "credit": "oldbanana12 / OldBanana12",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/oldbanana12/Obj2Nav2/blob/ecad569749ed673fc6de711187da8a2a8388d29a/README.md",
+      "license_note": "No license file found in the reviewed repository.",
+      "reviewed_revision": "ecad569749ed673fc6de711187da8a2a8388d29a"
+    },
+    {
+      "id": "repo:oldbanana12/nav2parser",
+      "name": "Nav2Parser (OldBanana12 fork)",
+      "credit": "oldbanana12 / OldBanana12, BobDoleOwndU (explicit original project credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/oldbanana12/Nav2Parser/blob/e90a3e9d218a04fb04ad5c0a52effc584aa38987/README.md",
+      "license_note": "No license file found in the reviewed fork.",
+      "reviewed_revision": "e90a3e9d218a04fb04ad5c0a52effc584aa38987"
+    },
+    {
+      "id": "repo:oldbanana12/nav2",
+      "name": "NAV2 format notes and 010 Editor template",
+      "credit": "oldbanana12 / OldBanana12",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/oldbanana12/Nav2/blob/c97659afd9aaf5d9d33353fa9c3afa4f58e45497/README.md",
+      "license_note": "No license file found in the reviewed repository.",
+      "reviewed_revision": "c97659afd9aaf5d9d33353fa9c3afa4f58e45497"
+    },
+    {
+      "id": "repo:kapuragu/nav2_blender",
+      "name": "nav2_blender visualization add-on",
+      "credit": "JinMar (original add-on, README), kapuragu (maintainer and MIT copyright), OldBanana12, sai, Bob and other credited format contributors",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/nav2_blender/blob/b9b9f96aab9a65f32ba339b21b6d451ed0add8f3/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "b9b9f96aab9a65f32ba339b21b6d451ed0add8f3"
+    },
+    {
+      "id": "repo:oldbanana12/geomsparser",
+      "name": "GeomsParser geometry inspector",
+      "credit": "oldbanana12 / OldBanana12",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/oldbanana12/GeomsParser/blob/e83fd086affe552b120b32f83e2c0b46ed2fdea0/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "e83fd086affe552b120b32f83e2c0b46ed2fdea0"
+    },
+    {
+      "id": "repo:kapuragu/routesettool",
+      "name": "RouteSetTool FRT source reference",
+      "credit": "kapuragu, youarebritish (FoxKit Route Builder and FoxLib credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/RouteSetTool/blob/dd0cf37d7a05584a537d6e5c3eb711d6183b646d/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "dd0cf37d7a05584a537d6e5c3eb711d6183b646d"
+    },
+    {
+      "id": "repo:kapuragu/traptool",
+      "name": "TrapTool publisher source",
+      "credit": "kapuragu, youarebritish (LbaTool source credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/TrapTool/blob/db64e59e41c96f4c91b4f44654f41acb71dc29b8/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "db64e59e41c96f4c91b4f44654f41acb71dc29b8"
+    },
+    {
+      "id": "repo:kapuragu/tcvptool",
+      "name": "TcvpTool publisher source",
+      "credit": "kapuragu, youarebritish (LbaTool source and help credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/TcvpTool/blob/6e3c961f838cbc117dca17e17783337d922a753f/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "6e3c961f838cbc117dca17e17783337d922a753f"
+    },
+    {
+      "id": "repo:kapuragu/twpfxmltool",
+      "name": "TwpfXmlTool weather parameter utility",
+      "credit": "kapuragu",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/TwpfXmlTool/blob/f15c365a2ae2169003a0effe30c7b5540a1a3113/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "f15c365a2ae2169003a0effe30c7b5540a1a3113"
+    },
+    {
+      "id": "repo:kapuragu/grxarraytool",
+      "name": "GrxArrayTool publisher source",
+      "credit": "kapuragu, youarebritish (LbaTool source and help credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/GrxArrayTool/blob/3c5008c827b84d54cec882571770fea430ff9269/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "3c5008c827b84d54cec882571770fea430ff9269"
+    },
+    {
+      "id": "repo:kapuragu/lpshtool",
+      "name": "LpshTool experimental lighting research",
+      "credit": "kapuragu",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/LpshTool/blob/e235a9943f61ae303f3131a599d27bcc7da167fc/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "e235a9943f61ae303f3131a599d27bcc7da167fc"
+    },
+    {
+      "id": "repo:yazed0071/v_framework",
+      "name": "V Framework publisher source",
+      "credit": "Yazed0071, MinHook contributors, Lua 5.1 contributors",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/Yazed0071/V_Framework/blob/2df0ae5457c467eeeb44691dcb1b617c9788c759/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "2df0ae5457c467eeeb44691dcb1b617c9788c759"
+    },
+    {
+      "id": "repo:yazed0071/fnttool",
+      "name": "fntTool glyph/atlas source reference",
+      "credit": "Yazed0071",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/Yazed0071/fntTool/blob/d09479b8bb151c3a4e0b81e1e87ecf714604347a/README.md",
+      "license_note": "Apache-2.0 at the reviewed commit.",
+      "reviewed_revision": "d09479b8bb151c3a4e0b81e1e87ecf714604347a"
+    },
+    {
+      "id": "repo:kapuragu/foxengine.translationtool",
+      "name": "FoxEngine.TranslationTool maintained fork",
+      "credit": "kapuragu (fork maintainer), TinManTex (fork parent), Atvaark (original source), Joey (sorting research credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/kapuragu/FoxEngine.TranslationTool/blob/fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2/README.md",
+      "license_note": "MIT at the reviewed commit.",
+      "reviewed_revision": "fbd91e5d6d69bedcfb829f2bcb3fe1c50ffd73a2"
+    },
+    {
+      "id": "ninja-ripper",
+      "name": "Ninja Ripper 1.7.1 (free legacy)",
+      "credit": "black_ninja / blackninja (Ninja Ripper), 3Doomer (GIMS Evo), Tosyk (guide)",
+      "attribution_type": "verified publisher credit",
+      "source": "https://cgig.ru/2012/10/ho-to-use-ninja-ripper/comment-page-19/",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "mgsv-batch-unpacker",
+      "name": "MGSV Batch Unpacker",
+      "credit": "CantStoptheBipBop, upstream file credits retained",
+      "attribution_type": "verified publisher credit",
+      "source": "https://www.nexusmods.com/metalgearsolidvtpp/mods/358",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "tutorial:mgsv-lua-nexus139",
+      "name": "MGSV Lua Modding Tutorial",
+      "credit": "The Iron Rose (creator), Vazeron1 (uploader)",
+      "attribution_type": "verified publisher credit",
+      "source": "https://www.nexusmods.com/metalgearsolidvtpp/mods/139",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "steam:547190360",
+      "name": "MGSV TPP Model File Locations (Steam guide)",
+      "credit": "Detective Sadist (guide), Kaz also credited for a model-location contribution",
+      "attribution_type": "named guide creator and upstream acknowledgement",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=547190360",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "steam:883495538",
+      "name": "MGSV model collection for Source Filmmaker",
+      "credit": "pm58790 (collection), Smug Bastard, LowRider, Majora, mars (listed item creators), original game authors retain asset credit",
+      "attribution_type": "collection curator and listed item creators; reference only",
+      "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=883495538",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "nexus:modders-resources",
+      "name": "Nexus Modders Resources and Tutorials discovery",
+      "credit": "Individual tutorial/mod authors, Nexus Mods hosts discovery",
+      "attribution_type": "discovery index, not one tool author",
+      "source": "https://www.nexusmods.com/games/metalgearsolidvtpp/mods?categoryName=Modders+Resources+and+Tutorials",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "mgsv-qar-tool",
+      "name": "MGSV QAR Tool (Sergeanur, legacy)",
+      "credit": "Sergeanur (original QAR Tool v1.3), Atvaark (format research and reference)",
+      "attribution_type": "Tool author identified by Atvaark in the pinned README",
+      "source": "https://github.com/Atvaark/TPP.FileFormats/blob/57909d78ee6090723882311190c381843b1b4814/README.md#L15-L17",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-10-10"
+    },
+    {
+      "id": "choc-adding-player-motions",
+      "name": "Adding Player Motions (choc / chocmake)",
+      "credit": "choc / chocmake (guide), BobDoleOwndU, amars464 and Shigu (separately credited resources)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/chocmake/chocmake.github.io/blob/2301912bd8694e5abd81044b0e9b15c811cb5772/guides/mgsv-adding-player-motions/index.html",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_revision": "2301912bd8694e5abd81044b0e9b15c811cb5772",
+      "reviewed_at": "2026-10-15"
+    },
+    {
+      "id": "bobdoleowndu-bossquiet2-layers-notes",
+      "name": "BossQuiet2_layers GANI descriptions (BobDoleOwndU)",
+      "credit": "BobDoleOwndU (notes), choc / chocmake (host guide)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/chocmake/chocmake.github.io/blob/2301912bd8694e5abd81044b0e9b15c811cb5772/guides/mgsv-adding-player-motions/files/gani-descriptions/BobDoleOwndU/BossQuiet2_layers.txt",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_revision": "2301912bd8694e5abd81044b0e9b15c811cb5772",
+      "reviewed_at": "2026-10-15"
+    },
+    {
+      "id": "foxbrowser",
+      "name": "FoxBrowser",
+      "credit": "HeyImBlue5909 (creator)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2531",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-11-30"
+    },
+    {
+      "id": "imb-motherbase-research",
+      "name": "Immersive Mother Base training, routes and planner research",
+      "credit": "arsenal-pt (project direction and research), OpenAI Codex (AI assistance), TinManTex and Infinite Heaven contributors (framework)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://github.com/arsenal-pt/immersive-mother-base/blob/8afd8fbde553563e26d7e704482d3c411e441f9a/experimental-sdk/command-platform-wip/gameplay-status.json",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_revision": "8afd8fbde553563e26d7e704482d3c411e441f9a",
+      "reviewed_at": "2026-11-30"
+    },
+    {
+      "id": "web:ventos/desert-base",
+      "name": "Desert Base custom-map reference",
+      "credit": "Ventos (creator), laranjinho (uploader), JimLafleur (models/textures), CapLag (tools/research), Joey, Sai, TinManTex, JinMar and Modders' Heaven (publisher credits)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://www.nexusmods.com/metalgearsolidvtpp/mods/1237?tab=description",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "web:ventos/florest",
+      "name": "Florest FoxKit showcase reference",
+      "credit": "Ventos, JimLafleur, laranjinho (uploader), Jimlafleur89 (asset credit)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2151",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "web:ventos/tower",
+      "name": "Tower vanilla-navmesh map workflow",
+      "credit": "Ventos (creator), laranjinho (uploader)",
+      "attribution_type": "reviewed source and contributor roles",
+      "source": "https://www.nexusmods.com/metalgearsolidvtpp/mods/2188",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred.",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "repo:arsenal-pt/immersive-mother-base",
+      "name": "Immersive Mother Base",
+      "credit": "arsenal-pt (project direction and research), OpenAI Codex (AI assistance), TinManTex and Infinite Heaven contributors (framework)",
+      "attribution_type": "project and framework",
+      "source": "https://github.com/arsenal-pt/immersive-mother-base/tree/8afd8fbde553563e26d7e704482d3c411e441f9a",
+      "reviewed_revision": "8afd8fbde553563e26d7e704482d3c411e441f9a",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "repo:tsudakageyu/minhook",
+      "name": "MinHook",
+      "credit": "Tsuda Kageyu and MinHook contributors",
+      "attribution_type": "project copyright and contributors",
+      "source": "https://github.com/TsudaKageyu/minhook/blob/6c159f4e551edaff1bc00b4dd267fa53bfabca74/LICENSE.txt",
+      "reviewed_revision": "6c159f4e551edaff1bc00b4dd267fa53bfabca74",
+      "license_note": "See linked license, including the HDE notices."
+    },
+    {
+      "id": "mgsv-wiki",
+      "name": "MGSV Modding Wiki",
+      "credit": "MGSV Modding Wiki writers, maintainers, researchers and testers",
+      "attribution_type": "community documentation. Consult individual page history",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/tree/9eb6b498d41a5957afc883630b78fb44f4ccd422",
+      "reviewed_revision": "9eb6b498d41a5957afc883630b78fb44f4ccd422",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    },
+    {
+      "id": "mgsv-wiki:sight-check",
+      "name": "Sight Check System",
+      "credit": "KnochenGott (author), chocmake (merge), MGSV Modding Wiki contributors",
+      "attribution_type": "guide and merge records",
+      "source": "https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/commit/8514e653c5b6deabdd95e92747b196c572fcc371",
+      "reviewed_revision": "9eb6b498d41a5957afc883630b78fb44f4ccd422",
+      "license_note": "See the linked publisher for terms. No permission to redistribute is inferred."
+    }
+  ],
+  "repository_review": {
+    "date": "2026-12-15",
+    "catalog_ids": [
+      "repo:0x-faded/mgsv-fsop-tool",
+      "repo:0xc0000054/pdn-ddsfiletype-plus",
+      "repo:aholicknight/mgsv-cheat-engine-tables",
+      "repo:alicealys/mgo3-rce",
+      "repo:alicealys/tpp-mod",
+      "repo:alicealys/tpp-server-emulator",
+      "repo:arsenal-pt/immersive-mother-base",
+      "repo:atom0s/steamless",
+      "repo:atvaark/foxengine.translationtool",
+      "repo:atvaark/foxtool",
+      "repo:atvaark/ftextool",
+      "repo:atvaark/gzstool",
+      "repo:atvaark/tpp.fileformats",
+      "repo:bnnm/wwiser",
+      "repo:bnnm/wwiser-utils",
+      "repo:bobdoleowndu/autopftxstool",
+      "repo:bobdoleowndu/fcnptool",
+      "repo:bobdoleowndu/fmdl-studio-v2",
+      "repo:bobdoleowndu/fsmtool",
+      "repo:bobdoleowndu/fvtwool",
+      "repo:bobdoleowndu/gzstool",
+      "repo:bobdoleowndu/mtartool",
+      "repo:bobdoleowndu/nav2parser",
+      "repo:bobdoleowndu/quickhash",
+      "repo:captainzero93/fox_parser",
+      "repo:captainzero93/mgsv-texturestreamerfixes",
+      "repo:chocmake/chocmake.github.io",
+      "repo:chocmake/mgsv-custom-texture-path-hex-replacer",
+      "repo:chocmake/mgsv-normal-map-channels-converter",
+      "repo:cstbipbop/mgsv-dictionary-generator",
+      "repo:danielsvoboda/fox-engine-file-decryptor-e6eff8a0",
+      "repo:deiteris/mgsv_seikowatch",
+      "repo:emoose/mgsv-qar-dictionary-project",
+      "repo:iliasmaatallaoui/scansentry",
+      "repo:joey35233/fmdl-studio-v2",
+      "repo:joey35233/foxkit",
+      "repo:joey35233/foxkit-3",
+      "repo:joey35233/foxkitmodmanager",
+      "repo:joey35233/foxlib",
+      "repo:joey35233/foxmayatools",
+      "repo:joey35233/geomtool",
+      "repo:joey35233/makebiteunity",
+      "repo:joey35233/mspm-texture-tool",
+      "repo:joey35233/mtartool",
+      "repo:joey35233/obrvisualizer",
+      "repo:joey35233/sqardatabase",
+      "repo:joey35233/traptool",
+      "repo:joey35233/twpftool",
+      "repo:josephzoeller/filemonolith",
+      "repo:josephzoeller/gzstool",
+      "repo:josephzoeller/soc",
+      "repo:kapuragu/foxengine.translationtool",
+      "repo:kapuragu/foxenginetemplates",
+      "repo:kapuragu/grxarraytool",
+      "repo:kapuragu/infiniteheaven",
+      "repo:kapuragu/lpshtool",
+      "repo:kapuragu/mgsv-lookup-strings",
+      "repo:kapuragu/nav2_blender",
+      "repo:kapuragu/rdftool",
+      "repo:kapuragu/routesettool",
+      "repo:kapuragu/spchtool",
+      "repo:kapuragu/stptool",
+      "repo:kapuragu/tcvptool",
+      "repo:kapuragu/traptool",
+      "repo:kapuragu/twpfxmltool",
+      "repo:krovskiy/midi-to-appeal",
+      "repo:matoking/protontricks",
+      "repo:mctrollin/fox_engine_mtar_tools_blender",
+      "repo:mgsvmoddingwiki/mgsvmoddingwiki.github.io",
+      "repo:morbidslinky/filemonolith",
+      "repo:morbidslinky/soc",
+      "repo:mxmstr/mgsv_emulator",
+      "repo:mxmstr/nucleusgamefixes",
+      "repo:nasanhak/git-tuppm-src",
+      "repo:noskap/snakebitegz",
+      "repo:oldbanana12/geomsparser",
+      "repo:oldbanana12/nav2",
+      "repo:oldbanana12/nav2parser",
+      "repo:oldbanana12/obj2nav2",
+      "repo:oneclick/rubyinstaller2",
+      "repo:paintdotnet/release",
+      "repo:pkukkapalli/emblemsnake",
+      "repo:rui314/mold",
+      "repo:ryochan7/ds4windows",
+      "repo:secaproject/sbp_tool",
+      "repo:sina1218/mgsv",
+      "repo:thehuntingparty/expl-map-tpp",
+      "repo:thehuntingparty/tpp-pack-small",
+      "repo:thehuntingparty/tpp-sahelanthropus",
+      "repo:thehuntingparty/tpp_shln_bossevents",
+      "repo:themeldingwars/documentation",
+      "repo:tinmantex/foxengine.translationtool",
+      "repo:tinmantex/gzstool",
+      "repo:tinmantex/hashwrangler",
+      "repo:tinmantex/ihhook",
+      "repo:tinmantex/infiniteheaven",
+      "repo:tinmantex/mgsv-deminified-lua",
+      "repo:tinmantex/mgsv-lookup-strings",
+      "repo:tinmantex/mgsv_buildmod",
+      "repo:tinmantex/mockfox",
+      "repo:tinmantex/mtartool",
+      "repo:tinmantex/snakebite",
+      "repo:topher-au/snakebite",
+      "repo:tsudakageyu/minhook",
+      "repo:unknown321/datfpk",
+      "repo:unknown321/dynamite",
+      "repo:unknown321/fuse",
+      "repo:unknown321/hashing",
+      "repo:unknown321/mgsmonsterguns",
+      "repo:unknown321/mgsv_emulator",
+      "repo:unknown321/mgsv_lua_dump",
+      "repo:unknown321/mgsv_nuke_watcher",
+      "repo:unknown321/mgsv_path_hasher",
+      "repo:unknown321/mgsv_research",
+      "repo:unknown321/mgsv_wiki",
+      "repo:unknown321/mgsvdump",
+      "repo:unknown321/mgswaifus",
+      "repo:unknown321/squib",
+      "repo:unknown321/tpp-tracking",
+      "repo:vgmstream/vgmstream",
+      "repo:vgmstream/vgmstream-releases",
+      "repo:victordou/mgsv-cht-patch",
+      "repo:wannabecoderluc/foxre-wiki",
+      "repo:wdfk-prog/mgsv-spp-soldier-progression-zeta",
+      "repo:x64dbg/x64dbg",
+      "repo:yazed0071/fnttool",
+      "repo:yazed0071/v_framework",
+      "repo:youarebritish/foxkit",
+      "repo:youarebritish/foxkitprototype",
+      "repo:youarebritish/foxlib",
+      "repo:youarebritish/foxlibdumper",
+      "repo:youarebritish/foxlibexamples",
+      "repo:youarebritish/htretool",
+      "repo:youarebritish/lbatool",
+      "repo:youarebritish/luminaire",
+      "repo:youarebritish/mgsv-lookup-strings",
+      "repo:youarebritish/mgsv-qar-dictionary-project",
+      "repo:youarebritish/twpftool",
+      "repo:youarebritish/vfxtool",
+      "repo:your401kplan/misc-lua",
+      "repo:zerokilo/xexloaderwv",
+      "repo:zipfslaw/zeta"
+    ],
+    "basis": "GitHub public repository metadata, parent and source relationships, and stable IDs for redirects. Repository identity alone does not prove individual authorship.",
+    "forks": {
+      "repo:bobdoleowndu/gzstool": {
+        "repository": "BobDoleOwndU/GzsTool",
+        "parent": "Atvaark/GzsTool",
+        "upstream": "Atvaark/GzsTool",
+        "evidence": "https://api.github.com/repos/BobDoleOwndU/GzsTool"
+      },
+      "repo:joey35233/fmdl-studio-v2": {
+        "repository": "Joey35233/FMDL-Studio-v2",
+        "parent": "BobDoleOwndU/FMDL-Studio-v2",
+        "upstream": "BobDoleOwndU/FMDL-Studio-v2",
+        "evidence": "https://api.github.com/repos/Joey35233/FMDL-Studio-v2"
+      },
+      "repo:joey35233/foxkit": {
+        "repository": "Joey35233/FoxKit",
+        "parent": "youarebritish/FoxKit",
+        "upstream": "youarebritish/FoxKit",
+        "evidence": "https://api.github.com/repos/Joey35233/FoxKit"
+      },
+      "repo:joey35233/foxlib": {
+        "repository": "Joey35233/FoxLib",
+        "parent": "youarebritish/FoxLib",
+        "upstream": "youarebritish/FoxLib",
+        "evidence": "https://api.github.com/repos/Joey35233/FoxLib"
+      },
+      "repo:joey35233/mtartool": {
+        "repository": "Joey35233/MtarTool",
+        "parent": "BobDoleOwndU/MtarTool",
+        "upstream": "BobDoleOwndU/MtarTool",
+        "evidence": "https://api.github.com/repos/Joey35233/MtarTool"
+      },
+      "repo:joey35233/traptool": {
+        "repository": "Joey35233/TrapTool",
+        "parent": "kapuragu/TrapTool",
+        "upstream": "kapuragu/TrapTool",
+        "evidence": "https://api.github.com/repos/Joey35233/TrapTool"
+      },
+      "repo:joey35233/twpftool": {
+        "repository": "Joey35233/TwpfTool",
+        "parent": "youarebritish/TwpfTool",
+        "upstream": "youarebritish/TwpfTool",
+        "evidence": "https://api.github.com/repos/Joey35233/TwpfTool"
+      },
+      "repo:josephzoeller/gzstool": {
+        "repository": "morbidslinky/GzsTool",
+        "parent": "TinManTex/GzsTool",
+        "upstream": "Atvaark/GzsTool",
+        "evidence": "https://api.github.com/repos/morbidslinky/GzsTool"
+      },
+      "repo:kapuragu/foxengine.translationtool": {
+        "repository": "kapuragu/FoxEngine.TranslationTool",
+        "parent": "TinManTex/FoxEngine.TranslationTool",
+        "upstream": "Atvaark/FoxEngine.TranslationTool",
+        "evidence": "https://api.github.com/repos/kapuragu/FoxEngine.TranslationTool"
+      },
+      "repo:kapuragu/infiniteheaven": {
+        "repository": "kapuragu/InfiniteHeaven",
+        "parent": "TinManTex/InfiniteHeaven",
+        "upstream": "TinManTex/InfiniteHeaven",
+        "evidence": "https://api.github.com/repos/kapuragu/InfiniteHeaven"
+      },
+      "repo:kapuragu/mgsv-lookup-strings": {
+        "repository": "kapuragu/mgsv-lookup-strings",
+        "parent": "TinManTex/mgsv-lookup-strings",
+        "upstream": "TinManTex/mgsv-lookup-strings",
+        "evidence": "https://api.github.com/repos/kapuragu/mgsv-lookup-strings"
+      },
+      "repo:mxmstr/mgsv_emulator": {
+        "repository": "mxmstr/mgsv_emulator",
+        "parent": "unknown321/mgsv_emulator",
+        "upstream": "unknown321/mgsv_emulator",
+        "evidence": "https://api.github.com/repos/mxmstr/mgsv_emulator"
+      },
+      "repo:tinmantex/foxengine.translationtool": {
+        "repository": "TinManTex/FoxEngine.TranslationTool",
+        "parent": "Atvaark/FoxEngine.TranslationTool",
+        "upstream": "Atvaark/FoxEngine.TranslationTool",
+        "evidence": "https://api.github.com/repos/TinManTex/FoxEngine.TranslationTool"
+      },
+      "repo:tinmantex/gzstool": {
+        "repository": "TinManTex/GzsTool",
+        "parent": "BobDoleOwndU/GzsTool",
+        "upstream": "Atvaark/GzsTool",
+        "evidence": "https://api.github.com/repos/TinManTex/GzsTool"
+      },
+      "repo:tinmantex/mtartool": {
+        "repository": "TinManTex/MtarTool",
+        "parent": "BobDoleOwndU/MtarTool",
+        "upstream": "BobDoleOwndU/MtarTool",
+        "evidence": "https://api.github.com/repos/TinManTex/MtarTool"
+      },
+      "repo:tinmantex/snakebite": {
+        "repository": "TinManTex/SnakeBite",
+        "parent": "topher-au/SnakeBite",
+        "upstream": "topher-au/SnakeBite",
+        "evidence": "https://api.github.com/repos/TinManTex/SnakeBite"
+      },
+      "repo:youarebritish/foxlibdumper": {
+        "repository": "youarebritish/FoxLibDumper",
+        "parent": "TinManTex/FoxLibDumper",
+        "upstream": "TinManTex/FoxLibDumper",
+        "evidence": "https://api.github.com/repos/youarebritish/FoxLibDumper"
+      },
+      "repo:youarebritish/mgsv-lookup-strings": {
+        "repository": "youarebritish/mgsv-lookup-strings",
+        "parent": "TinManTex/mgsv-lookup-strings",
+        "upstream": "TinManTex/mgsv-lookup-strings",
+        "evidence": "https://api.github.com/repos/youarebritish/mgsv-lookup-strings"
+      },
+      "repo:youarebritish/mgsv-qar-dictionary-project": {
+        "repository": "youarebritish/MGSV-QAR-Dictionary-Project",
+        "parent": "emoose/MGSV-QAR-Dictionary-Project",
+        "upstream": "emoose/MGSV-QAR-Dictionary-Project",
+        "evidence": "https://api.github.com/repos/youarebritish/MGSV-QAR-Dictionary-Project"
+      }
+    },
+    "redirects": {
+      "repo:josephzoeller/filemonolith": {
+        "destination": "morbidslinky/FileMonolith",
+        "github_id": 150647052
+      },
+      "repo:josephzoeller/gzstool": {
+        "destination": "morbidslinky/GzsTool",
+        "github_id": 256883131
+      },
+      "repo:josephzoeller/soc": {
+        "destination": "morbidslinky/SOC",
+        "github_id": 109474983
+      }
+    },
+    "unavailable": [
+      "repo:ryochan7/ds4windows",
+      "repo:thehuntingparty/expl-map-tpp",
+      "repo:thehuntingparty/tpp-sahelanthropus"
+    ]
+  }
 }

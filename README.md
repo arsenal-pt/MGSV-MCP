@@ -1,18 +1,28 @@
 # MGSV MCP
 
-**A local research and modding workbench for Metal Gear Solid V: The Phantom Pain and Ground Zeroes.** It helps an MCP-capable assistant find the community's documentation, inspect file formats and upstream source, and run supported converters on copies of your files. Think of it as a searchable modding reference library connected to a controlled tool bench.
+**Find a file, trace a hash and see who documented it.** MGSV MCP connects an AI assistant to community research and modding tools for Metal Gear Solid V. It can search documentation and local lookup dictionaries, inspect file formats and run supported converters on copies of your files.
 
-**Community credits:** This workbench depends on the MGSV Modding Wiki community and the work of **Atvaark, BobDoleOwndU, kapuragu, youarebritish, Joey35233, topher-au, TinManTex, Morbidslinky, ZipfsLaw, Yazed0071**, and many other modders and contributors. Their tools, mods, research and assets remain their work. See the [direct project/person credits](CREDITS.md) and [complete 211-entry attribution index](docs/TOOL-AUTHORS.md), including upstream collaborators and original-versus-fork credits. Please support the linked upstream projects.
+## What's new in 0.4.0
+
+Try asking your agent, **"Where did this model name come from, and who should I credit?"** Ordinary search and the modding workflows now check [TinManTex's original collection](https://github.com/TinManTex/mgsv-lookup-strings/tree/0d50b08a0e348e270abfff1c97cebf4454ac2b83) and [kapuragu's fork](https://github.com/kapuragu/mgsv-lookup-strings/tree/5762c20fb248fcef67946e0869704fabb99893eb). You can follow the result back to a specific file and line, see when two projects share the same finding and keep conflicting names visible. Export the credits for a Nexus page, README or development log.
+
+[Release notes](docs/RELEASE-0.4.0.md) · [Lookup examples](docs/LOOKUP-GUIDE.md) · [Update or roll back sources](docs/SOURCE-MAINTENANCE.md)
+
+## Thank you to the modding community
+
+**TinManTex** started the lookup collection. **kapuragu** maintains and extends the fork. **youarebritish, secaproject and unknown321** contributed directly. Many others found names, tested guesses and corrected the lists. The [lookup credit history](docs/LOOKUP-CREDITS.md) links those contributions and acknowledgments to the original work.
+
+Thank you to **WannabeCoderLuc / Luc and the FoxRE contributors**, the **MGSV Modding Wiki** writers and editors, and everyone who builds, maintains and tests the tools. **KnochenGott** wrote the [new Sight Check System guide](https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/commit/8514e653c5b6deabdd95e92747b196c572fcc371) and **chocmake** [merged it](https://github.com/mgsvmoddingwiki/mgsvmoddingwiki.github.io/commit/9eb6b498d41a5957afc883630b78fb44f4ccd422). The community's willingness to explain how things work makes this project possible.
+
+See [project credits](CREDITS.md), [current sources and creator roles](docs/SOURCE-CREDITS.md), [original projects and forks](docs/SOURCE-CREDITS.md#original-repositories-and-forks) and the [historical tool index](docs/TOOL-AUTHORS.md). Please support the original projects, retain their notices and check their terms. If we missed your contribution or used the wrong handle, [please tell us](CONTRIBUTING.md#credit-corrections).
 
 **AI/LLM development disclosure:** This project's original implementation, tests, setup scripts and documentation were developed entirely using AI large language models through **OpenAI Codex**, under **arsenal-pt's** direction. Arsenal-pt is the project creator, owner and maintainer. Existing community documentation, game assets, frameworks and third-party utilities were created by their respective authors; they are not claimed as this project's AI-generated work. AI-written code can be wrong: independent review, reproducible tests and corrections are welcome.
 
 **Active development:** Contributions are appreciated, especially reviews of the Python/MCP implementation, path and XML safety, converter round trips, portability, tool compatibility and source attribution. Please build on this official repository through issues and pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
-## November 2026 update
+## Research sources
 
-Version **0.3.3** adds the public FoxRE documentation library with bounded, commit-pinned discovery, canonical page aliases and refresh rollback checks. It also adds credited FoxBrowser reference lookup and a Mother Base training/navigation workflow based on the owned WIP research.
-
-Start research with the MGSV Modding Wiki, FoxRE and relevant supplied sources. Read [FoxRE integration and its limits](docs/FOXRE-INTEGRATION.md) and [Mother Base research](docs/MOTHER-BASE-RESEARCH.md). FoxBrowser is obtained separately from its publisher. This update retains the existing 25 MCP tools and 20 converter adapters.
+Start with the [MGSV Modding Wiki](https://mgsvmodding.wiki/), [FoxRE](https://wannabecoderluc.github.io/foxre-wiki/) and the sources returned by `list_additional_sources`. Read the [FoxRE integration notes](docs/FOXRE-INTEGRATION.md) and [Mother Base research](docs/MOTHER-BASE-RESEARCH.md) for scope and verification limits. [HeyImBlue5909's FoxBrowser](https://www.nexusmods.com/metalgearsolidvtpp/mods/2531) is available separately from its publisher.
 
 ## What it does
 
@@ -27,12 +37,14 @@ It is **not the Immersive Mother Base gameplay mod**, a game launcher or an auto
 
 ## Tools and supported integrations
 
-The server exposes **25 MCP tools**. Read the [complete callable-tool list](docs/TOOLS.md).
+The server exposes **32 MCP tools**. Read the [complete callable-tool list](docs/TOOLS.md).
 
 | Area | Examples |
 | --- | --- |
 | Research | `search`, `fetch`, `search_wiki`, `read_wiki_page` |
 | Explore documentation | Categories, page links, site assets, external references |
+| Names, hashes and contributors | `search_lookup`, `trace_lookup`, `compare_lookup`, `export_lookup_credits` |
+| Coverage and freshness | `lookup_inventory`, `lookup_status`, `source_maintenance_status` |
 | Tool discovery | `list_modding_tools`, `get_modding_tool` |
 | Upstream research | `repository_source`, `tool_releases`, additional-source inventory/refresh |
 | Workbench | `inspect_file`, staged text reads/writes, `prepare_tool_job`, `run_tool_job`, job status |
@@ -54,7 +66,7 @@ cd MGSV-MCP
 .\setup.ps1 -SkipTools
 ```
 
-This starts with documentation only: it creates `.venv`, installs the pinned Python dependencies, syncs the wiki/additional sources and writes a machine-local `mcp.client.json`. GitHub rate limits or unavailable sources can prevent some refreshes; failures are reported and prior local snapshots are retained where available.
+This creates the virtual environment, installs the pinned Python dependencies, syncs documentation, builds one local lookup index covering both collections and writes a machine-local client entry. Allow several minutes and 4 GiB free for indexing. Add `-SkipLookups` for a lighter setup. Dictionary data stays in the local cache. Run `python scripts/update_sources.py refresh` from the virtual environment to check for updates. Setup creates no schedule. See [installation details](INSTALL.md).
 
 To install the reviewed upstream converter packages as well, run `.\setup.ps1` without `-SkipTools`, or install a selected release:
 
@@ -104,6 +116,6 @@ This work builds on the MGSV modding community, particularly the [MGSV Modding W
 Eligible original project code and explanatory documentation use **GPL-3.0-only**. Distributed covered modifications must provide corresponding source under GPL terms; commercial use is allowed. Contributions to this repository and prominent credit to **arsenal-pt / MGSV MCP** are appreciated. GPL does not require pushing changes to this particular repository. Upstream materials retain their own licenses. See [LICENSE](LICENSE) and [LICENSE-SCOPE.md](LICENSE-SCOPE.md).
 
 
-## December 2026 community references
+## Earlier community references
 
-Version 0.3.4 refreshes the full public FoxRE library and Modding Wiki, adds credited navigation/format/lighting/font/framework/texture sources and Ventos map-method references. The 20 defined converters stay separately pinned; new tools are documentation-only. See [current community coverage](docs/COMMUNITY-UPDATE-20261201.md) for source revisions, creator roles, permissions and limits. The five supplied Discord channels were not reviewed. The user deferred the exact Rollin/NavMesh and fire-support/APOM projects; verified public utilities are not substituted for those identities. Confirmed user handles are excluded from newly mined tools while prior catalog entries and owned research remain.
+[The 0.3.4 review](docs/COMMUNITY-UPDATE-20261201.md) covers navigation, format, lighting, font, framework and texture utilities, along with Ventos' map-making methods. These references preserve their own creator credits and permissions. The 20 converter definitions remain separately pinned.

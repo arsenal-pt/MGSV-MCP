@@ -22,7 +22,8 @@ async def verify():
         async with ClientSession(read, write) as client:
             info = await client.initialize()
             assert info.server_info.version == __version__
-            assert len((await client.list_tools()).tools) == 25
+            tools = (await client.list_tools()).tools
+            assert len(tools) == 32
             assert len((await client.list_resources()).resources) == 2
             assert len((await client.list_prompts()).prompts) == 1
             async def call(name, arguments):
@@ -50,7 +51,7 @@ async def verify():
             assert all(not r.get("search_required") for r in plan["references"])
             status = await call("server_status", {})
             assert len(status["executable_adapters"]) == 20
-            return {"version": info.server_info.version, "tools": 25, "resources": 2,
+            return {"version": info.server_info.version, "tools": len(tools), "resources": 2,
                     "prompts": 1, "adapters": 20, "foxreRevision": fox["revision"],
                     "foxreDocuments": fox["cached_documents"],
                     "foxreRedirects": fox["cached_redirects"],
